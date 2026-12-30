@@ -1,4 +1,4 @@
-import { DOMAINS, DOMAIN_SCALE_LABELS, periods, PERIOD_YEARS, OTHER_LABEL } from '../data/domains.js';
+import { DOMAINS, DOMAIN_SCALE_LABELS, scaleLabel, formatScore, periods, PERIOD_YEARS, OTHER_LABEL } from '../data/domains.js';
 import { ideologies } from '../data/ideologies.js';
 import { HISTORY } from '../data/history.js';
 import { escapeHTML } from './app.js';
@@ -117,16 +117,17 @@ export function showIdeologyDetail(name) {
   let domainHTML = "";
   DOMAINS.forEach(domain => {
     const val = profile[domain];
-    const labels = DOMAIN_SCALE_LABELS[domain] || ["Lower end", "Middle", "Upper end"];
+    const labels = DOMAIN_SCALE_LABELS[domain];
     if (typeof val !== "number" || !Number.isFinite(val)) {
-      domainHTML += `<div class="profile-row"><div class="profile-top"><strong>${escapeHTML(domain)}</strong><span class="profile-missing">Not scored in current database</span></div><div class="profile-ends"><span>${escapeHTML(labels[0])}</span><span>${escapeHTML(labels[2])}</span></div></div>`;
+      domainHTML += `<div class="profile-row"><div class="profile-top"><strong>${escapeHTML(domain)}</strong><span class="profile-missing">Not scored in current database</span></div><div class="profile-ends"><span>${escapeHTML(labels[0])}</span><span>${escapeHTML(labels[6])}</span></div></div>`;
       return;
     }
-    const pct = Math.max(0, Math.min(100, ((val + 3) / 6) * 100));
+    const pct = Math.max(0, Math.min(100, ((val + 5) / 10) * 100));
     domainHTML += `<div class="profile-row">
-      <div class="profile-top"><strong>${escapeHTML(domain)}</strong><strong>${val > 0 ? "+" : ""}${val.toFixed(1)} / 3</strong></div>
+      <div class="profile-top"><strong>${escapeHTML(domain)}</strong><strong>${formatScore(val)} / 5</strong></div>
+      <div class="profile-label">${escapeHTML(scaleLabel(domain, val))}</div>
       <div class="profile-scale"><div class="profile-fill" style="width:${pct}%"></div></div>
-      <div class="profile-ends"><span>${escapeHTML(labels[0])}</span><span>${escapeHTML(labels[1])}</span><span>${escapeHTML(labels[2])}</span></div>
+      <div class="profile-ends"><span>${escapeHTML(labels[0])}</span><span>${escapeHTML(labels[3])}</span><span>${escapeHTML(labels[6])}</span></div>
     </div>`;
   });
   panel.innerHTML = `
@@ -146,7 +147,7 @@ export function showIdeologyDetail(name) {
     </section>
     <section class="info-card">
       <h4>Ideological Domain Profile</h4>
-      <p class="subtle-note">All 20 domains, scored from −3 to +3.</p>
+      <p class="subtle-note">All 20 domains, scored from −5 to +5.</p>
       <div class="domain-profile-list">${domainHTML}</div>
     </section>`;
   panel.classList.remove("hidden");
@@ -224,17 +225,21 @@ export function scoreOf(ideo, domain) {
 export function scoreText(ideo, domain) {
   const v = scoreOf(ideo, domain);
   if (v === null) return "Not scored";
-  return `${v > 0 ? "+" : ""}${v.toFixed(1)}`;
+  return `${formatScore(v)} — ${scaleLabel(domain, v)}`;
 }
 export function explainDomain(chosen, domain) {
   const scored = chosen.map(x => [x, scoreOf(x, domain)]).filter(p => p[1] !== null).sort((a,b) => a[1] - b[1]);
   if (scored.length < 2) return "Not enough scores to compare.";
   const [low, lv] = scored[0], [high, hv] = scored[scored.length-1];
-  const gap = Math.round((hv - lv) * 10) / 10;
-  const [neg, mid, pos] = DOMAIN_SCALE_LABELS[domain];
-  const lean = v => v <= -0.75 ? `leans “${neg}”` : v >= 0.75 ? `leans “${pos}”` : `sits near “${mid}”`;
-  if (gap < 0.75) return `Close agreement (gap ${gap}): ${scored.length > 2 ? "all" : "both"} are similar here.`;
-  const size = gap >= 3 ? "Sharp contrast" : gap >= 1.5 ? "Clear difference" : "Modest difference";
+  /* Thresholds are applied in the original -3 to +3 units, so the verdicts
+     match the ones given before the rescale. */
+  const gapUnits = Math.round((hv - lv) * 0.6 * 10) / 10;
+  const gap = (gapUnits * 5 / 3).toFixed(2);
+  const labels = DOMAIN_SCALE_LABELS[domain];
+  const neg = labels[0], mid = labels[3], pos = labels[6];
+  const lean = v => v <= -1.25 ? `leans “${neg}”` : v >= 1.25 ? `leans “${pos}”` : `sits near “${mid}”`;
+  if (gapUnits < 0.75) return `Close agreement (gap ${gap}): ${scored.length > 2 ? "all" : "both"} are similar here.`;
+  const size = gapUnits >= 3 ? "Sharp contrast" : gapUnits >= 1.5 ? "Clear difference" : "Modest difference";
   return `${size} (gap ${gap}): ${low.name} ${lean(lv)}, while ${high.name} ${lean(hv)}.`;
 }
 
@@ -254,14 +259,14 @@ export function renderComparison() {
     ${DOMAINS.map(d => `<tr><th>${escapeHTML(d)}</th>${chosen.map(x => `<td>${scoreText(x, d)}</td>`).join("")}</tr>`).join("")}
   </table></div></details>`;
   const domains = DOMAINS.map(d => {
-    const [neg, , pos] = DOMAIN_SCALE_LABELS[d];
+    const [neg, , , , , , pos] = DOMAIN_SCALE_LABELS[d];
     const rows = chosen.map(x => {
       const v = scoreOf(x, d);
       return `<div class="cmp-line"><span class="cmp-name">${dot(x)} ${escapeHTML(x.name)}</span><span>${scoreText(x, d)}</span>
-        ${v === null ? '<div class="cmp-track missing"></div>' : `<div class="cmp-track"><i style="left:${(v+3)/6*100}%;background:${x.colour}"></i></div>`}</div>`;
+        ${v === null ? '<div class="cmp-track missing"></div>' : `<div class="cmp-track"><i style="left:${(v+5)/10*100}%;background:${x.colour}"></i></div>`}</div>`;
     }).join("");
     return `<div class="profile-row"><strong>${escapeHTML(d)}</strong>${rows}
-      <div class="profile-ends"><span>−3 ${escapeHTML(neg)}</span><span style="text-align:right">${escapeHTML(pos)} +3</span></div>
+      <div class="profile-ends"><span>−5 ${escapeHTML(neg)}</span><span style="text-align:right">${escapeHTML(pos)} +5</span></div>
       <p class="cmp-why">${escapeHTML(explainDomain(chosen, d))}</p></div>`;
   }).join("");
   out.innerHTML = `<div class="domain-profile-list">${intro}</div>${table}<div class="domain-profile-list">${domains}</div>`;

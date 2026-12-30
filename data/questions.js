@@ -1,5 +1,7 @@
 /* ============================================================
-   160 QUESTIONS (exactly 8 per domain)
+   320 QUESTIONS (exactly 16 per domain)
+   1-160: the original bank (Long, and the pool for Standard and Short).
+   161-320: added for the Extended version.
    ============================================================ */
 
 export const questions = [
@@ -201,7 +203,207 @@ export const questions = [
   {id:157, domain:"Political Change", text:"Meaningful political change often needs a crisis or major disruption first."},
   {id:158, domain:"Political Change", text:"Political leaders should be judged mainly by the results of their actions, not by their intentions or beliefs."},
   {id:159, domain:"Political Change", text:"A successful political movement must speak to ordinary people's practical concerns and sense of who they are."},
-  {id:160, domain:"Political Change", text:"Politics should aim to create a new kind of person and way of life, not just run things better."}
+  {id:160, domain:"Political Change", text:"Politics should aim to create a new kind of person and way of life, not just run things better."},
+
+  // 1. Economics (161-168), Extended only
+  {id:161, domain:"Economics", text:"Electricity, water and railways would generally serve people better if run by competing private firms."},
+  {id:162, domain:"Economics", text:"Large industries that whole communities depend on should be publicly owned."},
+  {id:163, domain:"Economics", text:"People who start and risk their own money in businesses should keep most of the rewards, however large."},
+  {id:164, domain:"Economics", text:"The government should be able to limit the prices of basic goods when they become unaffordable.", help:"For example, capping the price of bread, fuel or rent."},
+  {id:165, domain:"Economics", text:"Essential services such as healthcare and basic housing should be provided outside the profit system."},
+  {id:166, domain:"Economics", text:"Lowering taxes on business usually leaves ordinary people better off over time."},
+  {id:167, domain:"Economics", text:"Competition between private providers would improve schools and hospitals more than public management would."},
+  {id:168, domain:"Economics", text:"Businesses owned and run jointly by their workers should become the normal form of enterprise."},
+
+  // 2. Resource Management (169-176), Extended only
+  {id:169, domain:"Resource Management", text:"Profits from oil, gas and minerals should belong mainly to the whole public."},
+  {id:170, domain:"Resource Management", text:"Rationing or quotas usually waste more than letting prices settle who gets scarce materials.", help:"\"Rationing\" means officials limiting how much each person or firm may have."},
+  {id:171, domain:"Resource Management", text:"Groups of users can often manage shared pastures, fisheries or wells well by agreeing their own rules."},
+  {id:172, domain:"Resource Management", text:"Selling tradable rights to fish, water or forests is a sensible way to stop them being overused.", help:"A \"tradable right\" is a permit to use a set amount, which the owner can sell to someone else."},
+  {id:173, domain:"Resource Management", text:"Drinking water should be treated as a shared necessity, never as something to be traded for profit."},
+  {id:174, domain:"Resource Management", text:"People who own land should be free to decide how to use the minerals, water and timber on it."},
+  {id:175, domain:"Resource Management", text:"Private companies are usually better than public bodies at finding and developing new supplies of raw materials."},
+  {id:176, domain:"Resource Management", text:"Governments should set firm limits on how much of a resource may be taken each year, whatever buyers would pay."},
+
+  // 3. Culture (177-184), Extended only
+  {id:177, domain:"Culture", text:"Long-established festivals, ceremonies and customs deserve public support so that they survive."},
+  {id:178, domain:"Culture", text:"It is healthy for younger generations to break with their parents' ideas about how to live."},
+  {id:179, domain:"Culture", text:"A society gains more than it loses when many different ways of life exist side by side."},
+  {id:180, domain:"Culture", text:"Schools should give pride of place to the classic works and inherited values of their own civilisation."},
+  {id:181, domain:"Culture", text:"Traditional ideas about family life have lasted because they generally work well."},
+  {id:182, domain:"Culture", text:"Many recent cultural changes have lowered standards."},
+  {id:183, domain:"Culture", text:"Official institutions should give no special place to a country's traditional religion."},
+  {id:184, domain:"Culture", text:"Children should not be raised to expect different roles because of their sex."},
+
+  // 4. Authority (185-192), Extended only
+  {id:185, domain:"Authority", text:"Positions of power should rotate or have strict time limits so that no one holds them for long."},
+  {id:186, domain:"Authority", text:"In an emergency, leaders should be able to act first and seek approval afterwards."},
+  {id:187, domain:"Authority", text:"Every person in power should face courts or assemblies that can block their decisions."},
+  {id:188, domain:"Authority", text:"A single clear source of final authority is better than power divided among competing bodies."},
+  {id:189, domain:"Authority", text:"Too much questioning of those in charge makes it hard for a society to get anything done."},
+  {id:190, domain:"Authority", text:"People are right to refuse an order they believe is seriously wrong, even from a lawful superior."},
+  {id:191, domain:"Authority", text:"Workplaces and organisations would be better if managers were chosen by those they manage."},
+  {id:192, domain:"Authority", text:"Respect for people in positions of authority should be shown even when you doubt their judgement."},
+
+  // 5. Nation (193-200), Extended only
+  {id:193, domain:"Nation", text:"Humanity would be better governed by shared global institutions than by separate nations."},
+  {id:194, domain:"Nation", text:"National symbols, such as the flag and anthem, deserve respect and protection."},
+  {id:195, domain:"Nation", text:"National boundaries are largely accidents of history and deserve little moral weight."},
+  {id:196, domain:"Nation", text:"People who settle in a country should not have to give up other loyalties to become citizens."},
+  {id:197, domain:"Nation", text:"Citizens should come before foreigners when jobs, housing and public support are shared out."},
+  {id:198, domain:"Nation", text:"A country should keep the final word over its own laws, even at some economic cost."},
+  {id:199, domain:"Nation", text:"National pride too easily turns into hostility towards outsiders to be worth encouraging."},
+  {id:200, domain:"Nation", text:"Children should be brought up to feel a special attachment to their country."},
+
+  // 6. Foreign Policy (201-208), Extended only
+  {id:201, domain:"Foreign Policy", text:"Outside powers that try to reshape another society usually make things worse, however good their aims."},
+  {id:202, domain:"Foreign Policy", text:"A country should actively compete for influence over its wider region."},
+  {id:203, domain:"Foreign Policy", text:"Staying neutral in other countries' conflicts is usually the wisest course."},
+  {id:204, domain:"Foreign Policy", text:"Military spending should be limited to what is needed to defend a country's own territory."},
+  {id:205, domain:"Foreign Policy", text:"A powerful country should be willing to intervene abroad to stop threats before they grow."},
+  {id:206, domain:"Foreign Policy", text:"Governments should use economic pressure to push other countries to change how they behave.", help:"For example, trade bans or freezing assets."},
+  {id:207, domain:"Foreign Policy", text:"It is right to give weapons and support to foreign groups that are fighting hostile governments."},
+  {id:208, domain:"Foreign Policy", text:"A country should not station troops or keep military bases on other countries' soil."},
+
+  // 7. Technology (209-216), Extended only
+  {id:209, domain:"Technology", text:"Automating work should be welcomed, even though many existing jobs will disappear."},
+  {id:210, domain:"Technology", text:"Using technology to greatly extend human lifespans and abilities is a goal worth pursuing."},
+  {id:211, domain:"Technology", text:"Life was often better balanced before digital technology reached so far into it."},
+  {id:212, domain:"Technology", text:"Simple tools that people can understand and repair are often better than advanced systems."},
+  {id:213, domain:"Technology", text:"Some lines of research should be left alone, even if they promise large benefits."},
+  {id:214, domain:"Technology", text:"Governments should invest heavily to reach major technological breakthroughs before others do."},
+  {id:215, domain:"Technology", text:"Researchers should be free to pursue new discoveries without first proving they are harmless."},
+  {id:216, domain:"Technology", text:"Communities should be able to refuse technologies that would disrupt their way of life."},
+
+  // 8. Social Control (217-224), Extended only
+  {id:217, domain:"Social Control", text:"Adults should be free to take serious risks with their own health and bodies."},
+  {id:218, domain:"Social Control", text:"Material that undermines widely shared moral values should be restricted, even if some adults want it."},
+  {id:219, domain:"Social Control", text:"Firm and predictable punishment is essential for keeping people within the law."},
+  {id:220, domain:"Social Control", text:"People should be able to communicate privately in ways the government cannot read."},
+  {id:221, domain:"Social Control", text:"Peaceful protest should be allowed even when it causes serious disruption."},
+  {id:222, domain:"Social Control", text:"Police powers to stop, search and detain people should be tightly limited."},
+  {id:223, domain:"Social Control", text:"Laws should uphold public decency, even where no one is directly harmed."},
+  {id:224, domain:"Social Control", text:"Requiring everyone to spend a period in public service would be good for society."},
+
+  // 9. Territorial Organization (225-232), Extended only
+  {id:225, domain:"Territorial Organization", text:"Merging small local governments into larger ones usually leads to better administration."},
+  {id:226, domain:"Territorial Organization", text:"Higher levels of government should hold only the powers that lower levels have agreed to give them."},
+  {id:227, domain:"Territorial Organization", text:"Important services such as schools and policing should be run to a single national standard."},
+  {id:228, domain:"Territorial Organization", text:"A region with a distinct identity should be able to gain powers that other regions do not have."},
+  {id:229, domain:"Territorial Organization", text:"The national government should be able to overrule local councils whenever it sees good reason."},
+  {id:230, domain:"Territorial Organization", text:"Regions should not be able to opt out of national laws they disagree with."},
+  {id:231, domain:"Territorial Organization", text:"Neighbourhood or village assemblies should be able to decide most matters that affect daily life."},
+  {id:232, domain:"Territorial Organization", text:"Each region should be able to raise its own taxes and decide how to spend them."},
+
+  // 10. Philosophical Values (233-240), Extended only
+  {id:233, domain:"Philosophical Values", text:"Careful reasoning can discover principles of good government that apply to all societies."},
+  {id:234, domain:"Philosophical Values", text:"What counts as reasonable depends heavily on the culture and period you belong to."},
+  {id:235, domain:"Philosophical Values", text:"Inherited beliefs should be given up when they cannot be justified by argument or evidence."},
+  {id:236, domain:"Philosophical Values", text:"Practical experience is a better guide to politics than any general theory."},
+  {id:237, domain:"Philosophical Values", text:"Instinct, emotion and will drive political life far more than reasoned argument does."},
+  {id:238, domain:"Philosophical Values", text:"Social problems can be understood systematically and solved much as scientific problems are."},
+  {id:239, domain:"Philosophical Values", text:"Claims to universal truth usually serve the interests of those who make them."},
+  {id:240, domain:"Philosophical Values", text:"Open debate tends to bring people closer to the truth about political questions."},
+
+  // 11. Ethical Values (241-248), Extended only
+  {id:241, domain:"Ethical Values", text:"We should be willing to give up some of our own comfort to help people we will never meet."},
+  {id:242, domain:"Ethical Values", text:"Looking after your own interests is a sound basis for deciding how to act."},
+  {id:243, domain:"Ethical Values", text:"Some people's lives and wellbeing reasonably count for more than others'."},
+  {id:244, domain:"Ethical Values", text:"The interests of the weakest members of society deserve special care."},
+  {id:245, domain:"Ethical Values", text:"An important enough political goal can justify seriously harming those who stand in its way."},
+  {id:246, domain:"Ethical Values", text:"A person's need gives others a duty to help, whether or not that person has earned it."},
+  {id:247, domain:"Ethical Values", text:"Enemies and wrongdoers are still owed humane treatment."},
+  {id:248, domain:"Ethical Values", text:"Compassion shown to people who contribute nothing is usually misplaced."},
+
+  // 12. Praxis (249-256), Extended only
+  {id:249, domain:"Praxis", text:"Working inside established bodies, such as unions, parties or the civil service, is a good way to change them."},
+  {id:250, domain:"Praxis", text:"People should start living by their ideals now, in their own groups, without waiting for any law."},
+  {id:251, domain:"Praxis", text:"Standing candidates in elections is worth the effort, even for movements that want very large changes."},
+  {id:252, domain:"Praxis", text:"Members of a political organisation should back its agreed decisions, even ones they argued against."},
+  {id:253, domain:"Praxis", text:"Taking part in official politics mostly absorbs and weakens movements for change."},
+  {id:254, domain:"Praxis", text:"Direct action, such as blockades or occupations, achieves more than lobbying or voting.", help:"\"Lobbying\" means trying to persuade lawmakers."},
+  {id:255, domain:"Praxis", text:"Movements without a central leadership are usually more effective than those with one."},
+  {id:256, domain:"Praxis", text:"Lasting change needs permanent organisations with members, officers and agreed rules."},
+
+  // 13. Metaphysical Outlook (257-264), Extended only
+  {id:257, domain:"Metaphysical Outlook", text:"Societies are better off as belief in supernatural forces declines."},
+  {id:258, domain:"Metaphysical Outlook", text:"Everything about human beings, including the mind, can in principle be explained by natural causes."},
+  {id:259, domain:"Metaphysical Outlook", text:"Human dignity ultimately comes from a source beyond the natural world."},
+  {id:260, domain:"Metaphysical Outlook", text:"Claims about God or spirits should carry no special weight in public decisions."},
+  {id:261, domain:"Metaphysical Outlook", text:"Political life goes wrong when it loses sight of any sacred or spiritual purpose."},
+  {id:262, domain:"Metaphysical Outlook", text:"A nation or people has a spiritual character that is more than the sum of its members."},
+  {id:263, domain:"Metaphysical Outlook", text:"Religious law or teaching is a legitimate source of guidance for making public law."},
+  {id:264, domain:"Metaphysical Outlook", text:"Moral values are human creations and do not exist apart from the people who hold them."},
+
+  // 14. Political Economy (265-272), Extended only
+  {id:265, domain:"Political Economy", text:"A good society would eventually move beyond private ownership of the means of production.", help:"\"Means of production\" are things used to make goods and services, such as factories and machines."},
+  {id:266, domain:"Political Economy", text:"An economy based on employers hiring workers for profit is basically exploitative.", help:"\"Exploitative\" means that one side unfairly gains from the other's work."},
+  {id:267, domain:"Political Economy", text:"Private investors seeking profit are the best judges of where a society's money should go."},
+  {id:268, domain:"Political Economy", text:"Governments and central banks should interfere as little as possible with interest rates and investment."},
+  {id:269, domain:"Political Economy", text:"Credit and banking should be placed under public or cooperative ownership."},
+  {id:270, domain:"Political Economy", text:"Production should be organised mainly to meet needs, not to make profits."},
+  {id:271, domain:"Political Economy", text:"Secure private property in businesses and capital is necessary for political freedom.", help:"\"Capital\" means money and equipment used to produce more wealth."},
+  {id:272, domain:"Political Economy", text:"Free trade between countries should be preferred even when some domestic industries are lost."},
+
+  // 15. Individualism vs Communitarianism (273-280), Extended only
+  {id:273, domain:"Individualism vs Communitarianism", text:"Contributing to the common good is an essential part of living a good life."},
+  {id:274, domain:"Individualism vs Communitarianism", text:"Each person should be free to define who they are without regard to family or community expectations."},
+  {id:275, domain:"Individualism vs Communitarianism", text:"Rights should be balanced by responsibilities towards the society that makes them possible."},
+  {id:276, domain:"Individualism vs Communitarianism", text:"Appeals to the good of the community are too often used to silence people who are different."},
+  {id:277, domain:"Individualism vs Communitarianism", text:"How people live their lives is for them alone to decide."},
+  {id:278, domain:"Individualism vs Communitarianism", text:"Shared rituals and collective activities matter because they bind people together."},
+  {id:279, domain:"Individualism vs Communitarianism", text:"No one should be made to sacrifice their own plans for the sake of a group."},
+  {id:280, domain:"Individualism vs Communitarianism", text:"People have duties to their communities that they never chose but should still honour."},
+
+  // 16. Equality and Hierarchy (281-288), Extended only
+  {id:281, domain:"Equality and Hierarchy", text:"Organisations should keep differences in pay and standing between members as small as possible."},
+  {id:282, domain:"Equality and Hierarchy", text:"Actively correcting past disadvantage is needed, because equal rules alone are not enough."},
+  {id:283, domain:"Equality and Hierarchy", text:"No one should be expected to defer to another person because of their rank or birth."},
+  {id:284, domain:"Equality and Hierarchy", text:"People who show greater ability or responsibility should have more say in important matters."},
+  {id:285, domain:"Equality and Hierarchy", text:"Some people are naturally suited to lead and others to follow."},
+  {id:286, domain:"Equality and Hierarchy", text:"A healthy society needs a well-trained elite.", help:"An \"elite\" is a small group with more influence or standing than others."},
+  {id:287, domain:"Equality and Hierarchy", text:"Large differences in wealth or status are harmful even when they are gained legally."},
+  {id:288, domain:"Equality and Hierarchy", text:"Parents are entitled to give their children whatever head start they can."},
+
+  // 17. Governance and Democracy (289-296), Extended only
+  {id:289, domain:"Governance and Democracy", text:"Open competition between political parties does a country more harm than good."},
+  {id:290, domain:"Governance and Democracy", text:"In serious times, national unity matters more than holding contested elections."},
+  {id:291, domain:"Governance and Democracy", text:"Every major public office should be filled, directly or indirectly, by free elections."},
+  {id:292, domain:"Governance and Democracy", text:"People with greater political knowledge should have more voting power."},
+  {id:293, domain:"Governance and Democracy", text:"A government that loses an election must give up power, even if it believes the result will be disastrous."},
+  {id:294, domain:"Governance and Democracy", text:"A wise ruler or ruling group can govern better than competing parties seeking votes."},
+  {id:295, domain:"Governance and Democracy", text:"Ordinary people chosen at random to deliberate on policy can reach sound decisions.", help:"Similar to how a jury is chosen."},
+  {id:296, domain:"Governance and Democracy", text:"Citizens should be able to force a public vote on a law by collecting enough signatures."},
+
+  // 18. Historical Outlook (297-304), Extended only
+  {id:297, domain:"Historical Outlook", text:"Humanity's best age lies in the future, not the past."},
+  {id:298, domain:"Historical Outlook", text:"What is called progress has often destroyed things of greater value than what replaced them."},
+  {id:299, domain:"Historical Outlook", text:"Ways of life that follow old seasonal and generational rhythms are wiser than modern ones."},
+  {id:300, domain:"Historical Outlook", text:"As societies develop, they tend to treat people more fairly."},
+  {id:301, domain:"Historical Outlook", text:"Every gain a society makes is eventually paid for with a new loss."},
+  {id:302, domain:"Historical Outlook", text:"On the whole, people today live under fairer arrangements than their ancestors did."},
+  {id:303, domain:"Historical Outlook", text:"As knowledge grows, societies gradually become wiser."},
+  {id:304, domain:"Historical Outlook", text:"A society renews itself best by returning to its founding principles."},
+
+  // 19. Environmental Philosophy (305-312), Extended only
+  {id:305, domain:"Environmental Philosophy", text:"Large projects such as dams and reservoirs are worth their damage to nature when they greatly improve lives."},
+  {id:306, domain:"Environmental Philosophy", text:"When jobs and prosperity clash with protecting wildlife, people's livelihoods should come first."},
+  {id:307, domain:"Environmental Philosophy", text:"Rivers and forests should have legal rights of their own."},
+  {id:308, domain:"Environmental Philosophy", text:"Endless economic growth on a finite planet is bound to end in serious harm."},
+  {id:309, domain:"Environmental Philosophy", text:"Human ingenuity can overcome the environmental limits that pessimists warn about."},
+  {id:310, domain:"Environmental Philosophy", text:"Humans have no more right to flourish than other living things."},
+  {id:311, domain:"Environmental Philosophy", text:"Some wild areas should be left entirely alone, even if they could be put to valuable use."},
+  {id:312, domain:"Environmental Philosophy", text:"Continued economic growth is compatible with a healthy environment."},
+
+  // 20. Political Change (313-320), Extended only
+  {id:313, domain:"Political Change", text:"Writing a new constitution is often better than amending a deeply flawed one."},
+  {id:314, domain:"Political Change", text:"Political movements should aim to overturn the existing order, not to win concessions from it."},
+  {id:315, domain:"Political Change", text:"Many recent reforms should be undone and earlier arrangements restored."},
+  {id:316, domain:"Political Change", text:"Institutions that have lasted for generations should be changed only with great caution."},
+  {id:317, domain:"Political Change", text:"A period of serious upheaval is a price worth paying for fundamental change."},
+  {id:318, domain:"Political Change", text:"Small changes that can be tested and undone are better than sweeping redesigns."},
+  {id:319, domain:"Political Change", text:"A main task of politics is to protect what previous generations built."},
+  {id:320, domain:"Political Change", text:"Those who benefit from the present order will never give up their position without being forced."}
 ];
 
 /* Scoring direction per question, in question order within each domain.
@@ -217,7 +419,15 @@ export const QUESTION_KEYS = {
   -1,
   -1,
   -1,
-  1
+  1,
+  1,
+  -1,
+  1,
+  -1,
+  -1,
+  1,
+  1,
+  -1
  ],
  "Resource Management": [
   1,
@@ -227,13 +437,29 @@ export const QUESTION_KEYS = {
   0,
   -1,
   1,
-  1
+  1,
+  -1,
+  1,
+  -1,
+  1,
+  -1,
+  1,
+  1,
+  -1
  ],
  "Culture": [
   1,
   1,
   1,
   -1,
+  1,
+  1,
+  -1,
+  -1,
+  1,
+  -1,
+  -1,
+  1,
   1,
   1,
   -1,
@@ -247,7 +473,15 @@ export const QUESTION_KEYS = {
   1,
   -1,
   0,
-  -1
+  -1,
+  -1,
+  1,
+  -1,
+  1,
+  1,
+  -1,
+  -1,
+  1
  ],
  "Nation": [
   1,
@@ -257,6 +491,14 @@ export const QUESTION_KEYS = {
   -1,
   -1,
   0,
+  1,
+  -1,
+  1,
+  -1,
+  -1,
+  1,
+  1,
+  -1,
   1
  ],
  "Foreign Policy": [
@@ -267,7 +509,15 @@ export const QUESTION_KEYS = {
   1,
   -1,
   0,
-  1
+  1,
+  -1,
+  1,
+  -1,
+  -1,
+  1,
+  1,
+  1,
+  -1
  ],
  "Technology": [
   1,
@@ -277,7 +527,15 @@ export const QUESTION_KEYS = {
   -1,
   -1,
   1,
-  1
+  1,
+  1,
+  1,
+  -1,
+  -1,
+  -1,
+  1,
+  1,
+  -1
  ],
  "Social Control": [
   1,
@@ -287,7 +545,15 @@ export const QUESTION_KEYS = {
   -1,
   -1,
   1,
-  -1
+  -1,
+  -1,
+  1,
+  1,
+  -1,
+  -1,
+  -1,
+  1,
+  1
  ],
  "Territorial Organization": [
   1,
@@ -297,7 +563,15 @@ export const QUESTION_KEYS = {
   -1,
   1,
   -1,
-  1
+  1,
+  1,
+  -1,
+  1,
+  -1,
+  1,
+  1,
+  -1,
+  -1
  ],
  "Philosophical Values": [
   1,
@@ -307,6 +581,14 @@ export const QUESTION_KEYS = {
   -1,
   -1,
   0,
+  1,
+  1,
+  -1,
+  1,
+  -1,
+  -1,
+  1,
+  -1,
   1
  ],
  "Ethical Values": [
@@ -316,6 +598,14 @@ export const QUESTION_KEYS = {
   0,
   0,
   -1,
+  1,
+  -1,
+  1,
+  -1,
+  -1,
+  1,
+  -1,
+  1,
   1,
   -1
  ],
@@ -327,7 +617,15 @@ export const QUESTION_KEYS = {
   -1,
   1,
   0,
-  -1
+  -1,
+  1,
+  -1,
+  1,
+  1,
+  -1,
+  -1,
+  -1,
+  1
  ],
  "Metaphysical Outlook": [
   -1,
@@ -337,7 +635,15 @@ export const QUESTION_KEYS = {
   -1,
   1,
   -1,
-  1
+  1,
+  -1,
+  -1,
+  1,
+  -1,
+  1,
+  1,
+  1,
+  -1
  ],
  "Political Economy": [
   0,
@@ -347,7 +653,15 @@ export const QUESTION_KEYS = {
   -1,
   0,
   0,
-  0
+  0,
+  -1,
+  -1,
+  1,
+  1,
+  -1,
+  -1,
+  1,
+  1
  ],
  "Individualism vs Communitarianism": [
   -1,
@@ -357,6 +671,14 @@ export const QUESTION_KEYS = {
   1,
   -1,
   1,
+  1,
+  1,
+  -1,
+  1,
+  -1,
+  -1,
+  1,
+  -1,
   1
  ],
  "Equality and Hierarchy": [
@@ -365,6 +687,14 @@ export const QUESTION_KEYS = {
   -1,
   1,
   -1,
+  1,
+  -1,
+  1,
+  -1,
+  -1,
+  -1,
+  1,
+  1,
   1,
   -1,
   1
@@ -377,7 +707,15 @@ export const QUESTION_KEYS = {
   -1,
   0,
   1,
-  -1
+  -1,
+  -1,
+  -1,
+  1,
+  -1,
+  1,
+  -1,
+  1,
+  1
  ],
  "Historical Outlook": [
   1,
@@ -387,7 +725,15 @@ export const QUESTION_KEYS = {
   0,
   1,
   -1,
-  0
+  0,
+  1,
+  -1,
+  -1,
+  1,
+  -1,
+  1,
+  1,
+  -1
  ],
  "Environmental Philosophy": [
   -1,
@@ -397,7 +743,15 @@ export const QUESTION_KEYS = {
   -1,
   0,
   -1,
-  -1
+  -1,
+  1,
+  1,
+  -1,
+  -1,
+  1,
+  -1,
+  -1,
+  1
  ],
  "Political Change": [
   1,
@@ -407,7 +761,15 @@ export const QUESTION_KEYS = {
   -1,
   0,
   0,
-  0
+  0,
+  -1,
+  -1,
+  1,
+  1,
+  -1,
+  1,
+  1,
+  -1
  ]
 };
 

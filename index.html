@@ -10,12 +10,19 @@
 <div class="container">
   <header>
     <h1>Historical Political Ideology Test</h1>
-    <p>160 questions · 20 domains · 180 ideologies · 7 historical eras</p>
+    <p>40 to 320 questions · 20 domains · 180 ideologies · 7 historical eras</p>
   </header>
 
   <div id="intro" class="card intro-card">
     <p>This test maps your political instincts across twenty domains of theory and practice. After you finish, your answers are compared against 180 major ideologies and placed in the context of seven historical periods from the Enlightenment to the present.</p>
     <p style="font-size:0.85rem; margin-bottom:1.75rem;">There are no right or wrong answers. Answer according to your actual beliefs.</p>
+    <fieldset class="length-options">
+      <legend>Choose a test length</legend>
+      <label><input type="radio" name="testLength" value="extended"><span><strong>Extended</strong>320 questions</span></label>
+      <label><input type="radio" name="testLength" value="long" checked><span><strong>Long</strong>160 questions</span></label>
+      <label><input type="radio" name="testLength" value="standard"><span><strong>Standard</strong>80 questions</span></label>
+      <label><input type="radio" name="testLength" value="short"><span><strong>Short</strong>40 questions</span></label>
+    </fieldset>
     <div class="explore-actions">
       <button class="btn-primary" id="beginBtn">Begin Test</button>
       <button class="btn-secondary" id="exploreBtn">Explore Ideologies</button>
@@ -52,7 +59,7 @@
       <h2>Compare Ideologies</h2>
       <button class="btn-secondary detail-close" id="closeCompareBtn">← Back to Explore</button>
     </div>
-    <p class="subtle-note">Choose two to six ideologies. Scores run from −3 to +3.</p>
+    <p class="subtle-note">Choose two to six ideologies. Scores run from −5 to +5.</p>
     <div id="compareSelectors"></div>
     <button class="btn-secondary detail-close" id="addCompare">+ Add ideology</button>
     <div id="comparisonResults"></div>
@@ -79,14 +86,16 @@
       <button class="btn-secondary" id="prevBtn" disabled>← Previous</button>
       <button class="btn-primary" id="nextBtn" disabled>Next →</button>
     </div>
+    <button type="button" class="help-toggle quit-test" id="quitBtn">Quit test</button>
   </div>
 
   <div id="results" class="hidden">
     <div class="results-header">
       <h2>Your Ideological Profile Across History</h2>
       <p style="color:var(--muted); font-size:0.95rem;">Closest matches in each major historical period, based on your full answer pattern.</p>
+      <p class="subtle-note" id="resultsLength"></p>
     </div>
-    <h3 style="margin-bottom:0.75rem; font-size:1rem; color:var(--muted);">Domain Tendencies (−3 to +3)</h3>
+    <h3 style="margin-bottom:0.75rem; font-size:1rem; color:var(--muted);">Domain Tendencies (−5 to +5)</h3>
     <div class="domain-scores" id="domainScores"></div>
     <h3 style="margin:1.5rem 0 0.75rem; font-size:1rem; color:var(--muted);">Overall Closest Ideologies</h3>
     <div class="top-matches" id="topMatches"></div>
