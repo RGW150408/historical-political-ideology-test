@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Historical Political Ideology Test</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>Historical Political Ideology Test</h1>
+    <p>160 questions · 20 domains · 180 ideologies · 7 historical eras</p>
+  </header>
+
+  <div id="intro" class="card intro-card">
+    <p>This test maps your political instincts across twenty domains of theory and practice. After you finish, your answers are compared against 180 major ideologies and placed in the context of seven historical periods from the Enlightenment to the present.</p>
+    <p style="font-size:0.85rem; margin-bottom:1.75rem;">There are no right or wrong answers. Answer according to your actual beliefs.</p>
+    <div class="explore-actions">
+      <button class="btn-primary" id="beginBtn">Begin Test</button>
+      <button class="btn-secondary" id="exploreBtn">Explore Ideologies</button>
+    </div>
+  </div>
+
+  <section id="explore" class="card explore-panel hidden" aria-label="Explore Ideologies">
+    <div class="detail-head">
+      <div>
+        <h2>Explore Ideologies</h2>
+        <p class="subtle-note">Browse the ideology database by historical period or alphabetically.</p>
+      </div>
+      <div class="explore-actions" style="margin-top:0">
+        <button class="btn-primary detail-close" id="openCompareBtn">Compare Ideologies</button>
+        <button class="btn-secondary detail-close" id="closeExploreBtn">Back</button>
+      </div>
+    </div>
+    <div class="explore-toolbar">
+      <input id="ideologySearch" type="search" placeholder="Search ideology names…" aria-label="Search ideologies">
+      <select id="browseMode" aria-label="Browse mode">
+        <option value="era">Browse by historical era</option>
+        <option value="alpha">Browse alphabetically</option>
+      </select>
+    </div>
+    <div id="eraTabs" class="era-tabs"></div>
+    <div id="exploreCount" class="explore-count" aria-live="polite"></div>
+    <div id="ideologyList" class="ideology-grid"></div>
+    <div id="precursorList"></div>
+    <div id="ideologyDetail" class="ideology-page hidden"></div>
+  </section>
+
+  <section id="compare" class="card explore-panel hidden" aria-label="Compare Ideologies">
+    <div class="detail-head">
+      <h2>Compare Ideologies</h2>
+      <button class="btn-secondary detail-close" id="closeCompareBtn">← Back to Explore</button>
+    </div>
+    <p class="subtle-note">Choose two to six ideologies. Scores run from −3 to +3.</p>
+    <div id="compareSelectors"></div>
+    <button class="btn-secondary detail-close" id="addCompare">+ Add ideology</button>
+    <div id="comparisonResults"></div>
+  </section>
+
+  <div id="quiz" class="hidden">
+    <div class="progress-wrap">
+      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+      <div class="progress-text">
+        <span id="progressLabel">Question 1 of 160</span>
+        <span id="domainLabel"></span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="domain-tag" id="domainTag"></div>
+      <div class="question-text" id="questionText"></div>
+      <div class="help">
+        <button type="button" class="help-toggle" id="helpToggle" aria-expanded="false" aria-controls="helpText">What does this mean?</button>
+        <p class="help-text hidden" id="helpText"></p>
+      </div>
+      <div class="scale" id="scaleOptions"></div>
+    </div>
+    <div class="nav">
+      <button class="btn-secondary" id="prevBtn" disabled>← Previous</button>
+      <button class="btn-primary" id="nextBtn" disabled>Next →</button>
+    </div>
+  </div>
+
+  <div id="results" class="hidden">
+    <div class="results-header">
+      <h2>Your Ideological Profile Across History</h2>
+      <p style="color:var(--muted); font-size:0.95rem;">Closest matches in each major historical period, based on your full answer pattern.</p>
+    </div>
+    <h3 style="margin-bottom:0.75rem; font-size:1rem; color:var(--muted);">Domain Tendencies (−3 to +3)</h3>
+    <div class="domain-scores" id="domainScores"></div>
+    <h3 style="margin:1.5rem 0 0.75rem; font-size:1rem; color:var(--muted);">Overall Closest Ideologies</h3>
+    <div class="top-matches" id="topMatches"></div>
+    <h3 style="margin:1.75rem 0 0.75rem; font-size:1rem; color:var(--muted);">Historical Placement</h3>
+    <div id="periodResults"></div>
+    <button class="restart" id="restartBtn">Take Test Again</button>
+  </div>
+</div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
