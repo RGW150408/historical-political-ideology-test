@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.js",
+    "build:profiles": "node scripts/build-profiles.js",
+    "test:browser": "python3 tests/browser_test.py"
+  }
+}

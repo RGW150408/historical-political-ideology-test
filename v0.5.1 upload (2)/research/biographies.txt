@@ -1,0 +1,725 @@
+# Biographies shown on each person page. Six lines per person, in this order:
+# B background, I main ideas, W works and contributions, P political activity and influence,
+# D how views developed, S why the scores look as they do.
+# Written from general knowledge, informed by the sources in people-profiles.txt where those were read.
+# Dates, titles and claims have not all been checked against a source.
+
+@john-locke
+B: Born in Somerset in 1632, Locke studied at Oxford and trained in medicine. He worked closely with the Earl of Shaftesbury and lived through civil war, restoration and the upheavals that ended in the Glorious Revolution of 1688. He spent several years in exile in the Netherlands.
+I: People have natural rights to life, liberty and property before any government exists. Government rests on consent, holds power in trust, and may be resisted if it betrays that trust. Knowledge comes from experience, and civil rulers cannot force belief.
+W: Two Treatises of Government; A Letter Concerning Toleration; An Essay Concerning Human Understanding; Some Thoughts Concerning Education.
+P: He held government posts, including on the Board of Trade, and had a hand in colonial affairs. His political theory became a foundation of liberalism and was widely drawn on by American revolutionaries. His record includes links to the slave trade that sit awkwardly with his language of natural freedom.
+D: Early writings favoured stronger civil authority over religious practice. He later moved to defending toleration and limits on power.
+S: Limited authority, secure property and individual rights drive his scores. His toleration had limits, so Social Control is only moderately libertarian.
+
+@jean-jacques-rousseau
+B: Born in Geneva in 1712, Rousseau had little formal schooling and worked as a servant, tutor and music copyist before winning fame in Paris. He often quarrelled with other Enlightenment writers and spent later years moving to escape censure.
+I: Humans are naturally capable of compassion, but unequal society breeds vanity and dependence. Legitimate law expresses the general will of citizens who rule themselves. Freedom means living under laws one has helped to make.
+W: Discourse on the Sciences and Arts; Discourse on Inequality; The Social Contract; Emile; Confessions.
+P: He held no major office, though he drafted proposals for Corsica and Poland. Revolutionaries, republicans, democrats and critics of them all have claimed or attacked his legacy, and Romanticism owes much to him.
+D: His work moves from a sharp critique of civilisation to plans for institutions and education that might remedy it.
+S: Popular sovereignty and hostility to inequality give strong democratic and egalitarian scores. His civic religion and close-knit community raise the communitarian and social regulation scores.
+
+@voltaire
+B: Born in Paris in 1694 as Francois-Marie Arouet, he was imprisoned in the Bastille and later spent time in England, which impressed him with its relative freedom. He lived his last decades mostly at Ferney, near Geneva.
+I: Religious fanaticism and clerical privilege cause cruelty. Free expression, toleration, science and commerce improve life. Reform was more likely to come from an enlightened ruler than from the common people.
+W: Letters on the English; Candide; Treatise on Tolerance; Philosophical Dictionary.
+P: He campaigned for victims of judicial injustice, most famously the Calas family, and corresponded with rulers including Frederick the Great and Catherine the Great. He became a symbol of anticlerical Enlightenment. His writing also contains serious prejudices, including against Jews.
+D: His early optimism was tempered after the 1755 Lisbon earthquake, and his campaigning grew more direct in old age.
+S: Toleration and free speech give very low Social Control; reason against superstition gives a high rationalist score. Distrust of popular rule keeps his democracy score negative.
+
+@montesquieu
+B: Charles-Louis de Secondat, born near Bordeaux in 1689, was a nobleman and magistrate who travelled widely in Europe, including England.
+I: Liberty depends on dividing power so that one power checks another. Laws should suit a people's history, climate and customs. Despotism rules by fear, and moderate government needs intermediate bodies.
+W: Persian Letters; Considerations on the Romans; The Spirit of the Laws.
+P: He sat in the parlement of Bordeaux. His account of separated powers influenced the framers of the United States Constitution and later constitutionalists, and his comparative method is an early form of social science.
+D: The satire of the Persian Letters gave way to a large comparative study of institutions.
+S: Separation of powers gives strongly limited authority. His defence of the nobility as a check explains the mild acceptance of hierarchy, and his caution about changing laws raises Political Change.
+
+@adam-smith
+B: Born in Kirkcaldy in 1723, Smith studied at Glasgow and Oxford and became professor of moral philosophy at Glasgow. He was part of the Scottish Enlightenment and a friend of David Hume.
+I: Sympathy underlies moral judgment. Division of labour and open exchange raise living standards. Government should provide defence, justice and useful public works and schooling, while watching for merchants who seek monopoly.
+W: The Theory of Moral Sentiments; The Wealth of Nations; lectures on jurisprudence.
+P: He advised on policy and served as a commissioner of customs in Scotland. He is widely treated as a founder of economics, though later users often narrow his thought to free markets alone.
+D: He kept revising the Theory of Moral Sentiments until his death in 1790, adding warnings about admiring the rich.
+S: Support for markets with a real public role puts Economics positive but not at the extreme. His concern for labourers keeps Equality and Hierarchy slightly egalitarian.
+
+@immanuel-kant
+B: Born in 1724 in Konigsberg, where he spent his whole life, Kant taught at the university and led a famously regular existence.
+I: Persons must be treated as ends, never merely as means. Freedom under universal law is the basis of right. Peace requires republican constitutions, a federation of free states and a cosmopolitan right of hospitality.
+W: Critique of Pure Reason; Groundwork of the Metaphysics of Morals; What is Enlightenment?; Toward Perpetual Peace; Metaphysics of Morals.
+P: He held no political office. His ethics and international theory shape modern discussions of rights and of international organisations. Some of his remarks on race and women conflict with his universal principles.
+D: His critical philosophy came late, from the 1780s. His views on race appear to have shifted in the 1790s, though scholars disagree how far.
+S: Duty and equal dignity give high Ethical Values and rationalism. Rejection of revolution explains why he favours reform, and Perpetual Peace drives the cosmopolitan scores.
+
+@david-hume
+B: Born in Edinburgh in 1711, Hume was a philosopher, essayist and historian who also served as a librarian and diplomatic secretary. His religious scepticism cost him university posts.
+I: Reason alone cannot motivate action or prove cause and effect; habit and sentiment do much of the work. Justice and property are useful conventions. Settled institutions deserve respect, and political fanaticism is dangerous.
+W: A Treatise of Human Nature; Enquiries; Essays Moral, Political and Literary; The History of England; Dialogues Concerning Natural Religion.
+P: His influence runs through empiricism, utilitarian thought and conservative caution. An essay footnote expresses openly racist views, which have affected how he is remembered.
+D: After the Treatise sold poorly he turned to essays and history, which brought him fame.
+S: Scepticism gives low scores on Philosophical Values and Metaphysical Outlook. Suspicion of violent innovation raises Political Change towards continuity.
+
+@denis-diderot
+B: Born in Langres in 1713, Diderot moved to Paris and earned his living by writing and translating. His early work led to a spell in prison.
+I: Knowledge should be gathered and shared to make people better and freer. Nature can be understood materially. Sovereignty belongs to the nation, and colonial cruelty and despotism deserve condemnation.
+W: The Encyclopedie, which he edited for over twenty years; Rameau's Nephew; Jacques the Fatalist; contributions to Raynal's History of the Two Indies.
+P: He visited Catherine the Great and urged reform, then wrote a sharp critique of her Instruction. The Encyclopedie became a central work of the Enlightenment.
+D: He moved from deism towards materialism, and his political writing grew more radical in the 1770s.
+S: Materialism and faith in knowledge give secular and rationalist scores. His criticism of despotism and empire pushes Authority and Foreign Policy downwards.
+
+@thomas-paine
+B: Born in England in 1737, Paine worked as a corset maker and excise officer before emigrating to America in 1774. He later took part in the French Revolution.
+I: Hereditary rule is absurd. Each generation may govern itself. Republican government and natural rights should be explained in plain language, and the state can help the young, old and poor.
+W: Common Sense; The American Crisis; Rights of Man; The Age of Reason; Agrarian Justice.
+P: His pamphlets rallied support for American independence. He sat in the French National Convention, was imprisoned during the Terror, and died in New York in 1809, unpopular for his attack on organised religion.
+D: He moved from independence and republicanism to proposals for social provision and a critique of revealed religion.
+S: Radical democracy and rejection of hereditary rank give high popular rule and egalitarian scores. His commercial outlook keeps Economics from the collective end.
+
+@thomas-jefferson
+B: A Virginia planter and lawyer born in 1743, Jefferson was a slaveholder all his life.
+I: Natural rights, religious freedom, limited federal government and an independent farming citizenry. Education sustains republics.
+W: The Declaration of Independence; the Virginia Statute for Religious Freedom; Notes on the State of Virginia; founder of the University of Virginia.
+P: Governor of Virginia, minister to France, secretary of state, vice president and third president. He led the Democratic-Republicans and made the Louisiana Purchase. His ideals of equality contrast starkly with his ownership of people.
+D: As president he used federal power more freely than his earlier principles suggested, and his criticism of slavery did not lead to action.
+S: Limited government and local power give low Authority and Territorial Organization. Equality and Hierarchy reflects both the Declaration and his slaveholding.
+
+@frederick-the-great
+B: King of Prussia from 1740 to 1786, born in 1712. He had a harsh upbringing under a military-minded father and loved French letters and music.
+I: The ruler is the first servant of the state and must govern personally in its interest. Religions may be tolerated. The nobility is the backbone of army and state.
+W: Anti-Machiavel; Political Testaments of 1752 and 1768; histories and philosophical writings; legal and administrative reforms.
+P: He seized Silesia, fought the Seven Years War and took part in the first partition of Poland, making Prussia a great power. He is often cited as an enlightened absolutist.
+D: The young author who attacked amoral statecraft became a ruler who practised hard power politics, and his private testament is frank about it.
+S: Absolute rule gives very low democracy and high authority. Wars of expansion raise Foreign Policy, while scepticism and toleration give a secular score.
+
+@catherine-the-great
+B: Born a German princess in 1729, Catherine took the Russian throne in 1762 through a coup against her husband and ruled until 1796.
+I: Law should be clear and humane, drawing on Montesquieu and Beccaria, yet Russia's size requires an autocrat.
+W: The Nakaz, or Instruction, of 1767; provincial and municipal reforms; support for schools, publishing and the arts.
+P: She expanded the empire south and west, including through the partitions of Poland, and crushed the Pugachev rising. Noble privileges grew and serfdom spread.
+D: Early enthusiasm for Enlightenment reform cooled after rebellion, and sharply after the French Revolution, with tighter censorship.
+S: Her own defence of autocracy gives very high Authority. Expansion and serfdom explain the Foreign Policy, hierarchy and ethics scores.
+
+@david-ricardo
+B: Born in London in 1772 to a Sephardic Jewish family, Ricardo made a fortune as a stockbroker before turning to political economy.
+I: Rent, wages and profit are governed by economic laws. Comparative advantage makes trade beneficial to both sides. The Corn Laws raised food costs and squeezed profits.
+W: On the Principles of Political Economy and Taxation; essays on currency and on the price of corn.
+P: As an MP from 1819 he supported free trade, parliamentary reform, the secret ballot and religious toleration. Both later free-market economists and Marx built on his analysis.
+D: His interest grew from monetary questions to a general theory; in later editions he admitted machinery could harm workers.
+S: Free trade and market allocation give high economic scores, and his abstract method a high rationalist score. Support for reform raises democracy.
+
+@thomas-malthus
+B: An English clergyman and economist born in 1766, Malthus taught political economy at the East India Company college.
+I: Population tends to grow faster than food supply, so poverty cannot be abolished simply by redistribution. He favoured moral restraint.
+W: An Essay on the Principle of Population, in many revised editions; Principles of Political Economy.
+P: His arguments shaped debate over the Poor Laws and influenced Darwin. He defended the Corn Laws, unlike his friend Ricardo. Later movements have used his name in ways he would not recognise.
+D: The stark first edition of 1798 was softened by later editions that stressed restraint.
+S: Limits to growth give a low Environmental Philosophy and a sceptical Historical Outlook. Anglican faith and acceptance of rank shape the other scores.
+
+@jeremy-bentham
+B: Born in London in 1748, Bentham trained in law and devoted his life to reforming it.
+I: The measure of right and wrong is the greatest happiness of the greatest number. Laws should be rational, codified and tested by their effects. Natural rights he dismissed as nonsense.
+W: An Introduction to the Principles of Morals and Legislation; plans for a Panopticon prison; many codification projects.
+P: He inspired the philosophical radicals and influenced law, prison and administrative reform. He supported wide suffrage, women's interests and the decriminalisation of homosexuality in unpublished work.
+D: He became more democratic after about 1808, partly through James Mill.
+S: Utility gives high rationalism and equal concern. His surveillance schemes explain why Social Control is not strongly libertarian despite his liberal positions.
+
+@robert-owen
+B: Born in Wales in 1771, Owen rose from shop assistant to manage and own cotton mills, notably at New Lanark.
+I: Character is formed by circumstances, so better conditions and education make better people. Cooperative communities could replace competition.
+W: A New View of Society; factory reform campaigns; early infant schools; the New Harmony community in Indiana.
+P: He inspired the cooperative movement and early trade unionism and is often called a founder of British socialism. New Harmony failed within a few years.
+D: He moved from paternalist reform at his own mill to a sweeping critique of religion, property and competition, and late in life turned to spiritualism.
+S: Cooperation and common stewardship give collective economic scores. His reliance on planned environments explains the modest social regulation and elite guidance.
+
+@charles-fourier
+B: A French commercial clerk born in 1772, Fourier developed an elaborate social theory in relative isolation.
+I: Human passions should be harmonised, not repressed. People should live in cooperative communities called phalansteries, with varied and attractive work. Women's freedom measures social progress.
+W: Theory of the Four Movements; The New Industrial World.
+P: He led no movement in office, but followers founded communities in France and the United States. Marx and Engels grouped him with the utopian socialists.
+D: His system was broadly consistent; later works toned down the more fanciful and sexual themes.
+S: Voluntary community and free personal life give low Authority and Social Control. He kept capital investors in his scheme, so Economics is not at the collective extreme.
+
+@henri-de-saint-simon
+B: A French aristocrat born in 1760, Saint-Simon served in the American War of Independence and lived through the Revolution.
+I: Society should be run by the productive classes and by experts in science and industry, to improve the condition of the poorest. History advances through stages.
+W: The Industrial System; The New Christianity.
+P: His followers promoted banking, railways and grand engineering, and his ideas fed into both socialism and positivism.
+D: His late work gave moral and religious language to what began as a scientific and industrial programme.
+S: Technology and progress score very high. Rule by experts gives a negative democracy score, and organised industry a communitarian one.
+
+@edmund-burke
+B: Born in Dublin in 1729, Burke became a writer and Whig MP in London.
+I: Societies are inheritances linking the dead, living and unborn. Abstract theory is a poor guide to politics; prudence and custom are better. Change should repair rather than demolish.
+W: Thoughts on the Cause of the Present Discontents; speeches on America and India; Reflections on the Revolution in France.
+P: He defended conciliation with America, pursued the impeachment of Warren Hastings and opposed the French Revolution. He is widely seen as a founder of modern conservatism.
+D: A reformer on America, Ireland and India, he became the fiercest critic of revolution after 1789.
+S: Tradition and scepticism of abstract reason give the Culture and Philosophical Values scores. His reforming side keeps Authority moderate.
+
+@mary-wollstonecraft
+B: Born in London in 1759, Wollstonecraft supported herself as a governess, teacher and professional writer.
+I: Women possess reason and virtue on the same terms as men, and unequal education makes them appear otherwise. Hereditary rank corrupts.
+W: A Vindication of the Rights of Men; A Vindication of the Rights of Woman; Thoughts on the Education of Daughters; travel letters from Scandinavia.
+P: She answered Burke and observed revolutionary France. She died in 1797 after giving birth to the future Mary Shelley. She is a founding figure of feminist thought.
+D: Her experience of the Terror tempered her revolutionary hopes without ending her commitment to equality.
+S: Equality and rational education give egalitarian and rationalist scores. Her religious faith places Metaphysical Outlook on the spiritual side.
+
+@william-wilberforce
+B: Born in Hull in 1759 to a merchant family, he entered Parliament at 21 and became an evangelical Christian in the mid-1780s.
+I: Public life should be governed by Christian morality. The slave trade was a national sin. Manners needed reform from the top of society downward.
+W: A Practical View of Christianity; two decades of bills against the slave trade, which passed in 1807; charitable and missionary societies.
+P: An independent MP close to Pitt, he led the parliamentary abolition campaign within the Clapham circle. He also backed a society to suppress vice and repressive measures against radicals.
+D: Early sympathy for electoral and penal reform was followed by caution after the French Revolution, while his antislavery commitment deepened.
+S: Faith gives a very high spiritual score, and moral reform a fairly high social regulation one. Abolition drives the high concern for others.
+
+@robert-peel
+B: Born in 1788, the son of a wealthy cotton manufacturer, Peel entered Parliament at 21.
+I: Sound administration and careful reform preserve institutions. Policy should follow practical evidence, even when that means changing one's mind.
+W: The Metropolitan Police; criminal law consolidation; the Tamworth Manifesto; the Bank Charter Act; repeal of the Corn Laws.
+P: Home secretary and twice prime minister, he shaped the Conservative Party and then split it over the Corn Laws in 1846.
+D: He reversed himself on Catholic emancipation in 1829 and on agricultural protection in the 1840s.
+S: Free trade gives market-leaning economic scores. Reform to preserve explains Political Change and the institutional Praxis score.
+
+@alexander-hamilton
+B: Born in the Caribbean, he came to New York as a young man, served as Washington's aide and became a lawyer.
+I: A strong federal government with an energetic executive, sound public credit and support for manufacturing would secure the republic.
+W: Much of The Federalist; reports on public credit, a national bank and manufactures.
+P: First secretary of the treasury and leader of the Federalists, he built the financial foundations of the United States. He was killed in a duel with Aaron Burr in 1804.
+D: His proposals grew bolder in office; he had argued for stronger central power since the war.
+S: Central authority, a strong nation and active development give high scores there. Trust in the propertied explains the hierarchy score.
+
+@napoleon-bonaparte
+B: Born in Corsica in 1769, he rose through the revolutionary army and seized power in 1799.
+I: Order, merit and a strong central state. Legal equality without political freedom. Religion as a support of social stability.
+W: The Civil Code; a centralised prefect system; the Concordat with the Church; schools for state service.
+P: First consul and then emperor, he conquered much of Europe at enormous human cost before defeat in 1815. He restored slavery in French colonies in 1802.
+D: He moved from republican general to hereditary emperor, and offered a more liberal constitution only in 1815.
+S: Centralisation, censorship and war give very high authority, control and assertiveness scores. Legal reform explains the rationalist score.
+
+@karl-marx
+B: Born in Trier in 1818, Marx studied philosophy, worked as a radical journalist and lived in exile, mostly in London.
+I: History is driven by conflict between classes rooted in the mode of production. Capitalism exploits labour and will give way to a classless society.
+W: The Communist Manifesto, with Engels; The Eighteenth Brumaire; Capital.
+P: He helped lead the First International. His ideas shaped socialist and communist movements worldwide; states later claiming his name did things he did not design.
+D: Early humanist writing on alienation gave way to detailed economic analysis. He later thought peaceful paths might be possible in some countries.
+S: Abolition of private capital gives the most collective economic scores. Materialism and a theory of stages give secular and progressive ones.
+
+@friedrich-engels
+B: Born in 1820 into a German textile family, Engels managed the family business in Manchester while supporting Marx.
+I: Industrial capitalism degrades workers. History can be studied materially, and the state reflects class rule.
+W: The Condition of the Working Class in England; The Communist Manifesto, with Marx; Anti-Duhring; The Origin of the Family.
+P: He took part in the 1849 uprisings, edited the later volumes of Capital and advised socialist parties after Marx died.
+D: In old age he gave more weight to elections and legal organisation as tools for workers.
+S: His scores closely follow Marx: social ownership, equality, secular materialism and revolutionary change.
+
+@maximilien-robespierre
+B: A provincial lawyer born in Arras in 1758, he became the leading Jacobin of the French Revolution.
+I: A republic rests on civic virtue and popular sovereignty. In revolutionary emergency, he argued, virtue needed terror.
+W: Speeches on suffrage, subsistence and revolutionary government; the cult of the Supreme Being.
+P: As a member of the Committee of Public Safety in 1793-94 he helped direct the Terror, in which many thousands died, before he was overthrown and executed.
+D: An early opponent of the death penalty and of war, he came to defend mass political execution.
+S: Popular sovereignty and equality score high, but so do authority and social control, reflecting the gap between principle and practice.
+
+@simon-bolivar
+B: Born in Caracas in 1783 into a wealthy creole family, he was influenced by Enlightenment writing and travel in Europe.
+I: Spanish America should be independent and, ideally, united. New republics needed strong executives because colonial rule had not prepared citizens for self-government.
+W: The Jamaica Letter; the Angostura Address; the Bolivian constitution.
+P: He led campaigns that freed much of northern South America and served as president of Gran Colombia, which broke apart. He died in 1830.
+D: His emphasis on strong central authority increased, and he took dictatorial powers in 1828.
+S: Independence and unity give high national scores, and armed revolution an extra-institutional Praxis score. His distrust of popular rule explains the mixed democracy and high authority scores.
+
+@otto-von-bismarck
+B: A Prussian Junker born in 1815, he began as a fierce royalist and became minister president in 1862.
+I: The interests of the state come before doctrine. Power and timing decide great questions, and monarchy must keep the initiative.
+W: The unification of Germany; compulsory sickness, accident and old-age insurance.
+P: He fought three wars, served as imperial chancellor until 1890, attacked the Catholic Church in the Kulturkampf and banned socialist organisations, while offering social insurance to win workers' loyalty.
+D: After unification he sought to keep European peace, and he swapped liberal allies for protectionist and conservative ones in the late 1870s.
+S: Executive dominance and state action give high authority. Realism over principle produces the strongly self-interested ethics score.
+
+@giuseppe-mazzini
+B: Born in Genoa in 1805, Mazzini spent much of his life in exile as a revolutionary writer and organiser.
+I: Free nations, organised as democratic republics, are steps towards a brotherhood of humanity. Duty matters as much as rights, and politics has a religious meaning.
+W: The Duties of Man; the founding of Young Italy and Young Europe.
+P: He organised many risings and was a leader of the Roman Republic of 1849. He inspired nationalists and democrats well beyond Italy.
+D: He kept his republicanism when unification came under a monarchy, and criticised both class-war socialism and pure individualism.
+S: Nation combined with humanity gives a positive but not exclusive national score. Faith and duty explain the spiritual and communitarian scores.
+
+@giuseppe-garibaldi
+B: Born in Nice in 1807, a sailor turned guerrilla commander who fought in South America and Italy.
+I: National liberation, republican sympathy, anticlericalism and solidarity with oppressed peoples.
+W: The defence of Rome in 1849; the Expedition of the Thousand in 1860; memoirs.
+P: His conquest of Sicily and Naples was decisive for Italian unification. He handed his gains to the king, sat in parliament and later voiced support for the International.
+D: He accepted monarchy as the price of unity, and grew more sympathetic to social reform and peace causes in later life.
+S: Armed action gives an extra-institutional Praxis score. Liberation and anticlericalism give national, secular and egalitarian scores.
+
+@abraham-lincoln
+B: Born in Kentucky in 1809 to a poor family, largely self-taught, he became an Illinois lawyer and Whig politician.
+I: Slavery is wrong and should not spread. The Union is perpetual. Government should help people to rise through their own labour.
+W: The Lincoln-Douglas debates; the Emancipation Proclamation; the Gettysburg Address; the second inaugural; support for railways and land grants.
+P: First Republican president, he led the Union through the Civil War and pushed the amendment abolishing slavery. He was assassinated in 1865.
+D: He moved from opposing the spread of slavery, without seeking equal rights, to emancipation and limited support for black suffrage.
+S: Preserving the Union gives strong national and central scores. War measures raise authority, and emancipation the ethical score.
+
+@john-stuart-mill
+B: Born in London in 1806 and intensively educated by his father, Mill worked for the East India Company for decades.
+I: The only good reason to restrain an adult is to prevent harm to others. Happiness includes higher qualities of life. Women should be equal, and representative government develops citizens.
+W: A System of Logic; Principles of Political Economy; On Liberty; Utilitarianism; Considerations on Representative Government; The Subjection of Women.
+P: As an MP from 1865 to 1868 he proposed votes for women. He is central to modern liberalism, though he also defended British rule in India.
+D: He became more sympathetic to cooperatives and some socialist ideas, partly with Harriet Taylor Mill.
+S: The harm principle gives very low Social Control and authority. Individuality explains the individualist score, and openness to cooperation keeps Economics near the middle.
+
+@klemens-von-metternich
+B: Born in 1773 to a noble family from the Rhineland, he became Austria's foreign minister in 1809 and later chancellor.
+I: Stability depends on legitimate monarchy, established religion and a balance of power. Revolution and nationalism threaten order.
+W: A leading part in the Congress of Vienna; the Carlsbad Decrees; the system of great-power congresses.
+P: He dominated Central European diplomacy and censorship until the revolution of 1848 drove him from office.
+D: His outlook stayed remarkably consistent, though he privately favoured some administrative reform.
+S: Preservation, censorship and intervention against revolts give high continuity, control and authority, with low democracy and national scores.
+
+@toussaint-louverture
+B: Born enslaved in Saint-Domingue around 1743, he was free before the revolution and became its foremost general.
+I: Slavery must never return. Saint-Domingue needed self-government within the French sphere, order and a working plantation economy.
+W: The Constitution of 1801; labour regulations; military and diplomatic leadership.
+P: He defeated rivals and foreign forces and governed the colony. Napoleon's expedition seized him, and he died in a French prison in 1803. Haiti became independent in 1804.
+D: He first fought for Spain before joining republican France when it abolished slavery, then ruled with increasing personal power.
+S: Ending slavery gives a revolutionary score and strong concern for others. Compulsory labour and lifetime rule give high control and authority, and keep equality only moderately egalitarian.
+
+@vladimir-lenin
+B: Born in 1870, he became a Marxist after his brother was executed, and spent years in Siberia and exile.
+I: A disciplined vanguard party must lead the workers. Imperialism is a stage of capitalism. The old state must be destroyed and replaced by proletarian dictatorship.
+W: What Is to Be Done?; Imperialism; The State and Revolution.
+P: He led the Bolshevik seizure of power in 1917 and founded the Soviet state, using one-party rule, the secret police and the Red Terror.
+D: War Communism gave way in 1921 to the New Economic Policy, allowing limited markets.
+S: Social ownership and revolution score at the extreme. Party dictatorship explains very low democracy and high control.
+
+@joseph-stalin
+B: Born in Georgia in 1878, a former seminary student turned Bolshevik organiser.
+I: Socialism could be built in one country, class struggle sharpens as it advances, and the party state must be obeyed.
+W: Foundations of Leninism; the five-year plans; forced collectivisation.
+P: He ruled the Soviet Union from the late 1920s to 1953. His policies industrialised the country and caused famine, mass deportation, the Gulag and the Great Terror, with millions of deaths. The USSR played a central part in defeating Nazi Germany.
+D: He revived Russian national themes, especially during the war, and extended Soviet control over Eastern Europe.
+S: State ownership and central control score at the extreme, and the ethics score reflects mass killing in pursuit of ends.
+
+@adolf-hitler
+B: Born in Austria in 1889, a failed art student and First World War soldier who took over a small party in Munich.
+I: A racist and antisemitic worldview of struggle between peoples, a leader with total authority and conquest of living space.
+W: Mein Kampf; the construction of a one-party dictatorship.
+P: Chancellor from 1933, he destroyed democracy, began the Second World War in Europe and directed the Holocaust, the murder of six million Jews, along with the mass murder of others.
+D: The core ideas were set out in the 1920s; early anticapitalist party rhetoric was sidelined in favour of alliance with business and army.
+S: Dictatorship, extreme nationalism, war and rejection of equal human worth produce scores at several extremes. Economics is mixed because private ownership continued under state direction.
+
+@benito-mussolini
+B: Born in 1883, a socialist journalist who broke with his party over the First World War.
+I: The state is supreme and the nation is forged through discipline and struggle. Corporations were to replace class conflict.
+W: The Doctrine of Fascism, written with Giovanni Gentile; the corporative state; the Lateran agreements.
+P: He ruled Italy from 1922 to 1943, crushed opposition, waged brutal colonial wars, adopted racial laws and allied with Hitler. He was executed in 1945.
+D: He moved from revolutionary socialism to nationalism, from early free-market policy to heavy state intervention.
+S: State supremacy and expansion give extreme authority and assertiveness. Shifting economic policy explains a middling Economics score.
+
+@woodrow-wilson
+B: A Virginia-born political scientist, born in 1856, who led Princeton and governed New Jersey.
+I: Progressive regulation at home; self-determination, open diplomacy and a league of nations abroad.
+W: Congressional Government; the Federal Reserve and antitrust laws; the Fourteen Points; the League of Nations.
+P: President from 1913 to 1921, he took the United States into the First World War. His government restricted dissent and extended segregation in federal offices.
+D: He campaigned on keeping out of the war, then presented intervention as a fight for democracy.
+S: Internationalism and intervention shape the Nation and Foreign Policy scores. Wartime repression and segregation temper the liberty and equality scores.
+
+@franklin-d-roosevelt
+B: Born in 1882 into a wealthy New York family, he was disabled by paralytic illness at 39 and later governed New York.
+I: Government has a duty to provide security against economic disaster, while keeping capitalism and democracy.
+W: The New Deal; Social Security; the Four Freedoms; plans for the United Nations.
+P: President from 1933 to 1945, he led through the Depression and most of the Second World War. His government interned Japanese Americans.
+D: He began with pragmatic experiment and moved to a clearer language of economic rights, and from restraint to leadership abroad.
+S: Active federal government gives public-leaning economic and central scores. War leadership raises Foreign Policy.
+
+@john-maynard-keynes
+B: A Cambridge economist born in 1883, also a civil servant, investor and patron of the arts.
+I: Markets can settle into mass unemployment, so governments should sustain demand and investment. Capitalism should be managed, not replaced.
+W: The Economic Consequences of the Peace; The End of Laissez-Faire; The General Theory.
+P: He advised the Treasury and helped design the postwar Bretton Woods order. Keynesian policy guided many governments for decades.
+D: He moved from orthodox free trade towards active management as the interwar slump continued.
+S: A managed market economy places Economics near the centre. Liberal personal values explain the low control score, and trust in informed management the rationalist one.
+
+@mahatma-gandhi
+B: Born in Gujarat in 1869, trained as a lawyer in London, he developed nonviolent resistance while in South Africa.
+I: Truth and nonviolence are inseparable. Self-rule begins with self-discipline. Village economies are better than industrial mass society, and the wealthy hold property as trustees.
+W: Hind Swaraj; his autobiography; the Salt March and mass civil disobedience.
+P: He led India's independence movement and campaigned against untouchability and for religious unity. He was assassinated in 1948.
+D: His views on caste and race changed over time and remain debated.
+S: Village self-government and restraint give very low central, technology and growth scores. Faith and nonviolence shape the spiritual, ethical and foreign policy scores.
+
+@mustafa-kemal-ataturk
+B: Born in Salonica in 1881, an Ottoman army officer who led resistance after the First World War.
+I: A sovereign, secular, modern nation state guided by science.
+W: The Turkish Republic; the abolition of the caliphate; legal, alphabet and education reforms; votes for women.
+P: First president from 1923 to 1938 in an effectively one-party state, he suppressed opposition and Kurdish revolts.
+D: Economic policy shifted towards state-led development around 1930.
+S: Secularism and modernisation give very high cultural change and secular scores. Nation building and one-party rule give high national and authority scores.
+
+@sun-yat-sen
+B: Born in Guangdong in 1866, educated partly in Hawaii and Hong Kong, he trained as a doctor before turning to revolution.
+I: The Three Principles of the People: nationalism, democracy and the people's livelihood, with a period of party tutelage.
+W: The Three Principles of the People; plans for national development.
+P: He was provisional president of the Chinese republic in 1912 and built the Kuomintang. Both Nationalists and Communists honour him.
+D: After setbacks he reorganised his party on Soviet lines in the 1920s and accepted cooperation with Communists.
+S: National revival and development score high. Guided democracy and land reform give mixed democracy and economic scores.
+
+@leon-trotsky
+B: Born in Ukraine in 1879, a revolutionary writer and orator.
+I: Permanent revolution: socialism must spread internationally. Bureaucracy had degenerated the Soviet state.
+W: Results and Prospects; History of the Russian Revolution; The Revolution Betrayed.
+P: He led the October insurrection and built the Red Army, using severe repression. Stalin expelled him, and an agent killed him in Mexico in 1940.
+D: A critic of Lenin's party model before 1917, he joined him, and later attacked Stalinist bureaucracy.
+S: Internationalism and revolution score at the extreme. His defence of revolutionary force explains authority and ethics scores that are not libertarian.
+
+@rosa-luxemburg
+B: Born in Russian-ruled Poland in 1871, she moved to Germany and became a leading Marxist theorist.
+I: Revolution must rest on the mass action and democratic freedom of workers. Capitalism drives imperialism and war. National self-determination was a distraction.
+W: Reform or Revolution; The Mass Strike; The Accumulation of Capital.
+P: She opposed the First World War, was imprisoned, and helped found the Communist Party of Germany. Right-wing paramilitaries murdered her in 1919.
+D: She welcomed the Russian Revolution while criticising Bolshevik suppression of freedom.
+S: Internationalism and mass democracy set her apart from Lenin: similar economic scores, much higher democracy.
+
+@winston-churchill
+B: Born in 1874 into an aristocratic family, he was a soldier and war correspondent before entering Parliament.
+I: Parliamentary government, the British Empire, resistance to tyranny and free enterprise with a safety net.
+W: The Second World War; A History of the English-Speaking Peoples; wartime speeches.
+P: He held most high offices and was prime minister 1940-45 and 1951-55. He led Britain against Nazi Germany. His imperial and racial views, and record on India, are widely criticised.
+D: He left the Conservatives for the Liberals over free trade in 1904, backed social reform, and returned in the 1920s.
+S: Nation, empire and resolve score high. His free trade and early welfare record keep Economics moderate.
+
+@charles-de-gaulle
+B: Born in 1890, a career soldier who led Free France after the 1940 defeat.
+I: France must be independent and great. A strong executive should stand above parties, and capital and labour should share through participation.
+W: War Memoirs; the Bayeux speech; the constitution of the Fifth Republic.
+P: He headed the provisional government, returned in 1958 during the Algerian crisis, was president until 1969 and accepted Algerian independence.
+D: He came to power with support from those who wanted to keep Algeria French, then ended the war on other terms.
+S: National grandeur and strong presidency give very high scores. State planning with private property gives a centrist economic position.
+
+@chiang-kai-shek
+B: Born in 1887, a military officer who succeeded Sun Yat-sen as leader of the Kuomintang.
+I: National unification and revival through discipline, party rule and Confucian virtue, combined with anticommunism.
+W: China's Destiny; the New Life Movement.
+P: He led China through the war with Japan, lost the civil war and ruled Taiwan under martial law until his death in 1975. His regimes carried out serious political repression.
+D: In Taiwan his government achieved land reform and rapid development while remaining authoritarian.
+S: Authority, national priority and tradition score high, with a mixed economy under state direction.
+
+@mao-zedong
+B: Born in Hunan in 1893, a teacher and organiser who helped found the Chinese Communist Party.
+I: Peasants can be the main revolutionary force. Contradiction and struggle continue under socialism.
+W: On Contradiction; On New Democracy; writings on guerrilla war.
+P: He led the party to victory in 1949 and ruled until 1976. The Great Leap Forward produced a famine killing tens of millions, and the Cultural Revolution brought mass violence.
+D: He moved from a broad coalition programme to radical collectivisation and campaigns against his own party.
+S: Collective ownership, revolution and rejection of tradition score at the extreme, with very high control.
+
+@hideki-tojo
+B: Born in Tokyo in 1884, a career army officer.
+I: Imperial loyalty, national mobilisation and Japanese leadership of Asia.
+W: Wartime speeches and administration.
+P: Army minister and then prime minister from 1941 to 1944, he led Japan into war with the United States and Britain. He was convicted of war crimes and executed in 1948.
+D: He rose with the army's political power; his postwar testimony accepted responsibility while defending the war.
+S: Militarism, emperor-centred authority and control score very high. There is little theoretical writing, so many scores are interpretations.
+
+@harry-s-truman
+B: Born in Missouri in 1884, a farmer, soldier and local politician who became senator.
+I: Extend the New Deal at home and contain Soviet power abroad.
+W: The Truman Doctrine; the Marshall Plan; NATO; the Fair Deal; desegregation of the armed forces.
+P: President from 1945 to 1953, he ordered the atomic bombings of Japan and fought the Korean War. His loyalty programme fed anticommunist investigations.
+D: His support for civil rights grew beyond his background.
+S: Containment gives an assertive foreign score. Welfare proposals and desegregation explain the economic and equality scores.
+
+@dwight-d-eisenhower
+B: Born in 1890 and raised in Kansas, the Allied supreme commander in Europe.
+I: A middle way: balanced budgets, keeping core New Deal programmes, strong alliances and restraint in spending on war.
+W: Crusade in Europe; the interstate highways; the Farewell Address.
+P: President from 1953 to 1961, he ended fighting in Korea, used covert action abroad and sent troops to enforce school desegregation.
+D: His farewell warned of the military and industrial power that had grown during his own time in office.
+S: Moderation explains many central scores. Institutions and democracy score high.
+
+@hirohito-emperor-showa
+B: Born in 1901, emperor of Japan from 1926 until 1989, the longest reign in the country's history.
+I: He left little political theory. Official language stressed imperial continuity and national duty; after 1945 it stressed peace and reconstruction.
+W: Imperial rescripts, including the surrender broadcast; research in marine biology.
+P: His reign covered war in China, the Pacific War, defeat, occupation and recovery. Historians disagree about his responsibility: some, notably Herbert Bix, see an active participant in war decisions, others a more constrained monarch. He was not put on trial.
+D: In 1946 he renounced divine status, and the new constitution made him a symbol of the state.
+S: Rank and continuity score high. Several scores are estimates because his own views are poorly documented.
+
+@mikhail-gorbachev
+B: Born in 1931 to a peasant family, he rose through the Communist Party and became its leader in 1985.
+I: Openness, restructuring and new thinking in foreign affairs could renew socialism.
+W: Perestroika; arms reduction treaties; contested elections.
+P: He allowed Eastern Europe to go its own way and helped end the Cold War. The Soviet Union dissolved in 1991.
+D: He began as a reformer within the system and moved towards social democracy.
+S: Restraint abroad and liberalisation give low Foreign Policy, authority and control. His continuing socialism keeps the economic scores public-leaning.
+
+@ronald-reagan
+B: Born in Illinois in 1911, an actor who led a union, then governed California.
+I: Lower taxes, less regulation, military strength, anticommunism and traditional values.
+W: Tax reform; defence buildup; arms treaty with Gorbachev; speeches.
+P: President from 1981 to 1989, he reshaped American conservatism. His record on Central America, the Iran-Contra affair and AIDS drew strong criticism.
+D: A New Deal Democrat when young, he became a conservative Republican, and later shifted from confrontation to negotiation with Moscow.
+S: Market economics, faith and assertive policy drive his high scores.
+
+@margaret-thatcher
+B: Born in 1925, a grocer's daughter who studied chemistry and law.
+I: Sound money, private ownership, personal responsibility, national sovereignty and firm law and order.
+W: Privatisation; trade union reform; the Falklands War.
+P: Prime minister from 1979 to 1990, she transformed the British economy, with deep social and regional conflict.
+D: She grew more sceptical of European integration over time.
+S: Markets and individual responsibility give high economic and individualist scores. A strong state on order keeps Social Control positive.
+
+@deng-xiaoping
+B: Born in 1904, a veteran of the Communist revolution who was purged twice.
+I: Practice is the test of truth. Markets can serve socialism, under the unbroken leadership of the party.
+W: Reform and opening; special economic zones; the Four Cardinal Principles.
+P: China's paramount leader from the late 1970s, he launched rapid growth and ordered the suppression of the 1989 protests.
+D: He moved from orthodox planning to market reform without political liberalisation.
+S: Pragmatic economics sit near the middle, while one-party rule and development score high.
+
+@john-f-kennedy
+B: Born in 1917 into a wealthy Massachusetts family, a naval veteran and senator.
+I: Active government, anticommunism, civic service and scientific ambition.
+W: The inaugural address; the Peace Corps; the Moon programme; a civil rights bill.
+P: President from 1961 until his assassination in 1963, he faced the Cuban missile crisis and deepened involvement in Vietnam.
+D: His support for civil rights became firmer in 1963, and after the missile crisis he sought a test ban.
+S: A short presidency gives moderate scores, with technology and institutions high.
+
+@nikita-khrushchev
+B: Born in 1894 to a poor family, a metalworker who rose under Stalin.
+I: Communism could overtake capitalism peacefully, and the worst abuses of Stalinism had to be rejected.
+W: The 1956 secret speech; the Virgin Lands campaign; the space programme.
+P: Soviet leader from the 1950s to 1964, he released many prisoners, crushed the Hungarian rising and brought the Cuban missile crisis to the brink.
+D: He had taken part in Stalin's repression before denouncing him.
+S: State ownership, atheism and faith in progress score high, with less authoritarianism than Stalin but still one-party rule.
+
+@fidel-castro
+B: Born in 1926, a lawyer turned revolutionary.
+I: Anti-imperialism, social equality and, soon after taking power, Marxism-Leninism.
+W: History Will Absolve Me; campaigns in literacy and health.
+P: He overthrew Batista in 1959 and led Cuba for nearly five decades in a one-party state that jailed opponents, while sending forces and doctors abroad.
+D: He began as a nationalist reformer and declared the revolution socialist in 1961.
+S: Collective economy, equality and control score high.
+
+@ho-chi-minh
+B: Born in 1890, he spent decades abroad, becoming a founding member of the French Communist Party.
+I: National independence and socialism belong together.
+W: Vietnam's Declaration of Independence; revolutionary writings.
+P: He led the struggle against France and headed North Vietnam until 1969. His government's land reform involved executions.
+D: His early appeals to colonial powers gave way to armed struggle and communist organisation.
+S: National liberation and revolution score high alongside collective economics.
+
+@jawaharlal-nehru
+B: Born in 1889, educated in England, a leader of the independence movement who was jailed repeatedly.
+I: Secular democracy, scientific temper, planned development and non-alignment.
+W: Glimpses of World History; The Discovery of India; the five-year plans.
+P: India's first prime minister, 1947-64, he built parliamentary institutions. The 1962 war with China was a severe setback.
+D: His socialism became a practical mixed economy.
+S: Democracy, secularism, science and restraint abroad shape his scores.
+
+@nelson-mandela
+B: Born in 1918 in the Transkei, a lawyer and leader of the African National Congress.
+I: A non-racial democracy with equal rights, reached through struggle and then reconciliation.
+W: The Rivonia Trial statement; Long Walk to Freedom; the 1996 constitution.
+P: Imprisoned for 27 years, he negotiated the end of apartheid and was president from 1994 to 1999.
+D: He turned to armed struggle in the 1960s, then led negotiations, and moved from nationalisation towards a mixed economy.
+S: Equality and democracy score very high. The period assessed is his negotiation and presidency.
+
+@pope-john-paul-ii
+B: Born Karol Wojtyla in Poland in 1920, he lived under Nazi and communist rule and was a philosopher as well as a priest.
+I: Human dignity is the ground of rights. Work has priority over capital. He rejected both Marxism and unrestrained consumer capitalism, and held traditional teaching on family and life.
+W: Laborem Exercens; Centesimus Annus; Veritatis Splendor; Evangelium Vitae.
+P: Pope from 1978 to 2005, he encouraged Solidarity in Poland, travelled widely and opposed the 2003 Iraq war. The Church's handling of abuse during his papacy is heavily criticised.
+D: His social teaching gave more recognition to markets after 1989, with firm moral limits.
+S: Faith, tradition and dignity score high, with restraint in war and a balanced economic position.
+
+@xi-jinping
+B: Born in 1953, son of a revolutionary leader who was purged, he spent years in the countryside before rising through provincial posts.
+I: Party leadership over everything, national rejuvenation and socialism with Chinese characteristics.
+W: Xi Jinping Thought, written into the constitution; the Belt and Road Initiative.
+P: Leader since 2012, he has concentrated power, run an anti-corruption campaign, tightened censorship and repressed Uyghurs and Hong Kong.
+D: Removal of presidential term limits in 2018 marked further personal centralisation.
+S: Authority, control, nation and technology score very high, with state direction of a mixed economy.
+
+@vladimir-putin
+B: Born in Leningrad in 1952, a former KGB officer.
+I: A strong state, national sovereignty, spheres of influence and conservative values.
+W: The 1999 Millennium essay; the 2007 Munich speech.
+P: President or prime minister since 1999, he restored state control, curtailed opposition and independent media, and launched war against Ukraine in 2014 and at full scale in 2022.
+D: Early talk of cooperation with the West and market reform gave way to confrontation and traditionalism.
+S: Authority, nation, assertiveness and tradition score high.
+
+@donald-trump
+B: Born in New York in 1946, a property developer and television personality.
+I: America First: tariffs, immigration restriction, scepticism of alliances and international bodies, and tax cuts.
+W: The Art of the Deal; executive orders and tax legislation.
+P: President 2017-21 and again from 2025. He sought to overturn the 2020 result, was twice impeached in his first term and was convicted on felony charges in New York in 2024.
+D: His party affiliation changed over the years; his protectionism has been long held, and his use of executive power expanded in the second term.
+S: National priority scores very high. Mixed economic signals place Economics on the market side with tariffs.
+
+@barack-obama
+B: Born in Hawaii in 1961, a community organiser, law lecturer and senator.
+I: Pragmatic liberalism, multilateralism and incremental reform.
+W: Dreams from My Father; The Audacity of Hope; the Affordable Care Act.
+P: President from 2009 to 2017, he signed the Paris climate agreement and made a nuclear deal with Iran, while expanding drone strikes.
+D: He came to support same-sex marriage openly in 2012.
+S: Institutions, inclusion and measured change explain the scores.
+
+@angela-merkel
+B: Born in 1954 and raised in East Germany, a physicist who entered politics in 1989-90.
+I: Christian democracy, the social market economy, European cooperation and cautious, evidence-based decisions.
+W: Management of the euro crisis; the nuclear exit decision; the 2015 refugee response.
+P: Chancellor from 2005 to 2021, leading mostly coalition governments. Critics point to dependence on Russian gas and slow investment.
+D: Her early market reform programme softened after 2005, and she reversed course on nuclear power after Fukushima.
+S: Very strong institutional and moderate scores reflect consensus government.
+
+@narendra-modi
+B: Born in Gujarat in 1950, he joined the Hindu nationalist RSS young and governed Gujarat from 2001 to 2014.
+I: Hindu cultural nationalism combined with economic development and strong leadership.
+W: Digital public infrastructure; the goods and services tax; welfare delivery schemes.
+P: Prime minister since 2014. Critics point to pressure on minorities, press and institutions, and his record during the 2002 Gujarat violence remains disputed.
+D: His national image moved from development manager to more openly religious symbolism.
+S: Nation and cultural tradition score very high, with a pro-business but interventionist economy.
+
+@osama-bin-laden
+B: Born in Saudi Arabia in 1957 to a wealthy family, he joined the war against the Soviets in Afghanistan.
+I: Violent jihad against the United States and allied governments to drive them from Muslim lands and restore religious rule.
+W: Declarations of 1996 and 1998; founder of al-Qaeda.
+P: He directed mass-casualty terrorism, including the attacks of 11 September 2001. He was killed by US forces in 2011.
+D: His focus widened from Saudi grievances to a global campaign.
+S: Religious authority, violence and rejection of democracy produce extreme scores. Domains without evidence are left empty.
+
+@bill-clinton
+B: Born in Arkansas in 1946, a lawyer and state governor.
+I: A Third Way: markets, fiscal discipline, welfare reform and international engagement.
+W: NAFTA; the 1996 welfare law; the 1994 crime law.
+P: President from 1993 to 2001, he presided over growth, intervened in the Balkans and was impeached and acquitted.
+D: He moved towards the centre after the 1994 midterm defeat.
+S: Market-friendly reform with social liberalism gives centrist scores.
+
+@recep-tayyip-erdogan
+B: Born in Istanbul in 1954, he came from an Islamist political movement and was mayor of Istanbul.
+I: Conservative religious values, national strength, development and a powerful presidency.
+W: Large infrastructure programmes; the 2017 constitutional change.
+P: Prime minister from 2003 and president from 2014. After the 2016 coup attempt, mass arrests and purges followed.
+D: An early pro-European, reformist phase gave way to centralised and nationalist rule.
+S: Authority, tradition, nation and religion score high. Many economic scores are interpretations of policy.
+
+@emmanuel-macron
+B: Born in 1977, a civil servant and banker who served as economy minister.
+I: Pro-European, market-oriented reform with state strategy and liberal social values.
+W: Revolution; labour and pension reforms; the En Marche movement.
+P: President since 2017, he faced the yellow vest protests and large pension strikes.
+D: His positions on security, immigration and nuclear power hardened over time.
+S: Europeanism, institutions and markets shape his scores.
+
+@benjamin-netanyahu
+B: Born in Tel Aviv in 1949, partly raised in the United States, a former special forces soldier and diplomat.
+I: Security through strength, free-market economics and a Jewish national state.
+W: A Place Among the Nations; market reforms as finance minister; the 2018 nation-state law.
+P: Prime minister 1996-99, 2009-21 and from 2022. He has faced corruption charges, mass protests over judicial changes, and international accusations over the conduct of the Gaza war, which he rejects.
+D: His coalitions moved further right, and he hardened his opposition to a Palestinian state.
+S: Nation, security and markets score high.
+
+@volodymyr-zelenskyy
+B: Born in 1978, a comedian and producer who played a president on television.
+I: Anti-corruption, national sovereignty and European integration.
+W: Wartime addresses; digital government initiatives.
+P: Elected in 2019, he has led Ukraine against Russia's full-scale invasion. Martial law has postponed elections and concentrated powers.
+D: He campaigned on seeking peace and became a wartime leader.
+S: National defence and Western alignment drive the scores. He has limited written theory.
+
+@martin-luther-king-jr
+B: Born in Atlanta in 1929, a Baptist minister with a doctorate in theology.
+I: Nonviolent direct action, equal rights, a beloved community and economic justice.
+W: Letter from Birmingham Jail; I Have a Dream; Where Do We Go from Here.
+P: He led the civil rights movement, won the Nobel Peace Prize and was assassinated in 1968.
+D: In his last years he spoke strongly against the Vietnam war and for redistribution.
+S: Equality, faith and nonviolence shape very high ethical and low foreign policy scores.
+
+@friedrich-hayek
+B: Born in Vienna in 1899, an economist and political theorist who taught in London, Chicago and Freiburg.
+I: Knowledge is dispersed, so markets coordinate better than planners. Liberty requires the rule of general law.
+W: The Road to Serfdom; The Constitution of Liberty; Law, Legislation and Liberty.
+P: He won the 1974 Nobel prize in economics and influenced free-market governments. His comments on Pinochet's Chile are widely criticised.
+D: He moved from technical economics to broad social theory.
+S: Markets and limited government score very high. Scepticism of rational design lowers the rationalist score.
+
+@milton-friedman
+B: Born in New York in 1912 to immigrant parents, a University of Chicago economist.
+I: Economic freedom supports political freedom. Steady money matters; many state programmes do harm.
+W: A Monetary History of the United States, with Anna Schwartz; Capitalism and Freedom; Free to Choose.
+P: A Nobel laureate who advised Republican leaders, argued for ending conscription and legalising drugs, and was criticised for advising Chile's junta.
+D: He moved from early wartime work in government to consistent market liberalism.
+S: Markets and personal liberty give high market and low control scores.
+
+@simone-de-beauvoir
+B: Born in Paris in 1908, a philosopher and novelist associated with existentialism.
+I: Freedom is realised with others. One is not born but becomes a woman: social conditions shape what is called feminine nature.
+W: The Ethics of Ambiguity; The Second Sex; The Mandarins; memoirs.
+P: She opposed the war in Algeria and campaigned for abortion rights. The Second Sex is central to modern feminism.
+D: She first expected socialism to free women, and by the 1970s called herself a feminist in her own right.
+S: Equality, secularism and cultural change score very high.
+
+@frantz-fanon
+B: Born in Martinique in 1925, a psychiatrist who fought for Free France and later joined the Algerian independence struggle.
+I: Colonialism damages minds and societies, and decolonisation is usually violent. New nations should not copy Europe or hand power to a narrow elite.
+W: Black Skin, White Masks; A Dying Colonialism; The Wretched of the Earth.
+P: He worked for the FLN and died in 1961. His work influenced liberation movements and later scholarship.
+D: His focus moved from the psychology of racism to revolutionary politics.
+S: Revolutionary action, anti-imperialism and equality score high.
+
+@malcolm-x
+B: Born in 1925, he converted to the Nation of Islam in prison and became its most famous speaker.
+I: Black self-determination, self-defence and pride; later, wider human rights and international solidarity.
+W: Speeches, including The Ballot or the Bullet; The Autobiography of Malcolm X.
+P: He broke with the Nation in 1964, made the pilgrimage to Mecca and was assassinated in 1965.
+D: His last year saw a turn from separatism towards a broader, less racially exclusive politics.
+S: Self-reliance, faith and action outside institutions shape the scores, noting the change within the period.
+
+@che-guevara
+B: Born in Argentina in 1928, a doctor who joined Castro's revolution.
+I: Armed guerrilla struggle can create revolutionary conditions. Socialism needs a new kind of person moved by moral incentives.
+W: Guerrilla Warfare; Socialism and Man in Cuba; diaries.
+P: He oversaw revolutionary tribunals and executions, ran Cuba's industry and central bank, fought in Congo and was killed in Bolivia in 1967.
+D: He grew critical of Soviet practice and favoured faster, moral-driven transformation.
+S: Revolution, collective ownership and internationalism score at or near the extremes.
+
+@ruhollah-khomeini
+B: Born in 1902, a Shia cleric and scholar exiled for opposing the Shah.
+I: Guardianship of the jurist: senior clerics should govern until the return of the hidden imam.
+W: Islamic Government; the constitution of the Islamic Republic.
+P: He led Iran after the 1979 revolution. His rule saw war with Iraq, mass execution of prisoners and strict religious law.
+D: He moved from criticising the monarchy to claiming broad authority for the ruling jurist.
+S: Religious foundations, tradition and control score at the extreme, with a mixed economy.
+
+@mikhail-bakunin
+B: A Russian noble born in 1814 who became a revolutionary, was imprisoned and escaped from Siberia.
+I: The state and the church are instruments of domination. Free federations of communes and producers should replace them.
+W: God and the State; Statism and Anarchy.
+P: He clashed with Marx in the First International, warning that a workers' state would become a new tyranny.
+D: Early pan-Slav nationalism gave way to anarchism in the 1860s.
+S: Anti-authoritarian, decentralist and atheist positions give very low scores on those domains.
+
+@rachel-carson
+B: Born in Pennsylvania in 1907, a marine biologist who worked for the US government before writing full time.
+I: Humans are part of nature. Poisons used without care harm whole living systems, and the public has a right to know.
+W: The Sea Around Us; The Edge of the Sea; Silent Spring.
+P: Silent Spring prompted a federal inquiry and helped found the modern environmental movement. She did not call for banning all pesticides.
+D: Writing about the wonder of the sea led to a public warning about human damage.
+S: Concern for ecological limits gives a strongly negative Environmental Philosophy score, and respect for evidence a high rationalist one. Several domains are estimates because she wrote little on them.
+
+@ayn-rand
+B: Born in Russia in 1905, she emigrated to the United States in 1926.
+I: Objectivism: reason is the only guide, self-interest is moral, and laissez-faire capitalism protects rights.
+W: The Fountainhead; Atlas Shrugged; The Virtue of Selfishness.
+P: She built an intellectual movement and influenced many libertarians and conservatives, though she rejected the libertarian label and religion.
+D: Fiction gave way to explicit philosophy after 1957.
+S: Individualism, capitalism and rationalism score at the extreme.
+
+@antonio-gramsci
+B: Born in Sardinia in 1891, a journalist and founder of the Italian Communist Party.
+I: Ruling classes hold power through cultural consent as well as force, so revolutionaries must win a war of position.
+W: The Prison Notebooks; prison letters.
+P: He organised factory councils and led the party until imprisoned by Mussolini in 1926. He died in 1937.
+D: Defeat of the council movement led him to a longer, cultural view of change.
+S: Social ownership and secularism score high, with more weight on consent than in Leninist rule.

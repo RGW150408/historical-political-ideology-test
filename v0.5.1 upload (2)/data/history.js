@@ -1,0 +1,1352 @@
+/* Historical development of each ideology, keyed by ideology id. Each ideology's
+   "eras" lists only periods where it existed as a recognisable current;
+   earlier roots are described here and never used for test matching.
+   Years are approximate. */
+export const HISTORY = {
+"anarcho-communism": {
+"originYear": 1750,
+"emergenceYear": 1857,
+"origins": "Enlightenment critiques of property; communal and utopian socialist thought",
+"emergence": "Déjacque in the 1850s; a distinct current in the anti-authoritarian International, c.1876–80",
+"development": "Kropotkin from the 1880s; mass influence in Spain and Ukraine, 1917–39",
+"source": [
+"Robert Graham, Anarchism and the First International",
+"https://link.springer.com/doi/10.1007/978-3-319-75620-2_19"
+]
+},
+"anarcho-syndicalism": {
+"originYear": 1864,
+"emergenceYear": 1895,
+"origins": "Anti-authoritarian wing of the First International",
+"emergence": "French revolutionary syndicalism, 1890s",
+"development": "CNT in Spain; IWA founded 1922"
+},
+"anarcho-collectivism": {
+"originYear": 1840,
+"emergenceYear": 1868,
+"origins": "Proudhon's mutualism",
+"emergence": "Bakunin and allies in the First International, late 1860s",
+"development": "Strong in Spain until the 1880s; later mostly absorbed by other currents"
+},
+"mutualism": {
+"originYear": 1793,
+"emergenceYear": 1840,
+"origins": "Owenite and French workers' cooperation",
+"emergence": "Proudhon, What is Property? (1840)",
+"development": "Mid-19th century; modern revival"
+},
+"egoist-anarchism": {
+"originYear": 1830,
+"emergenceYear": 1844,
+"origins": "Young Hegelian debates",
+"emergence": "Stirner, The Ego and Its Own (1844); 'anarchist' label applied later",
+"development": "Revival by individualist anarchists from the 1890s"
+},
+"insurrectionary-anarchism": {
+"originYear": 1830,
+"emergenceYear": 1876,
+"origins": "Blanquist and Bakuninist insurrectionism",
+"emergence": "Italian anarchists' 'propaganda by the deed', 1870s",
+"development": "Galleani circle; theorised again by Bonanno from the 1970s"
+},
+"green-anarchism": {
+"originYear": 1860,
+"emergenceYear": 1970,
+"origins": "Reclus, Thoreau and naturist anarchism",
+"emergence": "Radical environmental anarchism, 1970s",
+"development": "1980s–2000s journals and direct action"
+},
+"anarcho-primitivism": {
+"originYear": 1750,
+"emergenceYear": 1975,
+"origins": "Romantic critiques of civilisation",
+"emergence": "Perlman and Zerzan, 1970s–80s",
+"development": "1990s onwards"
+},
+"queer-anarchism": {
+"originYear": 1890,
+"emergenceYear": 1970,
+"origins": "Early anarchist defences of sexual freedom",
+"emergence": "Gay liberation era; specifically 'queer' from about 1990",
+"development": "Zines and networks since the 1990s"
+},
+"anarcha-feminism": {
+"originYear": 1870,
+"emergenceYear": 1970,
+"origins": "Goldman, de Cleyre and Mujeres Libres",
+"emergence": "Named current within second-wave feminism, c.1970",
+"development": "1970s onwards"
+},
+"post-left-anarchy": {
+"originYear": 1844,
+"emergenceYear": 1985,
+"origins": "Stirner; Situationists",
+"emergence": "Essays by Bob Black and others, 1980s",
+"development": "Term established in the 1990s"
+},
+"platformism": {
+"originYear": 1870,
+"emergenceYear": 1926,
+"origins": "Bakuninist organisational ideas",
+"emergence": "Organisational Platform (1926)",
+"development": "Postwar revivals; especifismo"
+},
+"communization": {
+"originYear": 1840,
+"emergenceYear": 1969,
+"origins": "Early Marx; left communism",
+"emergence": "French ultra-left after 1968",
+"development": "Théorie Communiste, Tiqqun and others"
+},
+"autonomous-marxism": {
+"originYear": 1845,
+"emergenceYear": 1961,
+"origins": "Marx; council communism",
+"emergence": "Italian operaismo, early 1960s",
+"development": "Autonomia in the 1970s; Negri"
+},
+"council-communism": {
+"originYear": 1905,
+"emergenceYear": 1920,
+"origins": "Russian soviets of 1905 and 1917",
+"emergence": "Pannekoek and Gorter, c.1920",
+"development": "Dutch–German left; post-1968 interest"
+},
+"situationism": {
+"originYear": 1920,
+"emergenceYear": 1957,
+"origins": "Dada, Surrealism, Western Marxism",
+"emergence": "Situationist International (1957)",
+"development": "Peak around 1968",
+"note": "The Situationists rejected the '-ism' label."
+},
+"left-communism": {
+"originYear": 1900,
+"emergenceYear": 1918,
+"origins": "Radical wing of the Second International",
+"emergence": "Splits with Bolshevik policy, 1918–20",
+"development": "Italian and Dutch–German lefts"
+},
+"luxemburgism": {
+"originYear": 1899,
+"emergenceYear": 1919,
+"origins": "Marx; debates on reform and revolution",
+"emergence": "Identified as a current after Luxemburg's death (1919)",
+"development": "Revived by the New Left"
+},
+"de-leonism": {
+"originYear": 1848,
+"emergenceYear": 1890,
+"origins": "Marxism",
+"emergence": "De Leon's leadership of the US Socialist Labor Party, 1890s",
+"development": "IWW debates from 1905; now very small"
+},
+"classical-marxism": {
+"originYear": 1770,
+"emergenceYear": 1845,
+"origins": "German idealism, French socialism, British political economy",
+"emergence": "Marx and Engels, 1845–48",
+"development": "Spread through socialist parties from the 1870s"
+},
+"orthodox-marxism": {
+"originYear": 1848,
+"emergenceYear": 1889,
+"origins": "Marx and Engels",
+"emergence": "Kautsky and the Second International, c.1890",
+"development": "Dominant until 1914"
+},
+"leninism": {
+"originYear": 1848,
+"emergenceYear": 1902,
+"origins": "Marxism; Russian revolutionary populism",
+"emergence": "What Is to Be Done? (1902); Bolshevism from 1903",
+"development": "State doctrine after 1917",
+"note": "'Leninism' was codified largely after Lenin's death."
+},
+"trotskyism": {
+"originYear": 1905,
+"emergenceYear": 1924,
+"origins": "Permanent revolution theory (1905–06)",
+"emergence": "Left Opposition, 1923–24",
+"development": "Fourth International (1938)"
+},
+"posadism": {
+"originYear": 1938,
+"emergenceYear": 1962,
+"origins": "Fourth International",
+"emergence": "Posadas's split, 1962",
+"development": "Small groups; later internet interest"
+},
+"marxism-leninism": {
+"originYear": 1902,
+"emergenceYear": 1924,
+"origins": "Marx and Lenin",
+"emergence": "Codified under Stalin, mid-1920s onward",
+"development": "Official doctrine of communist states"
+},
+"stalinism": {
+"originYear": 1902,
+"emergenceYear": 1928,
+"origins": "Bolshevism",
+"emergence": "Stalin's consolidation and 'revolution from above', 1928–29",
+"development": "To 1953; influence afterwards",
+"note": "Largely a label used by others; scholars dispute its continuity with Leninism."
+},
+"maoism": {
+"originYear": 1921,
+"emergenceYear": 1935,
+"origins": "Marxism-Leninism; Chinese peasant movements",
+"emergence": "Mao's leadership and writings, 1930s–40s",
+"development": "Global influence in the 1960s",
+"note": "Some date it to the Yan'an period, others to the 1960s when the label spread."
+},
+"marxism-leninism-maoism": {
+"originYear": 1935,
+"emergenceYear": 1982,
+"origins": "Maoism",
+"emergence": "Formulated by Peru's Shining Path, 1980s",
+"development": "Revolutionary Internationalist Movement, 1993"
+},
+"hoxhaism": {
+"originYear": 1941,
+"emergenceYear": 1961,
+"origins": "Stalinist Marxism-Leninism",
+"emergence": "Albania's break with the USSR (1961) and later China (1978)",
+"development": "Small parties worldwide"
+},
+"juche": {
+"originYear": 1930,
+"emergenceYear": 1955,
+"origins": "Korean anti-colonial nationalism; Marxism-Leninism",
+"emergence": "Kim Il Sung's 1955 speech",
+"development": "Systematised in the 1960s–70s",
+"note": "North Korea's own account of earlier origins is disputed."
+},
+"titoism": {
+"originYear": 1941,
+"emergenceYear": 1948,
+"origins": "Yugoslav partisan communism",
+"emergence": "Split with Stalin (1948)",
+"development": "Self-management from 1950; non-alignment from 1961"
+},
+"guevarism": {
+"originYear": 1954,
+"emergenceYear": 1960,
+"origins": "Marxism-Leninism; Cuban guerrilla war",
+"emergence": "Guerrilla Warfare (1960)",
+"development": "Latin American insurgencies, 1960s"
+},
+"castroism": {
+"originYear": 1868,
+"emergenceYear": 1959,
+"origins": "Martí and Cuban nationalism",
+"emergence": "Cuban Revolution; socialism declared 1961",
+"development": "1960s onwards"
+},
+"chavismo": {
+"originYear": 1815,
+"emergenceYear": 1998,
+"origins": "Bolívar; Latin American left nationalism",
+"emergence": "Chávez movement, 1990s; in power 1999",
+"development": "2000s 'twenty-first century socialism'"
+},
+"eco-socialism": {
+"originYear": 1867,
+"emergenceYear": 1975,
+"origins": "Marx on nature; William Morris",
+"emergence": "1970s environmental and socialist debates",
+"development": "1990s onwards"
+},
+"democratic-socialism": {
+"originYear": 1789,
+"emergenceYear": 1848,
+"origins": "Radical democracy and early socialism",
+"emergence": "Chartist and 1848-era currents",
+"development": "Sharply distinguished from Leninism after 1917",
+"note": "The boundary with social democracy was blurred before 1917."
+},
+"eurocommunism": {
+"originYear": 1944,
+"emergenceYear": 1975,
+"origins": "Gramsci; Italian communism",
+"emergence": "Term in use from the mid-1970s",
+"development": "Italy, Spain and France, 1970s"
+},
+"market-socialism": {
+"originYear": 1820,
+"emergenceYear": 1929,
+"origins": "Ricardian socialists and mutualists",
+"emergence": "Socialist calculation debate (Lange and others), 1920s–30s",
+"development": "Yugoslav and later reform models"
+},
+"ricardian-socialism": {
+"originYear": 1776,
+"emergenceYear": 1820,
+"origins": "Smith and Ricardo's labour theory",
+"emergence": "Thompson, Hodgskin, Gray, 1820s",
+"development": "Faded by mid-century",
+"note": "The label was applied retrospectively."
+},
+"guild-socialism": {
+"originYear": 1860,
+"emergenceYear": 1906,
+"origins": "Ruskin and Morris",
+"emergence": "Penty (1906) and Orage",
+"development": "National Guilds League, 1915–20s"
+},
+"fabianism": {
+"originYear": 1800,
+"emergenceYear": 1884,
+"origins": "British radicalism and utilitarianism",
+"emergence": "Fabian Society (1884)",
+"development": "Influential on Labour"
+},
+"utopian-socialism": {
+"originYear": 1516,
+"emergenceYear": 1800,
+"origins": "More; Morelly",
+"emergence": "Saint-Simon, Fourier and Owen",
+"development": "1820s–40s communities"
+},
+"syndicalism": {
+"originYear": 1830,
+"emergenceYear": 1890,
+"origins": "Trade unionism and the First International",
+"emergence": "French unions, 1890s",
+"development": "Peak 1900–1920"
+},
+"left-wing-nationalism": {
+"originYear": 1789,
+"emergenceYear": 1830,
+"origins": "French revolutionary patriotism",
+"emergence": "Democratic-national movements, 1830s–40s",
+"development": "Anti-colonial movements in the 20th century",
+"note": "No single founding moment."
+},
+"arab-socialism": {
+"originYear": 1860,
+"emergenceYear": 1947,
+"origins": "Arab national revival",
+"emergence": "Ba'ath and related programmes, 1940s",
+"development": "Egypt, Syria, Iraq, 1950s–70s"
+},
+"african-socialism": {
+"originYear": 1945,
+"emergenceYear": 1958,
+"origins": "Pan-Africanism; communal traditions",
+"emergence": "Independence-era leaders (Senghor, Nkrumah, Nyerere)",
+"development": "1960s"
+},
+"islamic-socialism": {
+"originYear": 1870,
+"emergenceYear": 1920,
+"origins": "Islamic reformism and social justice teaching",
+"emergence": "Currents in Russia and South Asia after 1917",
+"development": "Pakistan, Libya, Iran, 1960s–70s",
+"note": "Early history is fragmented."
+},
+"christian-socialism": {
+"originYear": 1650,
+"emergenceYear": 1848,
+"origins": "Early Christian communalism; radical sects",
+"emergence": "Maurice and Kingsley in England (1848)",
+"development": "Spread across Europe and North America"
+},
+"liberation-theology": {
+"originYear": 1891,
+"emergenceYear": 1968,
+"origins": "Catholic social teaching",
+"emergence": "Medellín conference (1968); Gutiérrez (1971)",
+"development": "Latin America, 1970s–80s"
+},
+"socialist-feminism": {
+"originYear": 1825,
+"emergenceYear": 1970,
+"origins": "Owenite feminism; Engels; Zetkin",
+"emergence": "Second-wave theory, c.1970",
+"development": "1970s–80s"
+},
+"radical-feminism": {
+"originYear": 1949,
+"emergenceYear": 1968,
+"origins": "Beauvoir and earlier feminism",
+"emergence": "US groups, late 1960s",
+"development": "1970s"
+},
+"intersectional-feminism": {
+"originYear": 1851,
+"emergenceYear": 1989,
+"origins": "Black feminist thought; Combahee River Collective (1977)",
+"emergence": "Crenshaw coins 'intersectionality' (1989)",
+"development": "2000s onwards"
+},
+"eco-feminism": {
+"originYear": 1960,
+"emergenceYear": 1974,
+"origins": "Environmental and feminist movements",
+"emergence": "d'Eaubonne coins the term (1974)",
+"development": "1980s onwards"
+},
+"left-wing-populism": {
+"originYear": 1870,
+"emergenceYear": 1890,
+"origins": "Narodniks; US agrarian radicalism",
+"emergence": "US People's Party (1892)",
+"development": "Latin America; revival after 2008",
+"note": "'Populism' is a contested category."
+},
+"progressivism": {
+"originYear": 1750,
+"emergenceYear": 1890,
+"origins": "Enlightenment idea of progress",
+"emergence": "US and European reform era, c.1890–1920",
+"development": "New Deal and later"
+},
+"deep-ecology": {
+"originYear": 1850,
+"emergenceYear": 1973,
+"origins": "Romanticism; Thoreau; Leopold",
+"emergence": "Næss (1973)",
+"development": "1980s environmental movement"
+},
+"degrowth": {
+"originYear": 1972,
+"emergenceYear": 2002,
+"origins": "Limits to Growth; Gorz; Georgescu-Roegen",
+"emergence": "French décroissance, early 2000s",
+"development": "Academic field since 2008"
+},
+"solarpunk": {
+"originYear": 1970,
+"emergenceYear": 2008,
+"origins": "Ecotopian fiction; appropriate technology",
+"emergence": "Online essays from 2008",
+"development": "2014 onwards"
+},
+"anti-globalization": {
+"originYear": 1970,
+"emergenceYear": 1994,
+"origins": "Dependency theory; anti-IMF protest",
+"emergence": "Zapatista rising (1994)",
+"development": "Seattle (1999) and social forums"
+},
+"left-libertarianism": {
+"originYear": 1850,
+"emergenceYear": 1970,
+"origins": "Déjacque; Georgist and individualist thought",
+"emergence": "Current English-language usage from the 1970s",
+"development": "Steiner, Vallentyne from the 1990s",
+"note": "The term has several distinct meanings."
+},
+"social-democracy": {
+"originYear": 1848,
+"emergenceYear": 1869,
+"origins": "1848 democratic socialism",
+"emergence": "German Social Democratic workers' party (1869)",
+"development": "Reformist turn after 1917; postwar welfare states"
+},
+"nordic-model": {
+"originYear": 1899,
+"emergenceYear": 1938,
+"origins": "Scandinavian labour movements",
+"emergence": "Nordic class compromises, 1930s",
+"development": "Postwar welfare states"
+},
+"democratic-confederalism": {
+"originYear": 1970,
+"emergenceYear": 2005,
+"origins": "Bookchin's municipalism",
+"emergence": "Öcalan's declaration (2005)",
+"development": "Rojava from 2012"
+},
+"libertarian-municipalism": {
+"originYear": 1871,
+"emergenceYear": 1972,
+"origins": "Paris Commune; New England town meetings",
+"emergence": "Bookchin, 1970s",
+"development": "1980s–90s"
+},
+"welfare-liberalism": {
+"originYear": 1848,
+"emergenceYear": 1880,
+"origins": "J. S. Mill's later liberalism",
+"emergence": "British New Liberalism, 1880s–1900s",
+"development": "Beveridge and postwar welfare states"
+},
+"social-liberalism": {
+"originYear": 1848,
+"emergenceYear": 1880,
+"origins": "Mill; T. H. Green",
+"emergence": "New Liberalism, late 19th century",
+"development": "20th-century mainstream liberalism"
+},
+"new-deal-liberalism": {
+"originYear": 1890,
+"emergenceYear": 1933,
+"origins": "US Progressivism",
+"emergence": "Roosevelt's New Deal (1933)",
+"development": "To the 1960s–70s"
+},
+"green-liberalism": {
+"originYear": 1970,
+"emergenceYear": 1980,
+"origins": "Liberal and environmental thought",
+"emergence": "1980s–90s",
+"development": "Green-liberal parties"
+},
+"bright-green-environmentalism": {
+"originYear": 1970,
+"emergenceYear": 2003,
+"origins": "Ecological modernisation",
+"emergence": "Term coined by Alex Steffen (2003)",
+"development": "2000s"
+},
+"georgism": {
+"originYear": 1776,
+"emergenceYear": 1879,
+"origins": "Physiocrats; Paine; Smith on land rent",
+"emergence": "George, Progress and Poverty (1879)",
+"development": "Mass influence 1880s–1910s"
+},
+"geolibertarianism": {
+"originYear": 1879,
+"emergenceYear": 1980,
+"origins": "Locke; Henry George",
+"emergence": "Term from the early 1980s",
+"development": "Small modern current"
+},
+"left-wing-market-anarchism": {
+"originYear": 1827,
+"emergenceYear": 1990,
+"origins": "Warren, Proudhon, Tucker",
+"emergence": "Modern revival, 1990s–2000s",
+"development": "Carson and others"
+},
+"pirate-politics": {
+"originYear": 1980,
+"emergenceYear": 2006,
+"origins": "Hacker ethic; free software",
+"emergence": "Swedish Pirate Party (2006)",
+"development": "2009–2012 electoral successes"
+},
+"civic-nationalism": {
+"originYear": 1750,
+"emergenceYear": 1789,
+"origins": "Rousseau; republicanism",
+"emergence": "French and American revolutionary nationhood",
+"development": "19th century onwards",
+"note": "The civic/ethnic distinction is a later, debated analytical category."
+},
+"liberal-feminism": {
+"originYear": 1673,
+"emergenceYear": 1792,
+"origins": "Wollstonecraft and earlier advocates",
+"emergence": "Organised suffrage movement from 1848",
+"development": "20th-century rights legislation"
+},
+"secular-humanism": {
+"originYear": 1680,
+"emergenceYear": 1933,
+"origins": "Enlightenment; 19th-century secularism",
+"emergence": "Humanist Manifesto (1933)",
+"development": "Label common from the mid-20th century"
+},
+"cosmopolitanism": {
+"originYear": -400,
+"emergenceYear": 1750,
+"origins": "Cynics and Stoics",
+"emergence": "Enlightenment restatement (Kant, 1795)",
+"development": "Globalisation-era theory"
+},
+"liberal-internationalism": {
+"originYear": 1795,
+"emergenceYear": 1918,
+"origins": "Kant; Cobden",
+"emergence": "Wilson and the League of Nations",
+"development": "UN and postwar institutions",
+"note": "Some historians date it to the mid-19th century."
+},
+"federalism-supranational": {
+"originYear": 1795,
+"emergenceYear": 1920,
+"origins": "Kant; 19th-century European federation schemes",
+"emergence": "Interwar federalist movements",
+"development": "European integration after 1950"
+},
+"keynesianism": {
+"originYear": 1900,
+"emergenceYear": 1936,
+"origins": "Underconsumption debates",
+"emergence": "Keynes, General Theory (1936)",
+"development": "Postwar consensus; revival after 2008"
+},
+"communitarianism-centre-left": {
+"originYear": -350,
+"emergenceYear": 1980,
+"origins": "Aristotle; Hegel; Tönnies",
+"emergence": "1980s critiques of liberalism",
+"development": "1990s Responsive Communitarianism"
+},
+"agrarianism-progressive": {
+"originYear": 1700,
+"emergenceYear": 1860,
+"origins": "Jeffersonian and physiocratic thought",
+"emergence": "Farmers' movements, later 19th century",
+"development": "Interwar peasant parties"
+},
+"labourism": {
+"originYear": 1830,
+"emergenceYear": 1890,
+"origins": "Chartism and trade unionism",
+"emergence": "Labour representation movements",
+"development": "UK Labour after 1900"
+},
+"indigenism": {
+"originYear": 1550,
+"emergenceYear": 1920,
+"origins": "Colonial-era defences of Indigenous peoples",
+"emergence": "Latin American indigenismo",
+"development": "Indigenous-led movements from the 1970s",
+"note": "State indigenismo and Indigenous-led politics differ considerably."
+},
+"pacifism": {
+"originYear": 30,
+"emergenceYear": 1660,
+"origins": "Early Christian non-violence",
+"emergence": "Quaker peace testimony; peace societies from 1815",
+"development": "Word 'pacifism' coined c.1901"
+},
+"radical-centrism": {
+"originYear": 1970,
+"emergenceYear": 1990,
+"origins": "Third-party and reform thought",
+"emergence": "1990s",
+"development": "2000s"
+},
+"third-way": {
+"originYear": 1936,
+"emergenceYear": 1992,
+"origins": "Earlier 'middle way' ideas",
+"emergence": "New Democrats and New Labour, 1990s",
+"development": "Late 1990s"
+},
+"liberal-centrism": {
+"originYear": 1689,
+"emergenceYear": 1815,
+"origins": "Locke, Montesquieu",
+"emergence": "French juste milieu and constitutional liberalism",
+"development": "20th-century centre parties",
+"note": "No agreed founding point."
+},
+"ordoliberalism": {
+"originYear": 1890,
+"emergenceYear": 1933,
+"origins": "Classical liberalism; historical school",
+"emergence": "Freiburg School, 1930s",
+"development": "Postwar West Germany",
+"source": [
+"Article on the genesis of ordoliberalism (Springer)",
+"https://link.springer.com/article/10.1007/s11127-021-00879-w"
+]
+},
+"social-market-economy": {
+"originYear": 1930,
+"emergenceYear": 1946,
+"origins": "Ordoliberalism; Christian social ethics",
+"emergence": "Müller-Armack's term (1946)",
+"development": "West Germany from 1949"
+},
+"christian-democracy": {
+"originYear": 1789,
+"emergenceYear": 1850,
+"origins": "Catholic and Protestant responses to revolution",
+"emergence": "19th-century Christian social and democratic movements",
+"development": "Major governing force after 1945",
+"source": [
+"Encyclopedia.com: Christian Democracy",
+"https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/christian-democracy"
+]
+},
+"technocracy": {
+"originYear": 1800,
+"emergenceYear": 1919,
+"origins": "Saint-Simon",
+"emergence": "Term and movement c.1919–1933",
+"development": "Expert governance debates"
+},
+"evidence-based-policy": {
+"originYear": 1900,
+"emergenceYear": 1997,
+"origins": "Social reform statistics; evidence-based medicine",
+"emergence": "UK policy agenda, late 1990s",
+"development": "2000s"
+},
+"syncretic-centrism": {
+"originYear": 1900,
+"emergenceYear": 1950,
+"origins": "Coalition politics",
+"emergence": "Not clearly established",
+"development": "Not clearly established",
+"note": "A descriptive category rather than a historical movement."
+},
+"classical-liberalism": {
+"originYear": 1640,
+"emergenceYear": 1689,
+"origins": "Natural-law and English constitutional debates",
+"emergence": "Locke and Enlightenment political economy; 'liberal' as a party label from c.1810",
+"development": "Dominant in the 19th century",
+"note": "Calling 17th–18th century thinkers 'liberals' is retrospective."
+},
+"one-nation-conservatism": {
+"originYear": 1790,
+"emergenceYear": 1845,
+"origins": "Burke; Tory paternalism",
+"emergence": "Disraeli, Sybil (1845)",
+"development": "Postwar British Conservatism"
+},
+"liberal-conservatism": {
+"originYear": 1790,
+"emergenceYear": 1818,
+"origins": "Burke",
+"emergence": "Post-revolutionary constitutional conservatism",
+"development": "19th–20th century centre-right"
+},
+"compassionate-conservatism": {
+"originYear": 1945,
+"emergenceYear": 1996,
+"origins": "Religious and civic conservatism",
+"emergence": "US usage, 1990s",
+"development": "G. W. Bush, 2000"
+},
+"neoliberalism": {
+"originYear": 1920,
+"emergenceYear": 1947,
+"origins": "Classical liberalism; Lippmann Colloquium (1938)",
+"emergence": "Mont Pelerin Society (1947)",
+"development": "Policy dominance from the late 1970s"
+},
+"moderately-institutionalist-apoliticism": {
+"originYear": 1945,
+"emergenceYear": 1950,
+"origins": "Not clearly established",
+"emergence": "Not clearly established",
+"development": "Not clearly established",
+"note": "This appears not to be a recognised historical ideology."
+},
+"third-positionism": {
+"originYear": 1919,
+"emergenceYear": 1970,
+"origins": "Interwar national-revolutionary ideas",
+"emergence": "Postwar neo-fascist 'third position'",
+"development": "1970s–80s",
+"note": "The label is also applied retrospectively to interwar groups."
+},
+"national-bolshevism": {
+"originYear": 1917,
+"emergenceYear": 1919,
+"origins": "German and Russian responses to 1917",
+"emergence": "Hamburg group (1919); Niekisch",
+"development": "Russian National Bolshevik Party (1990s)"
+},
+"strasserism": {
+"originYear": 1920,
+"emergenceYear": 1925,
+"origins": "Völkisch 'socialism'",
+"emergence": "Strasser brothers within the Nazi Party",
+"development": "Postwar far-right revivals"
+},
+"national-syndicalism": {
+"originYear": 1900,
+"emergenceYear": 1910,
+"origins": "Sorel; integral nationalism",
+"emergence": "French and Italian circles, c.1910",
+"development": "Italy, Spain, Portugal"
+},
+"sorelianism": {
+"originYear": 1890,
+"emergenceYear": 1908,
+"origins": "Marx, Proudhon, Bergson",
+"emergence": "Reflections on Violence (1908)",
+"development": "Influence on left and right"
+},
+"peronism": {
+"originYear": 1930,
+"emergenceYear": 1945,
+"origins": "Argentine nationalism; social Catholicism",
+"emergence": "Perón's movement, 1945",
+"development": "In government from 1946"
+},
+"distributism": {
+"originYear": 1891,
+"emergenceYear": 1912,
+"origins": "Catholic social teaching",
+"emergence": "Belloc and Chesterton, c.1912",
+"development": "Distributist League (1926)"
+},
+"corporatism": {
+"originYear": 1800,
+"emergenceYear": 1880,
+"origins": "Medieval guilds; Hegel",
+"emergence": "Catholic and organicist theory, late 19th century",
+"development": "Interwar states; postwar neo-corporatism"
+},
+"integralism": {
+"originYear": 1864,
+"emergenceYear": 1900,
+"origins": "Ultramontanism; Syllabus of Errors",
+"emergence": "Early 20th-century Catholic integrism",
+"development": "Portugal, Brazil; recent revival"
+},
+"ba-athism": {
+"originYear": 1930,
+"emergenceYear": 1943,
+"origins": "Arab nationalism",
+"emergence": "Aflaq and Bitar; party founded 1947",
+"development": "Syria and Iraq from 1963"
+},
+"nasserism": {
+"originYear": 1930,
+"emergenceYear": 1952,
+"origins": "Egyptian and Arab nationalism",
+"emergence": "Nasser's regime after 1952",
+"development": "1950s–60s"
+},
+"gaddafism": {
+"originYear": 1952,
+"emergenceYear": 1973,
+"origins": "Nasserism; Islam",
+"emergence": "Third Universal Theory, 1970s",
+"development": "Libya to 2011"
+},
+"eurasianism": {
+"originYear": 1880,
+"emergenceYear": 1921,
+"origins": "Slavophile thought",
+"emergence": "Russian émigré Eurasianists (1921)",
+"development": "Neo-Eurasianism after 1991"
+},
+"national-anarchism": {
+"originYear": 1920,
+"emergenceYear": 1990,
+"origins": "National-revolutionary ideas",
+"emergence": "Southgate and others, 1990s",
+"development": "Marginal"
+},
+"eco-fascism": {
+"originYear": 1900,
+"emergenceYear": 1980,
+"origins": "Völkisch environmentalism; blood-and-soil",
+"emergence": "Label and self-identification, late 20th century",
+"development": "Online currents since 2010s",
+"note": "Its use for interwar movements is debated."
+},
+"falangism": {
+"originYear": 1920,
+"emergenceYear": 1933,
+"origins": "Spanish nationalism; Italian Fascism",
+"emergence": "Falange founded (1933)",
+"development": "Absorbed into Franco's regime from 1937"
+},
+"social-credit": {
+"originYear": 1910,
+"emergenceYear": 1920,
+"origins": "Underconsumption theory",
+"emergence": "Douglas, c.1918–1924",
+"development": "Canada, 1930s onwards"
+},
+"guild-conservatism-red-toryism": {
+"originYear": 1845,
+"emergenceYear": 1966,
+"origins": "Tory paternalism",
+"emergence": "Horowitz's 'Red Tory' (1966)",
+"development": "Blond, 2009",
+"note": "The paired name merges distinct traditions."
+},
+"blue-labour": {
+"originYear": 1890,
+"emergenceYear": 2009,
+"origins": "Ethical socialism; guild traditions",
+"emergence": "Glasman, 2009",
+"development": "2010s onwards"
+},
+"communitarian-nationalism": {
+"originYear": 1800,
+"emergenceYear": 1991,
+"origins": "Romantic nationalism",
+"emergence": "Not clearly established",
+"development": "Post-Cold War anti-globalist politics",
+"note": "A loose descriptive category."
+},
+"producerism": {
+"originYear": 1776,
+"emergenceYear": 1820,
+"origins": "Labour theory of property; republicanism",
+"emergence": "Jacksonian-era politics",
+"development": "US populist movements",
+"note": "The term is largely an analyst's label."
+},
+"populist-autarky": {
+"originYear": 1800,
+"emergenceYear": 1920,
+"origins": "Fichte's closed commercial state; List",
+"emergence": "Not clearly established",
+"development": "Interwar autarky programmes",
+"note": "A descriptive category rather than a named tradition."
+},
+"kemalism": {
+"originYear": 1860,
+"emergenceYear": 1923,
+"origins": "Ottoman reformism; positivism",
+"emergence": "Turkish Republic (1923)",
+"development": "Six principles codified 1931–37"
+},
+"pancasila": {
+"originYear": 1920,
+"emergenceYear": 1945,
+"origins": "Indonesian nationalism",
+"emergence": "Sukarno's speech (1945)",
+"development": "State ideology under successive regimes"
+},
+"integral-nationalism": {
+"originYear": 1870,
+"emergenceYear": 1900,
+"origins": "Counter-revolutionary thought",
+"emergence": "Maurras and Action Française",
+"development": "Interwar Europe"
+},
+"conservative-liberalism": {
+"originYear": 1790,
+"emergenceYear": 1815,
+"origins": "Burke; moderate Enlightenment",
+"emergence": "French Doctrinaires and similar currents",
+"development": "19th–20th century parties"
+},
+"fiscal-conservatism": {
+"originYear": 1776,
+"emergenceYear": 1830,
+"origins": "Smith on public debt",
+"emergence": "19th-century 'sound finance'",
+"development": "Modern label and politics, 20th century"
+},
+"thatcherism": {
+"originYear": 1945,
+"emergenceYear": 1975,
+"origins": "Neoliberal and Conservative thought",
+"emergence": "Thatcher's leadership from 1975",
+"development": "1979–1990 government"
+},
+"reaganism": {
+"originYear": 1955,
+"emergenceYear": 1980,
+"origins": "Postwar US conservative fusionism",
+"emergence": "Reagan presidency",
+"development": "1980s"
+},
+"neoconservatism": {
+"originYear": 1950,
+"emergenceYear": 1970,
+"origins": "Cold War liberalism",
+"emergence": "US intellectuals, c.1970",
+"development": "1990s–2000s"
+},
+"traditionalist-conservatism": {
+"originYear": 1688,
+"emergenceYear": 1790,
+"origins": "Hooker; Bolingbroke",
+"emergence": "Burke's Reflections (1790); 'conservative' as a term from 1818",
+"development": "19th century onwards",
+"source": [
+"Stanford Encyclopedia of Philosophy: Conservatism",
+"https://plato.stanford.edu/entries/conservatism/"
+]
+},
+"social-conservatism": {
+"originYear": 1790,
+"emergenceYear": 1830,
+"origins": "Religious and counter-revolutionary thought",
+"emergence": "19th-century moral politics",
+"development": "Modern label, late 20th century"
+},
+"national-conservatism": {
+"originYear": 1870,
+"emergenceYear": 2016,
+"origins": "19th-century national conservative parties",
+"emergence": "Current movement, later 2010s",
+"development": "Conferences from 2019",
+"note": "The name has also been used for older European parties."
+},
+"paleoconservatism": {
+"originYear": 1920,
+"emergenceYear": 1985,
+"origins": "US 'Old Right'",
+"emergence": "Named in the 1980s",
+"development": "Buchanan campaigns, 1990s"
+},
+"cultural-conservatism": {
+"originYear": 1757,
+"emergenceYear": 1800,
+"origins": "Burke; Herder",
+"emergence": "Romantic-era defence of national culture",
+"development": "19th century onwards"
+},
+"right-wing-populism": {
+"originYear": 1850,
+"emergenceYear": 1890,
+"origins": "Plebiscitary and nativist movements",
+"emergence": "Late 19th century",
+"development": "Major force since the 1980s",
+"note": "'Populism' is a contested category."
+},
+"economic-nationalism": {
+"originYear": 1600,
+"emergenceYear": 1791,
+"origins": "Mercantilism",
+"emergence": "Hamilton's Report on Manufactures; List (1841)",
+"development": "Tariff politics"
+},
+"agrarian-conservatism": {
+"originYear": 1750,
+"emergenceYear": 1815,
+"origins": "Landed and rural traditions",
+"emergence": "19th-century agrarian interests",
+"development": "Interwar rural politics"
+},
+"civic-conservatism": {
+"originYear": 1790,
+"emergenceYear": 1990,
+"origins": "Burke; Tocqueville",
+"emergence": "1990s",
+"development": "2010s 'Big Society'"
+},
+"libertarianism-right": {
+"originYear": 1689,
+"emergenceYear": 1945,
+"origins": "Locke; classical and individualist liberalism",
+"emergence": "US mid-20th century adoption of the label",
+"development": "Rothbard, Nozick; 1970s onwards",
+"source": [
+"Stanford Encyclopedia of Philosophy: Libertarianism",
+"https://plato.stanford.edu/entries/libertarianism/"
+]
+},
+"minarchism": {
+"originYear": 1792,
+"emergenceYear": 1971,
+"origins": "Humboldt; night-watchman state",
+"emergence": "Term from the 1970s",
+"development": "Nozick (1974)"
+},
+"objectivism": {
+"originYear": 1936,
+"emergenceYear": 1957,
+"origins": "Rand's early fiction",
+"emergence": "Atlas Shrugged and Objectivist circle",
+"development": "1960s onwards"
+},
+"austrian-school-libertarianism": {
+"originYear": 1871,
+"emergenceYear": 1945,
+"origins": "Menger and the Austrian School",
+"emergence": "Mises and Hayek's postwar circles; Rothbard",
+"development": "1970s revival",
+"note": "The Austrian School of economics (1871) is older than this political current."
+},
+"chicago-school-economics": {
+"originYear": 1920,
+"emergenceYear": 1946,
+"origins": "Neoclassical economics",
+"emergence": "Postwar Chicago department under Friedman and others",
+"development": "1970s–80s"
+},
+"paleolibertarianism": {
+"originYear": 1945,
+"emergenceYear": 1990,
+"origins": "US Old Right; Rothbard",
+"emergence": "Rockwell, 1990",
+"development": "1990s"
+},
+"anarcho-capitalism": {
+"originYear": 1849,
+"emergenceYear": 1965,
+"origins": "Molinari; US individualist anarchists",
+"emergence": "Rothbard, 1950s–60s",
+"development": "1970s onwards"
+},
+"voluntaryism": {
+"originYear": 1840,
+"emergenceYear": 1982,
+"origins": "19th-century British voluntaryists",
+"emergence": "The Voluntaryist (1982)",
+"development": "Small modern current"
+},
+"agorism": {
+"originYear": 1960,
+"emergenceYear": 1975,
+"origins": "Rothbardian libertarianism",
+"emergence": "Konkin, 1970s",
+"development": "New Libertarian Manifesto (1980)"
+},
+"propertarianism": {
+"originYear": 1960,
+"emergenceYear": 2009,
+"origins": "Rothbard",
+"emergence": "Modern named current, c.2000s–2010s",
+"development": "Small online movement",
+"note": "The term has older, different uses."
+},
+"crypto-anarchism": {
+"originYear": 1976,
+"emergenceYear": 1988,
+"origins": "Public-key cryptography",
+"emergence": "May's manifesto (1988)",
+"development": "Cypherpunks; Bitcoin from 2008"
+},
+"constitutional-monarchism-authoritarian": {
+"originYear": 1650,
+"emergenceYear": 1814,
+"origins": "Enlightened absolutism and mixed government",
+"emergence": "Post-Napoleonic charters",
+"development": "German Empire; some modern monarchies"
+},
+"absolute-monarchism": {
+"originYear": 1576,
+"emergenceYear": 1660,
+"origins": "Bodin",
+"emergence": "Practised and theorised in 17th-century Europe",
+"development": "Surviving monarchies"
+},
+"feudalism-neo-feudalism": {
+"originYear": 800,
+"emergenceYear": 900,
+"origins": "Late Roman and Frankish institutions",
+"emergence": "Medieval Europe; 'feudalism' is a later construct",
+"development": "Neo-feudalism as a modern critique and proposal",
+"note": "Historians dispute whether 'feudalism' is a coherent system; it was not a self-declared ideology."
+},
+"reactionaryism": {
+"originYear": 1750,
+"emergenceYear": 1794,
+"origins": "Counter-Enlightenment",
+"emergence": "Opposition to the French Revolution (Maistre)",
+"development": "Restoration and later movements"
+},
+"ultra-conservatism": {
+"originYear": 1790,
+"emergenceYear": 1815,
+"origins": "Counter-revolution",
+"emergence": "French Ultra-royalists",
+"development": "Recurring label"
+},
+"theocracy": {
+"originYear": -1000,
+"emergenceYear": 100,
+"origins": "Ancient priestly rule",
+"emergence": "Josephus coins the term, 1st century",
+"development": "Various religious states"
+},
+"christian-nationalism": {
+"originYear": 1600,
+"emergenceYear": 1950,
+"origins": "Established churches and providential nationhood",
+"emergence": "Not clearly established",
+"development": "Prominent in the US since the late 20th century",
+"note": "Historians disagree on when it becomes distinct."
+},
+"dominionism": {
+"originYear": 1960,
+"emergenceYear": 1973,
+"origins": "Reformed theology; Christian Reconstructionism",
+"emergence": "Rushdoony (1973)",
+"development": "1980s onwards",
+"note": "The label is mainly used by critics and analysts."
+},
+"islamism": {
+"originYear": 1870,
+"emergenceYear": 1928,
+"origins": "Islamic reformism",
+"emergence": "Muslim Brotherhood (1928)",
+"development": "Major force from the 1970s"
+},
+"salafi-jihadism": {
+"originYear": 1928,
+"emergenceYear": 1980,
+"origins": "Salafism; Qutb",
+"emergence": "Afghan war era",
+"development": "Al-Qaeda, ISIS"
+},
+"khomeinism": {
+"originYear": 1900,
+"emergenceYear": 1970,
+"origins": "Shi'i jurisprudence",
+"emergence": "Khomeini's lectures on Islamic government (1970)",
+"development": "Iran after 1979"
+},
+"hindutva": {
+"originYear": 1870,
+"emergenceYear": 1923,
+"origins": "Hindu revivalism",
+"emergence": "Savarkar (1923)",
+"development": "RSS from 1925; national power from the 1990s"
+},
+"zionism-revisionist-religious-right": {
+"originYear": 1897,
+"emergenceYear": 1925,
+"origins": "Zionism; religious messianism",
+"emergence": "Jabotinsky's Revisionists (1925)",
+"development": "Religious Zionist right after 1967"
+},
+"neo-reactionaryism-nrx": {
+"originYear": 1850,
+"emergenceYear": 2007,
+"origins": "Carlyle; elitist theory",
+"emergence": "Yarvin's blog, 2007",
+"development": "2010s"
+},
+"stratocracy": {
+"originYear": -600,
+"emergenceYear": 1650,
+"origins": "Ancient military states",
+"emergence": "Term in use from the 17th century",
+"development": "Military regimes",
+"note": "A form of government more than an ideology."
+},
+"authoritarian-capitalism": {
+"originYear": 1800,
+"emergenceYear": 1920,
+"origins": "Bonapartism",
+"emergence": "Not clearly established",
+"development": "East Asian and Latin American regimes",
+"note": "An analytical category, not a self-declared ideology."
+},
+"pinochetism": {
+"originYear": 1955,
+"emergenceYear": 1973,
+"origins": "Chilean conservatism; Chicago economics",
+"emergence": "1973 coup",
+"development": "1975 onwards"
+},
+"illiberal-democracy": {
+"originYear": 1950,
+"emergenceYear": 1997,
+"origins": "Plebiscitary rule",
+"emergence": "Zakaria's term (1997)",
+"development": "Orbán's usage from 2014"
+},
+"identitarianism": {
+"originYear": 1960,
+"emergenceYear": 2002,
+"origins": "French Nouvelle Droite",
+"emergence": "Bloc Identitaire, early 2000s",
+"development": "2010s"
+},
+"ethnonationalism": {
+"originYear": 1770,
+"emergenceYear": 1848,
+"origins": "Herder; Romantic nationalism",
+"emergence": "19th-century ethnic national movements",
+"development": "20th century",
+"note": "The term is modern."
+},
+"ultranationalism": {
+"originYear": 1800,
+"emergenceYear": 1870,
+"origins": "Romantic nationalism",
+"emergence": "Radical nationalist leagues, late 19th century",
+"development": "Interwar movements"
+},
+"irredentism": {
+"originYear": 1848,
+"emergenceYear": 1866,
+"origins": "National unification movements",
+"emergence": "Italian 'irredenta' politics, 1870s",
+"development": "Recurring"
+},
+"clerical-fascism": {
+"originYear": 1900,
+"emergenceYear": 1922,
+"origins": "Catholic reaction and nationalism",
+"emergence": "Term used in 1920s Italy",
+"development": "Interwar regimes and movements",
+"note": "Which regimes qualify is disputed."
+},
+"classical-fascism": {
+"originYear": 1890,
+"emergenceYear": 1919,
+"origins": "Integral nationalism; revolutionary syndicalism",
+"emergence": "Fasci di combattimento (1919)",
+"development": "Regime from 1922",
+"note": "Sternhell traces the ideology to before 1914; others stress the First World War.",
+"source": [
+"New York Review of Books on Sternhell and fascism",
+"https://www.nybooks.com/articles/1994/06/23/radicals/"
+]
+},
+"neo-fascism": {
+"originYear": 1943,
+"emergenceYear": 1946,
+"origins": "Interwar fascism",
+"emergence": "Italian Social Movement (1946)",
+"development": "Postwar parties and groups"
+},
+"national-socialism-nazism": {
+"originYear": 1870,
+"emergenceYear": 1920,
+"origins": "Völkisch nationalism and racial antisemitism",
+"emergence": "NSDAP programme (1920)",
+"development": "Regime 1933–45"
+},
+"neo-nazism": {
+"originYear": 1945,
+"emergenceYear": 1950,
+"origins": "Nazism",
+"emergence": "Postwar successor groups",
+"development": "1960s onwards"
+},
+"esoteric-hitlerism": {
+"originYear": 1900,
+"emergenceYear": 1958,
+"origins": "Ariosophy",
+"emergence": "Savitri Devi; Serrano",
+"development": "1970s onwards"
+},
+"racial-supremacism": {
+"originYear": 1500,
+"emergenceYear": 1800,
+"origins": "Colonial slavery and caste hierarchies",
+"emergence": "Pseudo-scientific racial theory",
+"development": "19th–20th centuries"
+},
+"accelerationism-far-right": {
+"originYear": 1980,
+"emergenceYear": 2015,
+"origins": "Siege (collected 1992)",
+"emergence": "Online neo-Nazi networks, mid-2010s",
+"development": "Late 2010s"
+},
+"true-centrism": {"originYear":2026,"emergenceYear":2026,"origins":"Not a historical movement","emergence":"Defined by this project","development":"None"},
+"new-labour": {"originYear": 1983, "emergenceYear": 1994, "origins": "Labour modernisation after 1983", "emergence": "Blair becomes leader and rewrites Clause IV, 1994–95", "development": "In government 1997–2010", "note": "Differs between 1997 and after 2001. Overlaps the existing Third Way entry, which describes the wider international current.", "source": ["Manwaring, Corbyn's Labour agenda (LSE)", "https://blogs.lse.ac.uk/politicsandpolicy/corbyns-labour-agenda"]},
+"corbynism": {"originYear": 1980, "emergenceYear": 2015, "origins": "The Labour left of the 1970s and 1980s", "emergence": "Corbyn elected leader, 2015", "development": "Manifestos of 2017 and 2019; declined after 2020", "note": "Scholars disagree whether it was a coherent ideology or a set of positions; labels range from social democracy to left populism.", "source": ["Ward and Kerr, Corbynism: a coherent ideology?", "https://eprints.soton.ac.uk/481910/"]},
+"african-nationalism": {"originYear": 1890, "emergenceYear": 1919, "origins": "Early Pan-African thought and resistance to colonial rule", "emergence": "Pan-African Congresses and national congresses after 1919", "development": "Independence movements, 1945–1990s", "note": "A family of movements, not one programme. Overlaps the existing African Socialism entry and Pan-Africanism.", "source": ["Pan-Africanism (encyclopedia.com)", "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/pan-africanism"]},
+"national-syndicalism-portugal": {"originYear": 1914, "emergenceYear": 1932, "origins": "Lusitanian Integralism", "emergence": "Movement founded, 1932", "development": "Banned 1934", "note": "Rolão Preto later turned to democratic opposition; this profile is 1932–34 only.", "source": ["National Syndicalists (Portugal)", "https://en.wikipedia.org/wiki/National_Syndicalists_(Portugal)"]},
+"national-syndicalism-italy": {"originYear": 1902, "emergenceYear": 1914, "origins": "Italian revolutionary syndicalism", "emergence": "Interventionist syndicalists, 1914", "development": "Fed into Fascist unions in the 1920s", "note": "Figures such as De Ambris and Rossoni later diverged: some opposed Fascism, others served it.", "source": ["National syndicalism", "https://en.wikipedia.org/wiki/National_syndicalism"]},
+"cercle-proudhon": {"originYear": 1908, "emergenceYear": 1911, "origins": "Action Française and Sorelian syndicalism", "emergence": "Founded December 1911", "development": "Review published 1912–14", "note": "Small and short-lived; members held different positions on the state and monarchy.", "source": ["Cercle Proudhon (marxists.org)", "https://www.marxists.org/history/france/cercle-proudhon/index.htm"]},
+"nazi-maoism": {"originYear": 1945, "emergenceYear": 1968, "origins": "Post-war neo-fascism and Third Worldism", "emergence": "Student groups and Freda's 1969 book", "development": "Largely faded after 1973", "note": "The label covers a few small groups and was often applied by others. Some adherents were linked to political violence.", "source": ["Nazi-Maoism", "https://en.wikipedia.org/wiki/Nazi-Maoism"]},
+"jacobinism": {"originYear": 1762, "emergenceYear": 1789, "origins": "Rousseau and republican thought", "emergence": "Jacobin Club formed, 1789", "development": "Dominant 1793–94; a lasting French tradition", "note": "Democratic principle and Terror practice pull the authority and democracy values in opposite directions.", "source": ["Jacobin (politics)", "https://en.wikipedia.org/wiki/Jacobin_(politics)"]},
+"futurism": {"originYear": 1909, "emergenceYear": 1918, "origins": "The 1909 Futurist manifesto", "emergence": "Futurist Political Party, 1918", "development": "Absorbed into or sidelined by Fascism", "note": "An art movement first; its politics shifted as Marinetti moved in and out of alignment with Mussolini.", "source": ["Futurist Political Party", "https://en.wikipedia.org/wiki/Futurist_Political_Party"]},
+"fiumanism": {"originYear": 1915, "emergenceYear": 1919, "origins": "Interventionism and irredentism", "emergence": "Occupation of Fiume, 1919", "development": "Ended December 1920", "note": "The written constitution was far more democratic than day-to-day rule, and was barely implemented.", "source": ["Italian Regency of Carnaro", "https://en.wikipedia.org/wiki/Italian_Regency_of_Carnaro"]},
+"labour-zionism": {"originYear": 1862, "emergenceYear": 1903, "origins": "Moses Hess, Syrkin and Borochov", "emergence": "Second Aliyah and Poale Zion, from 1904", "development": "Dominant in Israel until 1977", "note": "Ranged from Marxist to mainly national-statist; policy shifted greatly after 1948 and again after the 1980s.", "source": ["Labor Zionism", "https://en.wikipedia.org/wiki/Labor_Zionism"]},
+"war-communism": {"originYear": 1903, "emergenceYear": 1918, "origins": "Bolshevik theory and wartime state control", "emergence": "Mid-1918", "development": "Replaced by the New Economic Policy, 1921", "note": "Historians dispute how far it was an emergency improvisation or a deliberate leap to communism.", "source": ["War communism", "https://en.wikipedia.org/wiki/War_communism"]},
+"postmodernism-political": {"originYear": 1870, "emergenceYear": 1979, "origins": "Nietzsche and later critics of metaphysics", "emergence": "Lyotard's The Postmodern Condition, 1979", "development": "Spread through the humanities from the 1980s", "note": "Not a political programme. Many thinkers so labelled rejected the term and disagreed on politics. Consider browse-only.", "source": ["Postmodernism (Stanford Encyclopedia)", "https://plato.stanford.edu/entries/postmodernism/"]},
+"maoism-gang-of-four": {"originYear": 1956, "emergenceYear": 1966, "origins": "Mao's break with Soviet \"revisionism\"", "emergence": "Cultural Revolution, 1966", "development": "Leaders arrested 1976; upheld by small parties afterwards", "note": "Very close to the existing Maoism entry. Which decisions were Mao's and which the Gang's remains unclear.", "source": ["Gang of Four", "https://en.wikipedia.org/wiki/Gang_of_Four"]},
+"dengism": {"originYear": 1962, "emergenceYear": 1978, "origins": "Pragmatist currents in the Chinese party", "emergence": "Reform and opening, December 1978", "development": "Shaped policy into the 2000s", "note": "Early reform and the post-1992 phase differ in how far markets went.", "source": ["Miller, What would Deng do? (Hoover)", "https://www.hoover.org/sites/default/files/research/docs/clm52am.pdf"]},
+"xi-jinping-thought": {"originYear": 1978, "emergenceYear": 2017, "origins": "Marxism-Leninism, Mao and reform-era doctrine", "emergence": "Written into the Party constitution, 2017", "development": "Ongoing", "note": "Official doctrine and practice differ, and it is still changing.", "source": ["Miller, What would Deng do? (Hoover)", "https://www.hoover.org/sites/default/files/research/docs/clm52am.pdf"]},
+"national-bolshevism-other-russia": {"originYear": 1993, "emergenceYear": 2010, "origins": "National Bolshevik Party", "emergence": "Founded 2010", "development": "Opposition and later support for expansion", "note": "Positions moved toward support for state foreign policy after 2014.", "source": ["Counter Extremism Project, The Other Russia", "https://www.counterextremism.com/blog/violence-oriented-right-wing-extremist-actors-russia-other-russia-e-v-limonov-part-1"]},
+"national-bolshevik-front": {"originYear": 1993, "emergenceYear": 2006, "origins": "National Bolshevik Party and Eurasianism", "emergence": "Split, August 2006", "development": "Marginal afterwards", "note": "Very little reliable material; most values are inferred from its stated alignment.", "source": ["National Bolshevik Front", "https://en.wikipedia.org/wiki/National_Bolshevik_Front"]},
+"fourth-political-theory": {"originYear": 1920, "emergenceYear": 2009, "origins": "Traditionalism, the Conservative Revolution and Eurasianism", "emergence": "Book published 2009", "development": "Influential on parts of the international radical right", "note": "A philosophical sketch more than a programme; characterised in scholarship as radical conservatism. Overlaps Eurasianism.", "source": ["The Fourth Political Theory", "https://en.wikipedia.org/wiki/The_Fourth_Political_Theory"]},
+"united-russia": {"originYear": 1999, "emergenceYear": 2001, "origins": "Unity and Fatherland–All Russia blocs", "emergence": "Formed 2001", "development": "Dominant party since 2003", "note": "Its ideology is deliberately broad and follows government policy. These values rest largely on policy in office.", "source": ["United Russia", "https://en.wikipedia.org/wiki/United_Russia"]},
+"vhemt": {"originYear": 1970, "emergenceYear": 1991, "origins": "1970s environmentalism and population concern", "emergence": "Les Knight begins publishing as VHEMT, 1991", "development": "A loose network, mainly online", "note": "Economics, nation, foreign policy, territory and governance are inferred and near the middle or low confidence.", "source": ["Voluntary Human Extinction Movement", "https://en.wikipedia.org/wiki/Voluntary_Human_Extinction_Movement"]},
+"tatenokaism": {"originYear": 1945, "emergenceYear": 1968, "origins": "Pre-war emperor-centred nationalism", "emergence": "Shield Society founded 1968", "development": "Ended with Mishima's death, 1970", "note": "Mainly cultural and aesthetic; he said little on economics. Political Change mixes restoration with violent means.", "source": ["Tatenokai", "https://en.wikipedia.org/wiki/Tatenokai"]},
+"bonapartism": {"originYear": 1799, "emergenceYear": 1799, "origins": "Revolutionary state and military leadership", "emergence": "Consulate, 1799", "development": "Second Empire 1852–70; a later French tradition", "note": "Differs between the First and Second Empires. Later Marxist and journalistic uses of the term are not covered.", "source": ["Bonapartisme (Encyclopaedia Universalis, French)", "https://www.universalis.fr/encyclopedie/bonapartisme/"]},
+"khmer-socialism": {"originYear": 1951, "emergenceYear": 1975, "origins": "Cambodian communism and Paris student circles", "emergence": "In power April 1975", "development": "Overthrown 1979; insurgency into the 1990s", "note": "Claimed classlessness while ranking \"base\" above \"new\" people. Its agrarian nationalism does not fit a simple progress scale.", "source": ["USHMM, Forced labor and collectivization", "https://www.ushmm.org/genocide-prevention/countries/cambodia/forced-labor-and-collectivization"]},
+"byronism": {"originYear": 1789, "emergenceYear": 1812, "origins": "Whig and radical politics of the French Revolution era", "emergence": "Byron's Lords speeches, 1812", "development": "Inspired European liberal nationalists", "note": "A literary attitude as much as a politics; \"Byronism\" usually names a cultural style. Consider browse-only.", "source": ["Stanford Arcade, Byron's preposterous liberalism", "https://shc.stanford.edu/arcade/publications/occasion/liberalism-literature-and-emotions-long-nineteenth-century/lord-byrons"]}
+};
