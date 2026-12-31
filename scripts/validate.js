@@ -1,12 +1,27 @@
 #!/usr/bin/env node
 // Data, selection and scoring checks. Run from anywhere: node scripts/validate.js
 import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import { DOMAINS, periods, DOMAIN_SCALE_LABELS, SCALE_POSITIONS, scaleLabel, formatScore } from '../data/domains.js';
 import { questions, QUESTION_KEYS, likert } from '../data/questions.js';
 import { selectQuestionIds, TEST_LENGTHS, ORIGINAL_BANK_SIZE } from '../js/selection.js';
-import { computeDomainScores, findClosest, keyFor } from '../js/matching.js';
+import { computeDomainScores, findClosest, keyFor, canMatch, MIN_DOMAINS } from '../js/matching.js';
 import { ideologies } from '../data/ideologies.js';
 import { HISTORY } from '../data/history.js';
+import { parseSession } from '../js/session.js';
+import { METHOD_VERSION, UNSTAMPED_VERSION, SUPPORTED_VERSIONS } from '../js/version.js';
+import { snapshot } from './snapshot.js';
+import { PEOPLE } from '../data/people.js';
+import { PEOPLE_PROFILES } from '../data/people-profiles.js';
+import { IDEOLOGY_NOTES } from '../data/profile-notes.js';
+import { VALUES } from '../data/valuesCard.config.js';
+import { CHANGELOG } from '../data/changelog.js';
+import { resolveValuesCard } from '../js/valuesCard.js';
+import { people, isMatchable, closestPeople } from '../js/people.js';
+import { generate } from './build-profiles.js';
+import { questionFor, DONT_KNOW, ideologiesFor } from '../js/bank.js';
+import { V050_UNSCORED } from '../data/questions-v050.js';
+import { eraMatches, eraNote, selectWithCap, ERA_CAP } from '../js/eras.js';
 
 const errors = [];
 const fail = msg => errors.push(msg);
@@ -39,12 +54,36 @@ DOMAINS.forEach((domain, d) => {
   }
 });
 
-// The original 160 questions, their help text and keys must not change.
+// The v0.5.0 questions, help text and keys must still be reproducible exactly.
+const original = questions.slice(0, ORIGINAL_BANK_SIZE);
 const originalHash = createHash('sha256').update(JSON.stringify([
-  questions.slice(0, ORIGINAL_BANK_SIZE).map(q => [q.id, q.domain, q.text, q.help ?? '']),
-  Object.entries(QUESTION_KEYS).map(([d, k]) => [d, k.slice(0, 8)])
+  original.map(q => questionFor(q.id, '0.5.0')).map(q => [q.id, q.domain, q.text, q.help ?? '']),
+  Object.keys(QUESTION_KEYS).map((d, i) => [d, original.slice(i * 8, i * 8 + 8).map(q => keyFor(q.id, '0.5.0'))])
 ])).digest('hex');
-if (originalHash !== '12c9015393b9e01114a8d8a80a07e0ae344053d6606ea5b8eb40213b2c366b51') fail('The original 160 questions or their keys have changed');
+if (originalHash !== '12c9015393b9e01114a8d8a80a07e0ae344053d6606ea5b8eb40213b2c366b51') fail('The v0.5.0 questions or keys are no longer reproduced');
+// The questions added for Extended are the same in both versions.
+const addedHash = createHash('sha256').update(JSON.stringify([
+  questions.slice(ORIGINAL_BANK_SIZE).map(q => [q.id, q.domain, q.text, q.help ?? '']),
+  Object.entries(QUESTION_KEYS).map(([d, k]) => [d, k.slice(8)])
+])).digest('hex');
+if (addedHash !== 'c817c900ec15e881a9628fc68f2b63935e3324080b9f4724af6866946b58f9b7') fail('Questions 161-320 or their keys have changed');
+
+// The approved directions of the 30 questions that were unscored in v0.5.0.
+const PLUS = [47, 68, 76, 84, 95, 105, 110, 111, 131, 144, 150, 158, 159];
+const MINUS = [1, 13, 31, 39, 44, 59, 79, 83, 85, 108, 112, 130, 134, 139, 141, 155, 160];
+if (V050_UNSCORED.join() !== [...PLUS, ...MINUS].sort((a, b) => a - b).join()) fail('The 30 reviewed questions do not match the unscored v0.5.0 questions');
+for (const [list, key] of [[PLUS, 1], [MINUS, -1]]) {
+  for (const id of list) if (keyFor(id) !== key) fail(`Question ${id}: expected direction ${key}`);
+}
+// Balance of the original eight, [higher, lower].
+const UNEVEN = { Culture: [5, 3], Nation: [5, 3], 'Foreign Policy': [5, 3], 'Individualism vs Communitarianism': [5, 3],
+                 'Ethical Values': [3, 5], 'Environmental Philosophy': [3, 5] };
+for (const domain of DOMAINS) {
+  const keys = QUESTION_KEYS[domain].slice(0, 8);
+  const got = [keys.filter(k => k === 1).length, keys.filter(k => k === -1).length];
+  const want = UNEVEN[domain] ?? [4, 4];
+  if (got.join() !== want.join()) fail(`${domain}: balance ${got.join('/')}, expected ${want.join('/')}`);
+}
 for (const q of questions) {
   if (!DOMAINS.includes(q.domain)) fail(`Question ${q.id}: unknown domain "${q.domain}"`);
 }
@@ -53,15 +92,26 @@ for (const [domain, keys] of Object.entries(QUESTION_KEYS)) {
   if (keys.some(k => ![-1, 0, 1].includes(k))) fail(`QUESTION_KEYS["${domain}"]: keys must be -1, 0 or 1`);
 }
 
-// 2. Ideologies and HISTORY match one to one.
+// 2. Ideology ids are permanent, and HISTORY matches them one to one.
+const issuedIds = JSON.parse(readFileSync(new URL('./ideology-ids.json', import.meta.url)));
 const names = new Set();
-for (const { name } of ideologies) {
+const ids = new Set();
+for (const { id, name, matchable } of ideologies) {
   if (names.has(name)) fail(`Duplicate ideology name: ${name}`);
   names.add(name);
-  if (!has(HISTORY, name)) fail(`${name}: no HISTORY entry`);
+  if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id ?? '')) { fail(`${name}: missing or badly formed id`); continue; }
+  if (ids.has(id)) fail(`Duplicate ideology id: ${id}`);
+  ids.add(id);
+  if (!issuedIds.includes(id)) fail(`${name}: id "${id}" is not listed in scripts/ideology-ids.json`);
+  if (!has(HISTORY, id)) fail(`${name}: no HISTORY entry`);
+  if (matchable !== undefined && typeof matchable !== 'boolean') fail(`${name}: matchable must be true or false`);
 }
-for (const name of Object.keys(HISTORY)) {
-  if (!names.has(name)) fail(`Orphaned HISTORY key: ${name}`);
+if (new Set(issuedIds).size !== issuedIds.length) fail('ideology-ids.json lists an id twice');
+for (const id of issuedIds) {
+  if (!ids.has(id)) fail(`Issued id "${id}" is no longer used: ids must not be changed or removed`);
+}
+for (const id of Object.keys(HISTORY)) {
+  if (!ids.has(id)) fail(`Orphaned HISTORY key: ${id}`);
 }
 
 // 3 and 4. Era keys exist; profile scores are numbers in [-3, 3].
@@ -126,8 +176,7 @@ for (const [length, { total, perDomain }] of Object.entries(TEST_LENGTHS)) {
     const bad = DOMAINS.filter(domain => {
       const mine = ids.filter(id => questions[id - 1].domain === domain);
       const unscored = mine.filter(id => keyFor(id) === 0).length;
-      const allowedUnscored = length === 'standard' && domain === 'Political Economy' ? 1 : 0;
-      return mine.length !== perDomain || (random && unscored !== allowedUnscored);
+      return mine.length !== perDomain || (random && unscored !== 0);
     });
     if (bad.length) { fail(`${length}: wrong allocation in ${bad.join(', ')}`); break; }
     if (random && ids.some(id => id > ORIGINAL_BANK_SIZE)) { fail(`${length}: used an added question`); break; }
@@ -142,6 +191,19 @@ for (const [length, { total, perDomain }] of Object.entries(TEST_LENGTHS)) {
   }
 }
 if (selectQuestionIds('long').some((id, i) => id !== i + 1)) fail('long: must be questions 1-160 in order');
+
+// Saved v0.5.0 sessions could only contain what that version would draw.
+for (let run = 0; run < 500; run++) {
+  const ids = selectQuestionIds('standard', Math.random, '0.5.0');
+  const unscored = ids.filter(id => keyFor(id, '0.5.0') === 0);
+  if (unscored.length !== 1 || questions[unscored[0] - 1].domain !== 'Political Economy') { fail('v0.5.0 Standard selection changed'); break; }
+}
+// Agreeing with everything no longer cancels out in the uneven domains.
+{
+  const long = selectQuestionIds('long');
+  const agree = computeDomainScores(long.map(() => 3), long);
+  if (Math.abs(agree['Ethical Values'] + 1.25) > 1e-9) fail(`Agree-all Ethical Values is ${agree['Ethical Values']}, expected -1.25`);
+}
 
 // 7. Scoring: every length uses the same -5 to +5 scale.
 if (likert.map(o => o.value).join() !== '3,2,1,0,-1,-2,-3') fail('Answer values have changed');
@@ -166,11 +228,253 @@ for (const length of Object.keys(TEST_LENGTHS)) {
 }
 // An ideology's own profile is its closest match.
 for (const ideology of ideologies) {
+  if (ideology.matchable === false) continue;
   if (findClosest(ideology.profile, ideologies).dist > 0.02) fail(`${ideology.name}: matching failed`);
+}
+
+// 8. A non-matchable profile is never returned, even when it fits exactly.
+const zero = Object.fromEntries(DOMAINS.map(d => [d, 0]));
+const reference = { id: 'test-reference', name: 'Test reference', matchable: false, eras: periods.map(p => p.key), profile: zero };
+const pool = [reference, ...ideologies];
+if (findClosest(zero, pool).id === reference.id) fail('Non-matchable profile returned as closest');
+if (findClosest(zero, pool, 5).some(m => m.id === reference.id)) fail('Non-matchable profile returned in top five');
+if (findClosest(zero, pool, pool.length).length !== ideologies.filter(i => i.matchable !== false).length) {
+  fail('Matching did not return exactly the matchable profiles');
+}
+if (findClosest(zero, [reference]) !== undefined) fail('A pool with no matchable profile should give no match');
+
+// 9. Saved sessions, including those saved by v0.5.0 with no version stamp.
+if (!SUPPORTED_VERSIONS.includes(UNSTAMPED_VERSION)) fail('v0.5.0 sessions are no longer supported');
+if (!SUPPORTED_VERSIONS.includes(METHOD_VERSION)) fail('New sessions could not be reloaded');
+for (const length of Object.keys(TEST_LENGTHS)) {
+  const qids = selectQuestionIds(length);
+  const partial = { length, ids: qids, current: 3, answers: qids.map((_, i) => i < 3 ? i - 1 : null), finished: false };
+  const done = { length, ids: qids, current: qids.length - 1, answers: qids.map((_, i) => (i % 7) - 3), finished: true };
+  for (const old of [partial, done]) {
+    const loaded = parseSession(JSON.stringify(old));
+    if (JSON.stringify(loaded) !== JSON.stringify({ ...old, method: UNSTAMPED_VERSION })) {
+      fail(`${length}: a v0.5.0 session did not load unchanged`);
+    }
+    if (!parseSession(JSON.stringify({ ...old, method: METHOD_VERSION }))) fail(`${length}: a stamped session did not load`);
+    if (parseSession(JSON.stringify({ ...old, method: '99.0.0' }))) fail(`${length}: an unknown version was accepted`);
+  }
+}
+for (const bad of [null, '', 'null', '{', '{}', '{"length":"long"}']) {
+  if (parseSession(bad) !== null) fail(`Unusable session accepted: ${bad}`);
+}
+
+// 10. Same results as the v0.5.0 tag on 1,000 fixed answer sets. The expected
+// value was produced by running snapshot.js against the tag's own code.
+const V050 = '1f6019a4874311a7c275b61eb8674cd592854dddeab867b57ed1f65d7c1c564f';
+if (snapshot({ questions, ideologies: ideologiesFor('0.5.0', ideologies), periods,
+               selectQuestionIds: (length, random) => selectQuestionIds(length, random, '0.5.0'),
+               keyFor: id => keyFor(id, '0.5.0'),
+               computeDomainScores: (answers, ids) => computeDomainScores(answers, ids, '0.5.0'), findClosest, idOf: m => m.id,
+               matchEras: scores => eraMatches(scores, ideologiesFor('0.5.0', ideologies), periods, '0.5.0').map(r => r.match) }) !== V050) {
+  fail('Results differ from v0.5.0');
+}
+
+// 11. Era results: no ideology more than twice, only eligible ideologies, the
+// smallest possible total distance, and the same answer every time.
+{
+  let seed = 4242;
+  const random = () => (seed = (seed * 48271) % 2147483647) / 2147483647;
+  const most = list => Math.max(0, ...Object.values(list.reduce((c, m) => (c[m.id] = (c[m.id] ?? 0) + 1, c), {})));
+  const sorted = list => [...list].sort((a, b) => a.dist - b.dist || (a.id < b.id ? -1 : 1));
+
+  // Against every possible combination, on small random pools with many ties.
+  for (let n = 0; n < 500 && !errors.length; n++) {
+    const ranked = periods.map(() => {
+      const pool = ['a', 'b', 'c', 'd', 'e', 'f'].map(id => ({ id, k: random() })).sort((a, b) => a.k - b.k);
+      return sorted(pool.slice(0, 1 + Math.floor(random() * 6)).map(({ id }) => ({ id, dist: Math.round(random() * 8) / 4 })));
+    });
+    let best = null;
+    (function walk(i, picks, ranks) {
+      if (i === ranked.length) {
+        const counts = {};
+        let excess = 0;
+        for (const p of picks) if ((counts[p.id] = (counts[p.id] ?? 0) + 1) > ERA_CAP) excess++;
+        const total = picks.reduce((a, p) => a + p.dist, 0);
+        const key = [excess, total, ...ranks];
+        const at = best ? key.findIndex((v, k) => Math.abs(v - best.key[k]) > 1e-9) : 0;
+        if (!best || (at >= 0 && key[at] < best.key[at])) best = { key, ids: picks.map(p => p.id).join() };
+        return;
+      }
+      ranked[i].forEach((m, r) => walk(i + 1, [...picks, m], [...ranks, r]));
+    })(0, [], []);
+    const got = selectWithCap(ranked).picks.map(p => p.id).join();
+    if (got !== best.ids) fail(`Era selection is not the best combination (case ${n}): ${got}, expected ${best.ids}`);
+  }
+
+  // Too few alternatives: as few extra appearances as possible, and reported.
+  const only = periods.map(() => [{ id: 'x', dist: 1 }]);
+  if (selectWithCap(only).excess !== periods.length - ERA_CAP) fail('Limited alternatives: wrong excess');
+  const lone = { id: 'lone', name: 'Lone', profile: zero, eras: periods.map(p => p.key) };
+  if (!eraMatches(zero, [lone], periods, METHOD_VERSION).every(r => r.match.id === 'lone' && r.overCap && /no other eligible/.test(eraNote(r)))) {
+    fail('Limited alternatives: the exception is not explained');
+  }
+  // Exact ties: ids decide, whatever order the database is in.
+  const twins = ['delta', 'bravo', 'alpha', 'charlie'].map(id => ({ id, name: id, profile: zero, eras: periods.map(p => p.key) }));
+  const order = pool => eraMatches(zero, pool, periods, METHOD_VERSION).map(r => r.match.id).join();
+  if (order(twins) !== 'alpha,alpha,bravo,bravo,charlie,charlie,delta' || order([...twins].reverse()) !== order(twins)) {
+    fail(`Ties are not resolved by id: ${order(twins)}`);
+  }
+
+  // The real database, including answers that sit exactly on each ideology.
+  const inputs = ideologies.map(i => i.profile);
+  for (let n = 0; n < 2000; n++) {
+    inputs.push(Object.fromEntries(DOMAINS.map(d => [d, random() * 10 - 5])));
+  }
+  for (const scores of inputs) {
+    const results = eraMatches(scores, ideologies, periods, METHOD_VERSION);
+    const free = eraMatches(scores, ideologies, periods, '0.5.0');
+    if (most(results.map(r => r.match)) > ERA_CAP) { fail('An ideology appears more than twice'); break; }
+    if (results.some(r => !r.match.eras.includes(r.period.key))) { fail('An ineligible ideology was chosen'); break; }
+    if (results.some((r, i) => Math.abs(r.closest.dist - free[i].match.dist) > 1e-9)) { fail('Unrestricted closest match not preserved'); break; }
+    // Anything passed over must really be used twice elsewhere.
+    const shown = results.map(r => r.match.id);
+    if (results.some(r => r.replaced.some(m => shown.filter(id => id === m.id).length !== ERA_CAP))) {
+      fail('A note names an ideology that does not appear twice'); break;
+    }
+    // Nothing changes when the cap was never reached.
+    if (most(free.map(r => r.match)) <= ERA_CAP && results.some((r, i) => r.match.dist - free[i].match.dist > 1e-9)) {
+      fail('Results changed although the cap was not needed'); break;
+    }
+  }
+  const theocracy = ideologies.find(i => i.id === 'theocracy').profile;
+  const t = eraMatches(theocracy, ideologies, periods, METHOD_VERSION);
+  if (t.filter(r => r.match.id === 'theocracy').length !== 2) fail('Theocracy example: expected exactly two appearances');
+  if (!t.some(r => /Shown instead of Theocracy/.test(eraNote(r)))) fail('Theocracy example: replacement not explained');
+}
+
+// 12. "Don't know" is left out of scores, and each domain needs half answered.
+{
+  for (const [length, { perDomain }] of Object.entries(TEST_LENGTHS)) {
+    const list = selectQuestionIds(length);
+    const need = Math.ceil(perDomain / 2);
+    const inDomain = list.map(id => questions[id - 1].domain === 'Economics' ? id : null);
+    const answersWith = answered => {
+      let n = 0;
+      return list.map((id, i) => !inDomain[i] ? 3 * keyFor(id) : n++ < answered ? 3 * keyFor(id) : DONT_KNOW);
+    };
+    const enough = computeDomainScores(answersWith(need), list);
+    if (Math.abs(enough.Economics - 5) > 1e-9) fail(`${length}: "Don't know" must not dilute the average`);
+    const short = computeDomainScores(answersWith(need - 1), list);
+    if ('Economics' in short || Object.keys(short).length !== 19) fail(`${length}: a domain with too few answers must have no score`);
+    const neutral = computeDomainScores(list.map(() => 0), list);
+    if (Object.keys(neutral).length !== 20) fail(`${length}: Neutral must still count as an answer`);
+    if (canMatch(computeDomainScores(list.map(() => DONT_KNOW), list))) fail(`${length}: all "Don't know" must not match`);
+  }
+  const some = n => Object.fromEntries(DOMAINS.slice(0, n).map(d => [d, 1]));
+  if (!canMatch(some(MIN_DOMAINS)) || canMatch(some(MIN_DOMAINS - 1)) || MIN_DOMAINS !== 15) fail('Matching needs exactly 15 scored domains');
+  const list = selectQuestionIds('short');
+  const stored = { method: METHOD_VERSION, length: 'short', ids: list, current: 0, finished: true, answers: list.map((_, i) => i % 3 ? 1 : DONT_KNOW) };
+  if (!parseSession(JSON.stringify(stored))) fail('A session containing "Don\'t know" must load');
+  if (parseSession(JSON.stringify({ ...stored, method: '0.5.0' }))) fail('A v0.5.0 session cannot contain "Don\'t know"');
+}
+
+// 13. True Centrism is exactly central and never a result; old sessions see only the original 180.
+{
+  const tc = ideologies.find(i => i.id === 'true-centrism');
+  if (!tc || tc.matchable !== false || DOMAINS.some(d => tc.profile[d] !== 0) || tc.eras.length) fail('True Centrism must be all zeros, non-matchable and in no era');
+  const zeroScores = Object.fromEntries(DOMAINS.map(d => [d, 0]));
+  if (findClosest(zeroScores, ideologies, ideologies.length).some(m => m.id === 'true-centrism')) fail('True Centrism was returned as a result');
+  if (ideologiesFor('0.5.0', ideologies).length !== 180) fail(`v0.5.0 sessions must see 180 ideologies, not ${ideologiesFor('0.5.0', ideologies).length}`);
+}
+
+// 14. People: one record each, known eras; sample philosopher profiles are well formed.
+{
+  const eraCount = {};
+  const ids = new Set(), names = new Set();
+  for (const p of PEOPLE) {
+    if (ids.has(p.id) || names.has(p.name)) fail(`Duplicate person: ${p.name}`);
+    ids.add(p.id); names.add(p.name);
+    if (!p.desc || !p.roles.length) fail(`${p.name}: incomplete record`);
+    if (!p.eras.length && !p.other) fail(`${p.name}: in no era or list`);
+    for (const e of p.eras) { if (!eraKeys.has(e)) fail(`${p.name}: unknown era ${e}`); eraCount[e] = (eraCount[e] ?? 0) + 1; }
+  }
+  if (PEOPLE.length !== 90) fail(`${PEOPLE.length} people (expected 90)`);
+  if (periods.some(p => eraCount[p.key] !== 12) || PEOPLE.filter(p => p.other).length !== 12) fail('Each of the eight lists needs twelve people');
+}
+
+// 15. Research files and generated data agree; every profile is well formed.
+{
+  for (const [path, text] of Object.entries(generate())) {
+    if (readFileSync(new URL(path, import.meta.url), 'utf8') !== text) fail(`${path} is out of date: run node scripts/build-profiles.js`);
+  }
+  if (Object.keys(PEOPLE_PROFILES).join() === '' || Object.keys(PEOPLE_PROFILES).length !== PEOPLE.length) fail('Every person needs one profile');
+  for (const p of PEOPLE) if (!PEOPLE_PROFILES[p.id]) fail(`${p.name}: no profile`);
+  const added = ideologies.filter(i => i.since === '0.5.1' && !i.reference);
+  if (added.length !== 25 || added.some(i => !IDEOLOGY_NOTES[i.id] || Object.keys(IDEOLOGY_NOTES[i.id].notes).length !== 20)) fail('The 25 new ideologies each need 20 justified scores');
+}
+
+// 16. The values card uses each domain once and always gives a label.
+{
+  const used = VALUES.flatMap(v => v.domains);
+  if (VALUES.length !== 10 || used.length !== 20 || DOMAINS.some(d => used.filter(u => u === d).length !== 1)) fail('Values card: ten values, each domain exactly once');
+  const labels = VALUES.flatMap(v => v.outcomes.map(o => o.label));
+  if (labels.length !== 90 || new Set(labels).size !== 90) fail('Values card: 90 distinct labels expected');
+  const tried = [-5, -1.25, -1.24, 0, 1.24, 1.25, 5, undefined];
+  for (const v of VALUES) for (const x of tried) for (const y of tried) {
+    const scores = {};
+    if (x !== undefined) scores[v.domains[0]] = x;
+    if (y !== undefined) scores[v.domains[1]] = y;
+    const out = resolveValuesCard(scores, []).values.find(o => o.categoryId === v.id);
+    if (!out.label || (out.id === 'not-enough') !== (x === undefined || y === undefined)) fail(`Values card: ${v.id} wrong for ${x}, ${y}`);
+  }
+}
+
+// 17. People matching: ordered, deterministic, only profiles with enough domains.
+{
+  const scores = Object.fromEntries(DOMAINS.map((d, i) => [d, (i % 5) - 2]));
+  const five = closestPeople(scores, 5);
+  if (five.length !== 5 || five.some((p, i) => i && p.dist < five[i - 1].dist) || five.some(p => !isMatchable(p))) fail('People matching order or eligibility');
+  if (closestPeople(scores, 3).map(p => p.id).join() !== five.slice(0, 3).map(p => p.id).join()) fail('Top three must be the first three of five');
+  if (closestPeople(scores, 5, [...people].reverse()).map(p => p.id).join() !== five.map(p => p.id).join()) fail('People matching depends on input order');
+  if (closestPeople({ Economics: 1 }, 5).length) fail('People matched with too few domains');
+}
+
+// Estimates are always low confidence, and are used only where listed.
+for (const p of people) {
+  const estimates = Object.values(p.notes).filter(n => n[0] === 'E');
+  if (estimates.some(n => n[1] !== 'l')) fail(`${p.name}: estimates must be low confidence`);
+  if (estimates.length && !['hirohito-emperor-showa', 'rachel-carson'].includes(p.id)) fail(`${p.name}: unapproved estimate`);
+  if (!isMatchable(p)) fail(`${p.name}: not matchable`);
+}
+
+// 18. Every ideology shows a label for every domain, and the scale labels are complete.
+for (const domain of DOMAINS) {
+  const labels = DOMAIN_SCALE_LABELS[domain];
+  if (labels?.length !== SCALE_POSITIONS.length || labels.some(l => typeof l !== 'string' || !l.trim())) fail(`${domain}: seven non-empty scale labels needed`);
+}
+for (const ideo of ideologies) {
+  const extra = Object.keys(ideo.profile).filter(k => !DOMAINS.includes(k));
+  if (extra.length) fail(`${ideo.name}: unknown domain ${extra.join(', ')}`);
+  for (const domain of DOMAINS) {
+    const v = ideo.profile[domain];
+    if (!Number.isFinite(v) || v < -5 || v > 5 || !scaleLabel(domain, v)) fail(`${ideo.name}: no label for ${domain}`);
+  }
+}
+
+// 19. Value definitions are complete: every band pair once, all text present.
+for (const value of VALUES) {
+  if (!value.about?.trim() || value.outcomes.length !== 9) fail(`${value.id}: needs a description and nine outcomes`);
+  const [a, b] = value.domains;
+  for (const x of ['low', 'middle', 'high']) for (const y of ['low', 'middle', 'high']) {
+    if (value.outcomes.filter(o => o.when[a] === x && o.when[b] === y && o.label?.trim() && o.desc?.trim()).length !== 1) fail(`${value.id}: ${x}/${y} is not defined exactly once`);
+  }
+}
+
+// 20. The website changelog covers every version in CHANGELOG.md.
+{
+  const text = readFileSync(new URL('../CHANGELOG.md', import.meta.url), 'utf8');
+  for (const version of new Set([...text.matchAll(/^## (v[\d.]+)/gm)].map(m => m[1]).concat(`v${METHOD_VERSION}`))) {
+    if (!CHANGELOG.some(e => e.version === version && Object.values(e.sections).every(items => items.length))) fail(`${version}: missing from data/changelog.js`);
+  }
 }
 
 if (errors.length) {
   console.error(`Validation failed (${errors.length}):\n- ${errors.join('\n- ')}`);
   process.exit(1);
 }
-console.log(`OK: ${DOMAINS.length} domains, ${questions.length} questions, ${ideologies.length} ideologies, ${Object.keys(HISTORY).length} history entries, test lengths ${Object.values(TEST_LENGTHS).map(t => t.total).join('/')}.`);
+console.log(`OK (method ${METHOD_VERSION}): ${DOMAINS.length} domains, ${questions.length} questions, ${ideologies.length} ideologies, ${Object.keys(HISTORY).length} history entries, test lengths ${Object.values(TEST_LENGTHS).map(t => t.total).join('/')}.`);

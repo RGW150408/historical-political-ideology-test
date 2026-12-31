@@ -1,8 +1,11 @@
-import { startTest, resumeTest, clearSession, toggleHelp, selectAnswer, nextQuestion, prevQuestion } from './quiz.js';
+import { startTest, resumeTest, compareResults, clearSession, toggleHelp, selectAnswer, nextQuestion, prevQuestion } from './quiz.js';
 import {
   openExplore, closeExplore, renderIdeologyBrowser, closeIdeologyDetail,
   openCompare, closeCompare, addCompare, removeCompare, setCompare
 } from './explore.js';
+import { openPeople, closePeople, renderPeople, closePerson } from './peopleView.js';
+import { openValues, closeValues, showValue } from './valuesView.js';
+import { openChangelog, closeChangelog } from './changelogView.js';
 
 /* Shared helpers */
 export function escapeHTML(value) {
@@ -17,6 +20,22 @@ const on = (id, event, handler) => document.getElementById(id).addEventListener(
 on('beginBtn', 'click', () => startTest(document.querySelector('input[name="testLength"]:checked').value));
 on('exploreBtn', 'click', () => openExplore());
 on('closeExploreBtn', 'click', () => closeExplore());
+on('peopleBtn', 'click', () => openPeople());
+on('closePeopleBtn', 'click', () => closePeople());
+on('personSearch', 'input', () => renderPeople());
+on('personDetail', 'click', e => {
+  if (e.target.closest('[data-action="close-detail"]')) closePerson();
+});
+on('valuesBtn', 'click', () => openValues());
+on('closeValuesBtn', 'click', () => closeValues());
+on('valuesNav', 'click', e => {
+  const button = e.target.closest('button[data-value]');
+  if (button) showValue(button.dataset.value);
+});
+on('changelogBtn', 'click', () => openChangelog());
+on('closeChangelogBtn', 'click', () => closeChangelog());
+/* A click on the dimmed backdrop (the dialog element itself) closes it. */
+on('changelog', 'click', e => { if (e.target.id === 'changelog') closeChangelog(); });
 on('ideologySearch', 'input', () => renderIdeologyBrowser());
 on('browseMode', 'change', () => renderIdeologyBrowser());
 
@@ -29,12 +48,13 @@ on('prevBtn', 'click', () => prevQuestion());
 on('nextBtn', 'click', () => nextQuestion());
 const restart = () => { clearSession(); location.reload(); };
 on('restartBtn', 'click', restart);
+on('compareResultsBtn', 'click', () => compareResults());
 on('quitBtn', 'click', () => {
   if (confirm('Leave this test? Your answers will be cleared.')) restart();
 });
 
 /* Delegated listeners for elements that are re-rendered */
-on('scaleOptions', 'change', e => selectAnswer(Number(e.target.value)));
+on('scaleOptions', 'change', e => selectAnswer(e.target.value === 'dk' ? 'dk' : Number(e.target.value)));
 on('ideologyDetail', 'click', e => {
   if (e.target.closest('[data-action="close-detail"]')) closeIdeologyDetail();
 });

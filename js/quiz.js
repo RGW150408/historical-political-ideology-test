@@ -1,11 +1,20 @@
 import { DOMAINS, periods, scaleLabel, formatScore } from '../data/domains.js';
-import { questions, likert } from '../data/questions.js';
+import { likert } from '../data/questions.js';
 import { ideologies } from '../data/ideologies.js';
-import { computeDomainScores, findClosest } from './matching.js';
+import { computeDomainScores, findClosest, canMatch, MIN_DOMAINS } from './matching.js';
 import { selectQuestionIds, TEST_LENGTHS, DEFAULT_LENGTH } from './selection.js';
+import { parseSession } from './session.js';
+import { METHOD_VERSION } from './version.js';
+import { eraMatches, eraNote } from './eras.js';
+import { questionFor, DONT_KNOW, offersDontKnow, ideologiesFor } from './bank.js';
+import { openCompareWithResults } from './explore.js';
+import { closestPeople, estimatedCount } from './people.js';
+import { eraNames } from './peopleView.js';
+import { resolveValuesCard } from './valuesCard.js';
+import { valuesCardHTML, valueBreakdownHTML } from './valuesCardView.js';
+import { escapeHTML } from './app.js';
 
 const STORAGE_KEY = 'ideologyTestSession';
-const byId = new Map(questions.map(q => [q.id, q]));
 
 /* The current session: its questions are chosen once, when it starts. */
 let length = DEFAULT_LENGTH;
@@ -13,25 +22,17 @@ let ids = [];
 let current = 0;
 let answers = [];
 let finished = false;
+let method = METHOD_VERSION;
 
 function save() {
   try {
-    sessionStorage.setItem(STORAGE_KEY, JSON.stringify({ length, ids, current, answers, finished }));
+    sessionStorage.setItem(STORAGE_KEY, JSON.stringify({ method, length, ids, current, answers, finished }));
   } catch { /* storage unavailable: the test still works until the page closes */ }
 }
 
 function loadSession() {
   try {
-    const s = JSON.parse(sessionStorage.getItem(STORAGE_KEY));
-    const values = new Set(likert.map(o => o.value));
-    const valid = s && Object.hasOwn(TEST_LENGTHS, s.length) &&
-      Array.isArray(s.ids) && s.ids.length === TEST_LENGTHS[s.length].total &&
-      new Set(s.ids).size === s.ids.length && s.ids.every(id => byId.has(id)) &&
-      Array.isArray(s.answers) && s.answers.length === s.ids.length &&
-      s.answers.every(a => a === null || values.has(a)) &&
-      Number.isInteger(s.current) && s.current >= 0 && s.current < s.ids.length &&
-      (!s.finished || s.answers.every(a => a !== null));
-    return valid ? s : null;
+    return parseSession(sessionStorage.getItem(STORAGE_KEY));
   } catch {
     return null;
   }
@@ -47,6 +48,7 @@ export function startTest(chosenLength = DEFAULT_LENGTH) {
   current = 0;
   answers = new Array(ids.length).fill(null);
   finished = false;
+  method = METHOD_VERSION;
   save();
   showQuiz();
 }
@@ -55,7 +57,7 @@ export function startTest(chosenLength = DEFAULT_LENGTH) {
 export function resumeTest() {
   const session = loadSession();
   if (!session) return;
-  ({ length, ids, current, answers, finished } = session);
+  ({ method, length, ids, current, answers, finished } = session);
   if (finished) {
     document.getElementById('intro').classList.add('hidden');
     showResults();
@@ -71,7 +73,7 @@ function showQuiz() {
 }
 
 export function renderQuestion() {
-  const q = byId.get(ids[current]);
+  const q = questionFor(ids[current], method);
   document.getElementById('domainTag').textContent = q.domain;
   document.getElementById('questionText').textContent = q.text;
   document.getElementById('progressLabel').textContent = `Question ${current+1} of ${ids.length}`;
@@ -89,6 +91,10 @@ export function renderQuestion() {
     const checked = answers[current] === opt.value ? 'checked' : '';
     scale.innerHTML += `<label><input type="radio" name="answer" value="${opt.value}" ${checked}><span>${opt.label}</span></label>`;
   });
+  if (offersDontKnow(method)) {
+    const checked = answers[current] === DONT_KNOW ? 'checked' : '';
+    scale.innerHTML += `<label class="dont-know"><input type="radio" name="answer" value="${DONT_KNOW}" ${checked}><span>Don’t know <small>not counted in your scores</small></span></label>`;
+  }
 
   document.getElementById('prevBtn').disabled = current === 0;
   document.getElementById('nextBtn').disabled = answers[current] === null;
@@ -121,42 +127,68 @@ export function prevQuestion() {
   renderQuestion();
 }
 
+export function compareResults() {
+  const scores = computeDomainScores(answers, ids, method);
+  const closest = canMatch(scores) ? findClosest(scores, ideologiesFor(method, ideologies)) : null;
+  openCompareWithResults(scores, closest?.id);
+}
+
 export function showResults() {
   document.getElementById('quiz').classList.add('hidden');
   document.getElementById('results').classList.remove('hidden');
 
-  const scores = computeDomainScores(answers, ids);
+  const scores = computeDomainScores(answers, ids, method);
+  const unknown = answers.filter(a => a === DONT_KNOW).length;
   document.getElementById('resultsLength').textContent =
-    `${TEST_LENGTHS[length].name} version · ${ids.length} questions`;
+    `${TEST_LENGTHS[length].name} version · ${ids.length} questions` +
+    (unknown ? ` · ${unknown} answered “Don’t know”` : '');
+  const enough = canMatch(scores);
 
   // Domain scores
   const ds = document.getElementById('domainScores');
   ds.innerHTML = '';
   for (const d of DOMAINS) {
     const val = scores[d];
-    const text = val === undefined ? 'Not scored' : `<strong>${formatScore(val)}</strong> — ${scaleLabel(d, val)}`;
+    const text = val === undefined ? 'Not enough answers' : `<strong>${formatScore(val)}</strong> — ${scaleLabel(d, val)}`;
     ds.innerHTML += `<div class="domain-score"><span>${d}</span>${text}</div>`;
   }
 
   // Overall top 5
-  const top = findClosest(scores, ideologies, 5);
+  const top = enough ? findClosest(scores, ideologiesFor(method, ideologies), 5) : [];
   const tm = document.getElementById('topMatches');
   tm.innerHTML = '';
   top.forEach((m,i) => {
     tm.innerHTML += `<div class="match-row"><span class="name">${i+1}. ${m.name}</span><span class="dist">distance ${m.dist.toFixed(2)}</span></div>`;
   });
 
+  if (!enough) {
+    tm.innerHTML = `<p class="subtle-note">No matches are shown: only ${Object.keys(scores).length} of ${DOMAINS.length} domains had enough answers, and matching needs at least ${MIN_DOMAINS}.</p>`;
+  }
+
   // Period results
   const pr = document.getElementById('periodResults');
   pr.innerHTML = '';
-  periods.forEach(period => {
-    const candidates = ideologies.filter(ideo => ideo.eras.includes(period.key));
-    const match = findClosest(scores, candidates);
+  const eras = enough ? eraMatches(scores, ideologiesFor(method, ideologies), periods, method) : [];
+  const closest = closestPeople(scores, 5);
+  document.getElementById('valuesCard').innerHTML = valuesCardHTML(resolveValuesCard(scores, eras), closest);
+  document.getElementById('valueBreakdown').innerHTML = valueBreakdownHTML(scores);
+  document.getElementById('peopleMatches').innerHTML = closest.length
+    ? closest.map((p, i) => `<div class="period-card person-card">
+        <div class="ideology-name">${i+1}. ${escapeHTML(p.name)}</div>
+        <p class="subtle-note">distance ${p.dist.toFixed(2)} · based on ${Object.keys(p.profile).length} of 20 domains${estimatedCount(p) ? ` (${estimatedCount(p)} estimated)` : ''} · ${escapeHTML(eraNames(p).join(', '))}</p>
+        <div class="justification">${escapeHTML(p.desc)}</div>
+      </div>`).join('') + '<p class="subtle-note">Similar positions on these scales are not an endorsement of anyone’s actions.</p>'
+    : '<p class="subtle-note">No matches are shown, because too few domains had enough answers.</p>';
+  eras.forEach(result => {
+    const { period, match } = result;
+    if (!match) return;
+    const note = eraNote(result);
     pr.innerHTML += `
       <div class="period-card">
         <h3>${period.name}</h3>
         <div class="ideology-name">${match.name}</div>
         <div class="justification">${match.desc}</div>
+        ${note ? `<p class="era-note">${note}</p>` : ''}
       </div>`;
   });
 

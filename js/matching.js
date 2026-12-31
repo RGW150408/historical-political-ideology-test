@@ -1,33 +1,30 @@
-import { QUESTION_KEYS, questions } from '../data/questions.js';
+import { keyFor, questionFor, DONT_KNOW } from './bank.js';
 
 /* Answers run from -3 to +3; domain scores run from -5 to +5. */
 const SCALE = 5 / 3;
 
-/* Scoring direction by question id, taken from the question's position within
-   its domain in the full bank. It does not depend on which questions a test
-   uses or the order they are shown in. */
-const KEY_BY_ID = new Map();
-const seen = {};
-for (const q of questions) {
-  seen[q.domain] = seen[q.domain] ?? 0;
-  KEY_BY_ID.set(q.id, QUESTION_KEYS[q.domain][seen[q.domain]++]);
-}
+export { keyFor };
 
-export const keyFor = id => KEY_BY_ID.get(id);
+/* Matching needs scores in at least this many of the 20 domains. */
+export const MIN_DOMAINS = 15;
+export const canMatch = scores => Object.keys(scores).length >= MIN_DOMAINS;
 
-/* answers[i] is the answer to the question with id ids[i].
-   A domain with no scored question in the test gets no score. */
-export function computeDomainScores(answers, ids) {
-  const domainOf = new Map(questions.map(q => [q.id, q.domain]));
+/* answers[i] is the answer to the question with id ids[i]. "Don't know" is
+   left out. A domain gets a score only if at least half of its scoring
+   questions in this test were answered; otherwise it has none (not zero). */
+export function computeDomainScores(answers, ids, method) {
   const domains = {};
   ids.forEach((id, i) => {
-    const key = keyFor(id);
+    const key = keyFor(id, method);
     if (key === 0) return;
-    (domains[domainOf.get(id)] ??= []).push(answers[i] * key);
+    const d = (domains[questionFor(id, method).domain] ??= { asked: 0, values: [] });
+    d.asked++;
+    if (answers[i] !== DONT_KNOW) d.values.push(answers[i] * key);
   });
   const scores = {};
-  for (const [d, vals] of Object.entries(domains)) {
-    scores[d] = vals.reduce((a,b)=>a+b,0) / vals.length * SCALE;
+  for (const [name, { asked, values }] of Object.entries(domains)) {
+    if (values.length < Math.ceil(asked / 2)) continue;
+    scores[name] = values.reduce((a,b)=>a+b,0) / values.length * SCALE;
   }
   return scores;
 }
@@ -56,8 +53,9 @@ export function distance(userScores, profile) {
   return base === 999 ? base : base * SCALE;
 }
 
+/* Profiles marked "matchable: false" are never returned. */
 export function findClosest(userScores, candidates, n=1) {
-  const scored = candidates.map(c => ({ c, base: baseDistance(userScores, c.profile) }));
+  const scored = candidates.filter(c => c.matchable !== false).map(c => ({ c, base: baseDistance(userScores, c.profile) }));
   scored.sort((a,b) => a.base - b.base);
   const result = scored.slice(0, n).map(({ c, base }) => ({ ...c, dist: base === 999 ? base : base * SCALE }));
   return n === 1 ? result[0] : result;

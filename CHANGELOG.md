@@ -1,6 +1,107 @@
 # Changelog
 
-## Four test lengths and a -5 to +5 scale (30 December 2026)
+## v0.5.1 (in development)
+
+### Added
+- A permanent id for each of the 180 ideologies, kept separate from its name.
+- A version stamp on saved sessions. Sessions saved by v0.5.0, which have no stamp, still load.
+- A "matchable" setting, so a profile can be browsed without ever being a result. No existing profile uses it.
+
+### Changed
+- Ideology history, Explore and Compare now refer to ideologies by id.
+
+### Validation
+- Checks that ids are unique and that none has been changed or removed.
+- Checks that old and new sessions load and that non-matchable profiles are never returned.
+- Checks that questions, scores and matches are the same as v0.5.0 on 1,000 fixed answer sets.
+
+No scoring, matching or question results change in this stage.
+
+### Stage 2: era repetition limit
+
+#### Changed
+- An ideology now appears at most twice across the seven era results. All eras are chosen together, keeping the total distance as small as possible; ties are settled by era order, then ideology id.
+- A replaced result names the closer ideology and says why.
+- Sessions saved by v0.5.0 keep the earlier rule. New sessions are version 0.5.1.
+
+#### Validation
+- Checks the selection against every possible combination on 500 small pools, and checks the limit, eligibility, ties, too few alternatives and v0.5.0 behaviour.
+- Matching scores, ideology profiles and the top five are unchanged.
+
+### Stage 3: question set
+
+#### Changed
+- All 30 previously unscored questions now score: 26 are rewritten and 4 (83, 84, 95, 160) keep their wording.
+- All 160 original questions now score. Ethical Values is balanced 3 up, 5 down; Culture, Nation, Foreign Policy and Individualism vs Communitarianism 5 up, 3 down; Environmental Philosophy 3 up, 5 down; the rest 4 and 4.
+- Help text that belonged to the old wording of questions 39, 44, 59, 85, 110, 111, 112, 130, 131, 134 and 141 is removed. Question 105 keeps its help text.
+- Standard now uses only scoring questions, including in Political Economy.
+- Scores and matches for new sessions differ from v0.5.0 for the same answers.
+- Sessions saved by v0.5.0 keep the old wording, scoring and question selection.
+
+#### Validation
+- Checks that the v0.5.0 questions are reproduced exactly, that questions 161-320 are unchanged, and the direction of all 30 reviewed questions and each domain's balance.
+
+### Stage 4: "Don't know"
+
+#### Added
+- A "Don't know" answer. It counts towards progress and is left out of scoring; Neutral still scores zero.
+- A domain needs at least half its questions answered (1, 2, 4 or 8 by test length), otherwise it shows "Not enough answers". Matches are shown only when at least 15 domains are scored.
+- Sessions saved by v0.5.0 keep the original seven answers.
+
+#### Validation
+- Checks each domain's minimum in all four lengths, that "Don't know" does not dilute averages, the 15-domain rule and session loading.
+- Question weighting was compared by simulation and left equal.
+
+### Stage 6: True Centrism and comparison
+
+#### Added
+- True Centrism, zero in all 20 domains, to browse and compare. It is never a test result or era match.
+- "Compare with your results" on the results page.
+- Sessions saved by v0.5.0 are matched only against the original 180 ideologies.
+
+### Stages 6 and 7: new ideologies
+
+#### Added
+- 25 ideologies, including Postmodernism and Byronism, bringing matching to 205. Each of their 500 scores has a basis, confidence and reason, shown in Explore.
+
+### Stages 7 and 8: philosophers and politicians
+
+#### Added
+- 90 historical and political figures with positions across the 20 domains, one record each.
+- "Explore Philosophers and Politicians", and the five closest people in the results. A person needs 15 domains to be matched.
+
+### Stage 9: "Your values" card
+
+#### Added
+- A compact card at the top of the results: ten values (two domains each, every domain once), the seven era matches and the three closest people.
+
+#### Validation
+- Checks the research files against the generated data, the card mapping and every band combination, and people matching order. Adds browser tests in `tests/`.
+
+### Stage 10: labels
+
+#### Changed
+- Economics intermediate labels are now "Broad public ownership", "Public services in a mixed economy", "Market economy with public services" and "Lightly regulated markets". Scores are unaffected; the new wording also appears for saved v0.5.0 results.
+- The "Begin Test" button now reads "Start Test".
+
+### Public changelog, Explore Values and result breakdown
+
+#### Added
+- "View Changelog" button on every screen. It opens over the page and does not touch a test in progress. Its text is in `data/changelog.js`.
+- "Explore Values": the ten values, their domains, how the two combine and all 90 outcomes, each with a description.
+- "How your values were formed": all 20 domain results under the "Your values" card, grouped by value, with Low, Middle or High.
+
+#### Changed
+- Hirohito (12 domains) and Rachel Carson (7) include low-confidence estimates so that they can be matched. All 90 people are matchable.
+- A domain with no known position for a person now reads "No recorded position".
+
+#### Fixed
+- A long ideology or person name no longer pushes the Close button off a narrow screen.
+
+#### Validation
+- Checks that every ideology has a label for all 20 domains, that every value defines all nine outcomes with descriptions, and that the website changelog covers each version.
+
+## v0.5.0: four test lengths and a -5 to +5 scale (30 December 2026)
 
 ### Added
 

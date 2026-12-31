@@ -12,7 +12,7 @@ export const SCALE_POSITIONS = [-5, -2.5, -1.2, 0, 1.2, 2.5, 5];
 /* One label per position, per domain. */
 export const DOMAIN_SCALE_LABELS = {
   "Economics": [
-    "Collective / state ownership", "Strong public-sector orientation", "Moderate public-sector orientation", "Mixed organisation", "Moderate private-market orientation", "Strong private-market orientation", "Private-market organisation"
+    "Collective / state ownership", "Broad public ownership", "Public services in a mixed economy", "Mixed organisation", "Market economy with public services", "Lightly regulated markets", "Private-market organisation"
   ],
   "Resource Management": [
     "Common / public stewardship", "Strong public stewardship", "Leaning to public stewardship", "Shared governance", "Leaning to market allocation", "Strong market allocation orientation", "Market allocation"

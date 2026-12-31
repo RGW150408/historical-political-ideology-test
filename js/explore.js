@@ -2,6 +2,8 @@ import { DOMAINS, DOMAIN_SCALE_LABELS, scaleLabel, formatScore, periods, PERIOD_
 import { ideologies } from '../data/ideologies.js';
 import { HISTORY } from '../data/history.js';
 import { escapeHTML } from './app.js';
+import { IDEOLOGY_NOTES } from '../data/profile-notes.js';
+import { noteHTML, sourceList } from './profileView.js';
 
 /* ============================================================
    EXPLORE IDEOLOGIES
@@ -11,17 +13,18 @@ import { escapeHTML } from './app.js';
 
 /* No period assigned, or emerged in the 1871–1914 gap between periods. */
 export function isOther(ideo){
-  const y = HISTORY[ideo.name].emergenceYear;
+  if (ideo.reference) return false;
+  const y = HISTORY[ideo.id].emergenceYear;
   return !ideo.eras.length || (y > 1871 && y < 1914);
 }
 
 export function precursorPeriods(ideo){
-  const x = HISTORY[ideo.name];
+  const x = HISTORY[ideo.id];
   return periods.filter(p => !ideo.eras.includes(p.key) && PERIOD_YEARS[p.key][1] >= x.originYear && PERIOD_YEARS[p.key][0] < x.emergenceYear);
 }
 
 let selectedEra = "all";
-let selectedIdeologyName = null;
+let selectedIdeologyId = null;
 
 export function openExplore() {
   document.getElementById("intro").classList.add("hidden");
@@ -29,7 +32,7 @@ export function openExplore() {
   document.getElementById("results").classList.add("hidden");
   document.getElementById("explore").classList.remove("hidden");
   selectedEra = "all";
-  selectedIdeologyName = null;
+  selectedIdeologyId = null;
   document.getElementById("ideologyDetail").classList.add("hidden");
   renderIdeologyBrowser();
   window.scrollTo({top:0, behavior:"smooth"});
@@ -90,8 +93,8 @@ export function renderIdeologyBrowser() {
   early.forEach(ideo => {
     const b = document.createElement("button");
     b.className = "ideology-entry";
-    b.innerHTML = `${escapeHTML(ideo.name)}<small>Emerged c. ${HISTORY[ideo.name].emergenceYear}</small>`;
-    b.addEventListener("click", () => showIdeologyDetail(ideo.name));
+    b.innerHTML = `${escapeHTML(ideo.name)}<small>Emerged c. ${HISTORY[ideo.id].emergenceYear}</small>`;
+    b.addEventListener("click", () => showIdeologyDetail(ideo.id));
     roots.querySelector(".ideology-grid").appendChild(b);
   });
   if (!items.length) {
@@ -102,15 +105,15 @@ export function renderIdeologyBrowser() {
     const button = document.createElement("button");
     button.className = "ideology-entry";
     button.innerHTML = `${escapeHTML(ideo.name)}<small>${(ideo.eras || []).length} historical period association(s)</small>`;
-    button.addEventListener("click", () => showIdeologyDetail(ideo.name));
+    button.addEventListener("click", () => showIdeologyDetail(ideo.id));
     list.appendChild(button);
   });
 }
 
-export function showIdeologyDetail(name) {
-  const ideo = ideologies.find(item => item.name === name);
+export function showIdeologyDetail(id) {
+  const ideo = ideologies.find(item => item.id === id);
   if (!ideo) return;
-  selectedIdeologyName = name;
+  selectedIdeologyId = id;
   const panel = document.getElementById("ideologyDetail");
   const eraNames = (ideo.eras || []).map(key => periods.find(p => p.key === key)?.name || key);
   const profile = ideo.profile || {};
@@ -128,8 +131,10 @@ export function showIdeologyDetail(name) {
       <div class="profile-label">${escapeHTML(scaleLabel(domain, val))}</div>
       <div class="profile-scale"><div class="profile-fill" style="width:${pct}%"></div></div>
       <div class="profile-ends"><span>${escapeHTML(labels[0])}</span><span>${escapeHTML(labels[3])}</span><span>${escapeHTML(labels[6])}</span></div>
+      ${noteHTML(IDEOLOGY_NOTES[ideo.id]?.notes[domain])}
     </div>`;
   });
+  const research = IDEOLOGY_NOTES[ideo.id];
   panel.innerHTML = `
     <div class="detail-head">
       <h3>${escapeHTML(ideo.name)}</h3>
@@ -149,6 +154,7 @@ export function showIdeologyDetail(name) {
       <h4>Ideological Domain Profile</h4>
       <p class="subtle-note">All 20 domains, scored from −5 to +5.</p>
       <div class="domain-profile-list">${domainHTML}</div>
+      ${research ? `<h5>Sources</h5>${sourceList(research.sources)}` : ""}
     </section>`;
   panel.classList.remove("hidden");
   panel.scrollIntoView({behavior:"smooth", block:"start"});
@@ -156,11 +162,12 @@ export function showIdeologyDetail(name) {
 
 export function closeIdeologyDetail() {
   document.getElementById("ideologyDetail").classList.add("hidden");
-  selectedIdeologyName = null;
+  selectedIdeologyId = null;
 }
 
 export function historyHTML(ideo) {
-  const x = HISTORY[ideo.name];
+  if (ideo.reference) return '<p class="subtle-note">A neutral reference point created for this project, not a historical movement.</p>';
+  const x = HISTORY[ideo.id];
   if (!x) return '<p class="subtle-note">Not specified.</p>';
   const stage = (label, text) => `<div class="stage"><strong>${label}</strong><div>${escapeHTML(text || "Not specified")}</div></div>`;
   const early = precursorPeriods(ideo).map(p => p.name);
@@ -175,7 +182,22 @@ export function historyHTML(ideo) {
 
 const COMPARE_MAX = 6;
 const COMPARE_COLOURS = ["#3b82f6","#a78bfa","#f59e0b","#10b981","#f472b6","#e5e7eb"];
-let compareList = ["Classical Liberalism", "Social Democracy"];
+let compareList = ["classical-liberalism", "social-democracy"];
+
+/* The finished test's scores while comparing from the results page. */
+let you = null;
+let explorePicks = null;
+
+export function openCompareWithResults(scores, closestId) {
+  you = { id: "your-results", name: "Your profile", desc: "Your scores from the test you just finished.", profile: scores };
+  explorePicks = compareList;
+  compareList = [closestId || "true-centrism"];
+  document.getElementById("results").classList.add("hidden");
+  document.getElementById("compare").classList.remove("hidden");
+  document.getElementById("closeCompareBtn").textContent = "← Back to results";
+  renderCompare();
+  window.scrollTo({top:0});
+}
 
 export function openCompare() {
   document.getElementById("explore").classList.add("hidden");
@@ -185,36 +207,43 @@ export function openCompare() {
 }
 export function closeCompare() {
   document.getElementById("compare").classList.add("hidden");
-  document.getElementById("explore").classList.remove("hidden");
+  document.getElementById(you ? "results" : "explore").classList.remove("hidden");
+  if (you) {
+    you = null;
+    compareList = explorePicks;
+    document.getElementById("closeCompareBtn").textContent = "← Back to Explore";
+  }
   window.scrollTo({top:0});
 }
 export function addCompare() {
-  if (compareList.length >= COMPARE_MAX) return;
+  if (compareList.length >= COMPARE_MAX - (you ? 1 : 0)) return;
   compareList.push("");
   renderCompare();
 }
 export function removeCompare(i) {
-  if (compareList.length <= 2) return;
+  if (compareList.length <= (you ? 1 : 2)) return;
   compareList.splice(i, 1);
   renderCompare();
 }
-export function setCompare(i, name) {
-  if (name && compareList.some((n, j) => j !== i && n === name)) return renderCompare();
-  compareList[i] = name;
+export function setCompare(i, id) {
+  if (id && compareList.some((n, j) => j !== i && n === id)) return renderCompare();
+  compareList[i] = id;
   renderCompare();
 }
 
 export function renderCompare() {
   const sorted = [...ideologies].sort((a,b) => a.name.localeCompare(b.name));
-  document.getElementById("compareSelectors").innerHTML = compareList.map((chosen, i) => `
-    <div class="cmp-pick"><span class="dot" style="background:${COMPARE_COLOURS[i]}"></span>
+  const offset = you ? 1 : 0;
+  const fixed = you ? `<div class="cmp-pick"><span class="dot" style="background:${COMPARE_COLOURS[0]}"></span><strong>Your profile</strong></div>` : "";
+  document.getElementById("compareSelectors").innerHTML = fixed + compareList.map((chosen, i) => `
+    <div class="cmp-pick"><span class="dot" style="background:${COMPARE_COLOURS[i + offset]}"></span>
       <select aria-label="Ideology ${i+1}" data-index="${i}">
         <option value="">Choose an ideology…</option>
-        ${sorted.map(x => `<option value="${escapeHTML(x.name)}"${x.name === chosen ? " selected" : ""}${x.name !== chosen && compareList.includes(x.name) ? " disabled" : ""}>${escapeHTML(x.name)}</option>`).join("")}
+        ${sorted.map(x => `<option value="${escapeHTML(x.id)}"${x.id === chosen ? " selected" : ""}${x.id !== chosen && compareList.includes(x.id) ? " disabled" : ""}>${escapeHTML(x.name)}</option>`).join("")}
       </select>
-      ${compareList.length > 2 ? `<button class="btn-secondary detail-close" data-remove="${i}" aria-label="Remove">✕</button>` : ""}
+      ${compareList.length > 2 - offset ? `<button class="btn-secondary detail-close" data-remove="${i}" aria-label="Remove">✕</button>` : ""}
     </div>`).join("");
-  document.getElementById("addCompare").disabled = compareList.length >= COMPARE_MAX;
+  document.getElementById("addCompare").disabled = compareList.length >= COMPARE_MAX - offset;
   renderComparison();
 }
 
@@ -240,20 +269,19 @@ export function explainDomain(chosen, domain) {
   const lean = v => v <= -1.25 ? `leans “${neg}”` : v >= 1.25 ? `leans “${pos}”` : `sits near “${mid}”`;
   if (gapUnits < 0.75) return `Close agreement (gap ${gap}): ${scored.length > 2 ? "all" : "both"} are similar here.`;
   const size = gapUnits >= 3 ? "Sharp contrast" : gapUnits >= 1.5 ? "Clear difference" : "Modest difference";
-  return `${size} (gap ${gap}): ${low.name} ${lean(lv)}, while ${high.name} ${lean(hv)}.`;
+  const later = high === you ? "your profile" : high.name;
+  return `${size} (gap ${gap}): ${low.name} ${lean(lv)}, while ${later} ${lean(hv)}.`;
 }
 
 export function renderComparison() {
   const out = document.getElementById("comparisonResults");
-  const chosen = compareList.map((n, i) => {
-    const x = ideologies.find(y => y.name === n);
-    return x && {...x, colour: COMPARE_COLOURS[i]};
-  }).filter(Boolean);
+  const picked = [...(you ? [you] : []), ...compareList.map(n => ideologies.find(y => y.id === n))];
+  const chosen = picked.map((x, i) => x && {...x, colour: COMPARE_COLOURS[i]}).filter(Boolean);
   if (chosen.length < 2) { out.innerHTML = '<p class="subtle-note" style="margin-top:1rem">Choose at least two ideologies.</p>'; return; }
   const dot = x => `<span class="dot" style="background:${x.colour}"></span>`;
   const intro = chosen.map(x => `<div class="profile-row">${dot(x)} <strong>${escapeHTML(x.name)}</strong>
     <div class="subtle-note">${escapeHTML(x.desc)}</div>
-    <div class="subtle-note">Emergence: ${escapeHTML(HISTORY[x.name].emergence)}</div></div>`).join("");
+    ${HISTORY[x.id] ? `<div class="subtle-note">Emergence: ${escapeHTML(HISTORY[x.id].emergence)}</div>` : ""}</div>`).join("");
   const table = `<details class="cmp-table"><summary>Show all scores as a table</summary><div style="overflow-x:auto"><table>
     <tr><th>Domain</th>${chosen.map(x => `<th>${dot(x)} ${escapeHTML(x.name)}</th>`).join("")}</tr>
     ${DOMAINS.map(d => `<tr><th>${escapeHTML(d)}</th>${chosen.map(x => `<td>${scoreText(x, d)}</td>`).join("")}</tr>`).join("")}

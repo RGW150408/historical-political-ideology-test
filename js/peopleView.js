@@ -1,0 +1,81 @@
+/* The "Explore Philosophers and Politicians" page. */
+import { DOMAINS, DOMAIN_SCALE_LABELS, scaleLabel, formatScore, periods, OTHER_LABEL } from '../data/domains.js';
+import { people, isMatchable, estimatedCount, MIN_PERSON_DOMAINS } from './people.js';
+import { escapeHTML } from './app.js';
+import { domainRows, sourceList } from './profileView.js';
+
+let era = 'all';
+const byId = id => document.getElementById(id);
+export const eraNames = person => [...person.eras.map(k => periods.find(p => p.key === k).name), ...(person.other ? [OTHER_LABEL] : [])];
+
+export function openPeople() {
+  byId('intro').classList.add('hidden');
+  byId('people').classList.remove('hidden');
+  byId('personDetail').classList.add('hidden');
+  era = 'all';
+  renderPeople();
+  window.scrollTo({ top: 0 });
+}
+
+export function closePeople() {
+  byId('people').classList.add('hidden');
+  byId('intro').classList.remove('hidden');
+  window.scrollTo({ top: 0 });
+}
+
+export function renderPeople() {
+  const query = byId('personSearch').value.trim().toLowerCase();
+  const tabs = byId('personTabs');
+  tabs.innerHTML = '';
+  for (const [key, name] of [['all', 'All'], ...periods.map(p => [p.key, p.name]), ['other', OTHER_LABEL]]) {
+    const b = document.createElement('button');
+    b.className = 'era-tab' + (era === key ? ' active' : '');
+    b.textContent = name;
+    b.addEventListener('click', () => { era = key; renderPeople(); });
+    tabs.appendChild(b);
+  }
+  const items = people
+    .filter(p => p.name.toLowerCase().includes(query) && (era === 'all' || (era === 'other' ? p.other : p.eras.includes(era))))
+    .sort((a, b) => a.name.localeCompare(b.name));
+  byId('personCount').textContent = `${items.length} of ${people.length} people shown`;
+  const list = byId('personList');
+  list.innerHTML = items.length ? '' : '<p class="subtle-note">No one matches this search.</p>';
+  for (const p of items) {
+    const b = document.createElement('button');
+    b.className = 'ideology-entry';
+    b.innerHTML = `${escapeHTML(p.name)}<small>${escapeHTML(eraNames(p).join(' · '))}</small>`;
+    b.addEventListener('click', () => showPerson(p.id));
+    list.appendChild(b);
+  }
+}
+
+export function showPerson(id) {
+  const p = people.find(x => x.id === id);
+  const panel = byId('personDetail');
+  const count = Object.keys(p.profile).length;
+  panel.innerHTML = `
+    <div class="detail-head">
+      <h3>${escapeHTML(p.name)}</h3>
+      <button class="btn-secondary detail-close" data-action="close-detail">Close</button>
+    </div>
+    <section class="info-card">
+      <p class="detail-desc">${escapeHTML(p.desc)}</p>
+      <p class="subtle-note">${escapeHTML(p.roles.join(', '))} · Period assessed: ${escapeHTML(p.period)}</p>
+      <h5>Historical periods</h5>
+      <ul class="period-list">${eraNames(p).map(n => `<li>${escapeHTML(n)}</li>`).join('')}</ul>
+      <h5>Works and record the scores rest on</h5>
+      ${sourceList(p.sources)}
+    </section>
+    <section class="info-card">
+      <h4>Positions across the 20 domains</h4>
+      <p class="subtle-note">${count} of 20 domains have a score.${estimatedCount(p) ? ` ${estimatedCount(p)} of them are estimates with no direct basis.` : ''}${isMatchable(p) ? '' : ` At least ${MIN_PERSON_DOMAINS} are needed to appear in your matches, so this profile is for browsing only.`}
+      Every number is a judgement, and these profiles are awaiting review.</p>
+      <div class="domain-profile-list">${domainRows(DOMAINS, p.profile, p.notes, { DOMAIN_SCALE_LABELS, scaleLabel, formatScore })}</div>
+    </section>`;
+  panel.classList.remove('hidden');
+  panel.scrollIntoView({ block: 'start' });
+}
+
+export function closePerson() {
+  byId('personDetail').classList.add('hidden');
+}
