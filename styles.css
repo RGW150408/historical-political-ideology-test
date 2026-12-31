@@ -193,10 +193,10 @@ h2 { letter-spacing: -0.015em; line-height: 1.25; }
 .info-card h5 { color: #93c5fd; text-transform: uppercase; letter-spacing: .06em; font-size: .72rem; }
 .section-title { margin: 2.25rem 0 .75rem; font-size: 1.2rem; scroll-margin-top: 4rem; }
 /* During the test and on results the header gives way to the content. */
-body:has(:is(#quiz, #results, #explore, #people, #values, #compare):not(.hidden)) header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; text-align: left; margin-bottom: 1.25rem; }
-body:has(:is(#quiz, #results, #explore, #people, #values, #compare):not(.hidden)) header p { display: none; }
-body:has(:is(#quiz, #results, #explore, #people, #values, #compare):not(.hidden)) header h1 { font-size: 1rem; margin: 0; }
-body:has(:is(#quiz, #results, #explore, #people, #values, #compare):not(.hidden)) .changelog-button { margin: 0; flex-shrink: 0; }
+body:has(:is(#quiz, #results, #explore, #countries, #people, #values, #compare):not(.hidden)) header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; text-align: left; margin-bottom: 1.25rem; }
+body:has(:is(#quiz, #results, #explore, #countries, #people, #values, #compare):not(.hidden)) header p { display: none; }
+body:has(:is(#quiz, #results, #explore, #countries, #people, #values, #compare):not(.hidden)) header h1 { font-size: 1rem; margin: 0; }
+body:has(:is(#quiz, #results, #explore, #countries, #people, #values, #compare):not(.hidden)) .changelog-button { margin: 0; flex-shrink: 0; }
 .explore-panel { margin-top: 0; }
 .explore-toolbar > :only-child { grid-column: 1 / -1; }
 
@@ -331,3 +331,9 @@ kbd { font-family: inherit; border: 0; }
 .value-countries .vp-name { min-width: 0; overflow-wrap: anywhere; }
 .country-name { display: flex; align-items: baseline; gap: .35rem; }
 .country-name .era-link { margin: 0; }
+
+/* Tabs across the top of the Explore pages. */
+.explore-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: .45rem; margin-bottom: 1rem; }
+.explore-tabs.hidden { display: none; }
+.explore-tabs .era-tab { font-size: .9rem; }
+@media (max-width: 560px) { #countries.card { padding: 1.25rem .85rem; } }

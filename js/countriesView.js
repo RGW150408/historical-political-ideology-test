@@ -1,4 +1,4 @@
-/* The profile page of one historical country. */
+/* The "Explore Countries" page and the profile page of one historical country. */
 import { escapeHTML } from './app.js';
 import { DOMAINS, DOMAIN_SCALE_LABELS, scaleLabel, formatScore, periods } from '../data/domains.js';
 import { countries, dates, thinDomains } from './countries.js';
@@ -36,4 +36,59 @@ export function countryDetailHTML(id) {
       <p class="subtle-note">The scores describe the state’s institutions and policies in this period, not the views of the people who lived under it. Every number is a judgement, awaiting review.</p>
       <div class="domain-profile-list">${domainRows(DOMAINS, c.profile, c.notes, { DOMAIN_SCALE_LABELS, scaleLabel, formatScore })}</div>
     </section>`;
+}
+
+let era = 'all';
+const byId = id => document.getElementById(id);
+
+export function openCountries() {
+  byId('intro').classList.add('hidden');
+  byId('countries').classList.remove('hidden');
+  byId('countryDetail').classList.add('hidden');
+  era = 'all';
+  renderCountries();
+  window.scrollTo({ top: 0 });
+}
+
+export function renderCountries() {
+  const query = byId('countrySearch').value.trim().toLowerCase();
+  const tabs = byId('countryTabs');
+  tabs.innerHTML = '';
+  for (const [key, name] of [['all', 'All eras'], ...periods.map(p => [p.key, p.name])]) {
+    const b = document.createElement('button');
+    b.className = 'era-tab' + (era === key ? ' active' : '');
+    b.textContent = name;
+    b.addEventListener('click', () => { era = key; renderCountries(); });
+    tabs.appendChild(b);
+  }
+  const items = countries
+    .filter(c => c.name.toLowerCase().includes(query) && (era === 'all' || c.era === era))
+    .sort((a, b) => a.name.localeCompare(b.name) || a.from - b.from);
+  byId('countryCount').textContent = `${items.length} of ${countries.length} profiles shown`;
+  const list = byId('countryList');
+  list.innerHTML = items.length ? '' : '<p class="subtle-note">No country matches this search.</p>';
+  for (const c of items) {
+    const b = document.createElement('button');
+    b.className = 'ideology-entry';
+    b.innerHTML = `${escapeHTML(c.name)}<small>${dates(c)} · ${escapeHTML(eraName(c.era))}</small>`;
+    b.addEventListener('click', () => showCountry(c.id));
+    list.appendChild(b);
+  }
+}
+
+function showCountry(id) {
+  const panel = byId('countryDetail');
+  panel.innerHTML = countryDetailHTML(id);
+  panel.classList.remove('hidden');
+  panel.scrollIntoView({ block: 'start' });
+}
+
+export function closeCountry() {
+  byId('countryDetail').classList.add('hidden');
+}
+
+export function closeCountries() {
+  byId('countries').classList.add('hidden');
+  byId('intro').classList.remove('hidden');
+  window.scrollTo({ top: 0 });
 }

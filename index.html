@@ -26,11 +26,33 @@
     </fieldset>
     <div class="explore-actions">
       <button class="btn-primary" id="beginBtn">Start Test</button>
-      <button class="btn-secondary" id="exploreBtn">Explore Ideologies</button>
-      <button class="btn-secondary" id="peopleBtn">Explore Philosophers and Politicians</button>
-      <button class="btn-secondary" id="valuesBtn">Explore Values</button>
+      <button class="btn-secondary" id="exploreBtn">Explore</button>
     </div>
   </div>
+
+  <nav id="exploreTabs" class="explore-tabs hidden" aria-label="Explore sections">
+    <button type="button" class="era-tab" data-tab="explore">Ideologies</button>
+    <button type="button" class="era-tab" data-tab="countries">Countries</button>
+    <button type="button" class="era-tab" data-tab="people">Philosophers and Politicians</button>
+    <button type="button" class="era-tab" data-tab="values">Values</button>
+  </nav>
+
+  <section id="countries" class="card explore-panel hidden" aria-label="Explore Countries">
+    <div class="detail-head">
+      <div>
+        <h2>Explore Countries</h2>
+        <p class="subtle-note">Historical states, each as it was in one period. Browse by era, or search by name.</p>
+      </div>
+      <button class="btn-secondary detail-close" id="closeCountriesBtn">Back</button>
+    </div>
+    <div class="explore-toolbar">
+      <input id="countrySearch" type="search" placeholder="Search countries…" aria-label="Search countries">
+    </div>
+    <div id="countryTabs" class="era-tabs"></div>
+    <div id="countryCount" class="explore-count" aria-live="polite"></div>
+    <div id="countryList" class="ideology-grid"></div>
+    <div id="countryDetail" class="ideology-page hidden"></div>
+  </section>
 
   <section id="values" class="card explore-panel hidden" aria-label="Explore Values">
     <div class="detail-head">

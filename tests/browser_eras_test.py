@@ -97,7 +97,7 @@ with sync_playwright() as p:
         page.click('#closeExploreBtn')
 
         # Explore Philosophers and Politicians
-        page.click('#peopleBtn')
+        page.click('#exploreBtn'); page.click('#exploreTabs >> text=Philosophers and Politicians')
         tabs = page.locator('#personTabs .era-tab').all_inner_texts()
         check([t.split(' (')[0] for t in tabs][1:9] == ERAS, f'people tabs {tabs}')
         page.click('#personTabs >> text=Age of Empires')

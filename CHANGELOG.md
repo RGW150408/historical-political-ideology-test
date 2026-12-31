@@ -7,6 +7,7 @@ In short: a restructured results page, a "Your values" card, 39 new ideologies, 
 ### Historical countries and images
 - "Closest Historical Countries": 86 state-and-period profiles (at least ten per era) with their own data and matching, a card block, a results section and a profile page for each.
 - PNG images for ideologies, historical placement, philosophers and politicians, and historical countries. The card image now includes countries.
+- One Explore button on the main page, with tabs for ideologies, countries (new page), philosophers and politicians, and values.
 - Ideology, era and philosopher matching are unchanged.
 
 ### Added
