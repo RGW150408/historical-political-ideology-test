@@ -37,3 +37,14 @@ Hirohito (11 domains) and Rachel Carson (7) include low-confidence estimates so 
 ## Latest research pass (31 December 2026)
 
 Search extracts, not full texts, were read and sources added for: Netanyahu, Eisenhower, Truman, Wilberforce, Peel, Hamilton, Catherine, Frederick, Churchill, de Gaulle, Toussaint, Bismarck, Mandela, Modi, Merkel, Hirohito, Ricardo, Mill, Rousseau, Burke and Carson. Scores were changed only where the evidence disagreed. The other 69 people and the first 25 ideologies were not researched again. For the later Age of Empires pass see `era-empires.md`. Many of the added sources are secondary.
+
+## Historical countries (`countries.txt`)
+
+86 profiles of a state in one period, used only for "Closest Historical Countries". Same format of value, basis, confidence and reason as above, for all 20 domains. Scores describe institutions and policy in the period, not professed ideals or the views of the population.
+
+- Basis: 220 entries marked D, 1,500 marked I. Confidence: 618 high, 646 medium, 456 low. These are the drafter's own ratings, not a review.
+- 18 profiles have a source marked "(retrieved)": a search extract was read, usually not the full text, and it does not cover every score.
+- The other 68 rest on the drafter's knowledge and named works that were **not** consulted. All need review before publication.
+- A domain marked I, low is listed on the profile page as thinly evidenced.
+- Matching: the same root-mean-square distance as ideologies and people; each state (`polity`) appears once in the overall list; the per-era list compares within one era.
+- Profiles that are moderate on most domains match more often than extreme ones.

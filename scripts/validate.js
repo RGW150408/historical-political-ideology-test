@@ -27,6 +27,8 @@ import { eraMatches, eraNote, selectWithCap, ERA_CAP, eraThinkers, isEraThinker,
 import { EMPIRES_NOTES } from '../data/era-notes.js';
 import { distance } from '../js/matching.js';
 import { summaryText } from '../js/summary.js';
+import { countries, closestCountries } from '../js/countries.js';
+import { PERIOD_YEARS } from '../data/domains.js';
 
 const errors = [];
 const fail = msg => errors.push(msg);
@@ -557,6 +559,37 @@ for (const value of VALUES) {
   for (const version of new Set([...text.matchAll(/^## (v[\d.]+)/gm)].map(m => m[1]).concat(`v${METHOD_VERSION}`))) {
     if (!CHANGELOG.some(e => e.version === version && Object.values(e.sections).every(items => items.length))) fail(`${version}: missing from data/changelog.js`);
   }
+}
+
+// 21. Historical countries: their own data, at least ten per era, all 20 domains.
+{
+  const ids = new Set();
+  const keys = new Set(periods.map(p => p.key));
+  for (const c of countries) {
+    if (ids.has(c.id)) fail(`${c.id}: repeated country id`);
+    ids.add(c.id);
+    if (!keys.has(c.era)) fail(`${c.id}: unknown era ${c.era}`);
+    const [start, end] = PERIOD_YEARS[c.era] ?? [];
+    if (!(c.from <= c.to && c.from <= end && c.to >= start)) fail(`${c.id}: dates ${c.from}-${c.to} do not fall in its era`);
+    for (const d of DOMAINS) {
+      if (!(Math.abs(c.profile[d]) <= 5)) fail(`${c.id}: no score for ${d}`);
+      if (!c.notes[d]?.[2]) fail(`${c.id}: no reason for ${d}`);
+    }
+    for (const field of ['name', 'polity', 'type', 'desc', 'government', 'economy', 'principles', 'uncertainty']) if (!c[field]) fail(`${c.id}: missing ${field}`);
+    if (!c.sources.length) fail(`${c.id}: no source`);
+    if (c.sources.some(x => x.retrieved && !x.url)) fail(`${c.id}: consulted source without a link`);
+  }
+  for (const p of periods) {
+    const n = countries.filter(c => c.era === p.key).length;
+    if (n < 10) fail(`${p.name}: only ${n} countries`);
+  }
+  for (const c of countries) {
+    const top = closestCountries(c.profile, 5);
+    if (top[0]?.dist !== 0) fail(`${c.id}: its own profile does not match it`);
+    if (new Set(top.map(x => x.polity)).size !== top.length) fail(`${c.id}: a state appears twice in the top five`);
+    if (JSON.stringify(top) !== JSON.stringify(closestCountries({ ...c.profile }, 5))) fail(`${c.id}: country matching is not deterministic`);
+  }
+  if (closestCountries({}, 5).length) fail('Countries must not be matched without enough scores');
 }
 
 if (errors.length) {

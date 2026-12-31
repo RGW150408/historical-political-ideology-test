@@ -2,11 +2,13 @@ import { startTest, resumeTest, compareResults, clearSession, toggleHelp, select
 import { initQuestionControls } from './questionView.js';
 import { initResultsControls } from './resultsView.js';
 import {
-  openExplore, closeExplore, renderIdeologyBrowser, closeIdeologyDetail,
+  closeExplore, renderIdeologyBrowser, closeIdeologyDetail,
   openCompare, closeCompare, addCompare, removeCompare, setCompare, ideologyDetailHTML
 } from './explore.js';
-import { openPeople, closePeople, renderPeople, closePerson, personDetailHTML } from './peopleView.js';
-import { openValues, closeValues, showValue } from './valuesView.js';
+import { closePeople, renderPeople, closePerson, personDetailHTML } from './peopleView.js';
+import { countryDetailHTML, renderCountries, closeCountry, closeCountries } from './countriesView.js';
+import { openTab, showExploreTabs } from './exploreTabs.js';
+import { closeValues, showValue } from './valuesView.js';
 import { openChangelog, closeChangelog } from './changelogView.js';
 
 /* Shared helpers */
@@ -20,16 +22,25 @@ export function escapeHTML(value) {
 const on = (id, event, handler) => document.getElementById(id).addEventListener(event, handler);
 
 on('beginBtn', 'click', () => startTest(document.querySelector('input[name="testLength"]:checked').value));
-on('exploreBtn', 'click', () => openExplore());
-on('closeExploreBtn', 'click', () => closeExplore());
-on('peopleBtn', 'click', () => openPeople());
-on('closePeopleBtn', 'click', () => closePeople());
+on('exploreBtn', 'click', () => openTab('explore'));
+on('exploreTabs', 'click', e => {
+  const button = e.target.closest('button[data-tab]');
+  if (button) openTab(button.dataset.tab);
+});
+/* Every page's Back button returns to the main page and puts the tabs away. */
+const back = (id, close) => on(id, 'click', () => { showExploreTabs(false); close(); });
+back('closeExploreBtn', closeExplore);
+back('closeCountriesBtn', closeCountries);
+back('closePeopleBtn', closePeople);
+back('closeValuesBtn', closeValues);
+on('countrySearch', 'input', () => renderCountries());
+on('countryDetail', 'click', e => {
+  if (e.target.closest('[data-action="close-detail"]')) closeCountry();
+});
 on('personSearch', 'input', () => renderPeople());
 on('personDetail', 'click', e => {
   if (e.target.closest('[data-action="close-detail"]')) closePerson();
 });
-on('valuesBtn', 'click', () => openValues());
-on('closeValuesBtn', 'click', () => closeValues());
 on('valuesNav', 'click', e => {
   const button = e.target.closest('button[data-value]');
   if (button) showValue(button.dataset.value);
@@ -38,23 +49,28 @@ on('changelogBtn', 'click', () => openChangelog());
 on('closeChangelogBtn', 'click', () => closeChangelog());
 /* A click on the dimmed backdrop (the dialog element itself) closes it. */
 on('changelog', 'click', e => { if (e.target.id === 'changelog') closeChangelog(); });
-/* Profiles opened from the results timeline appear over it, so results are not lost. */
-on('periodResults', 'click', e => {
+/* Profiles opened from the results timeline or country list appear over them, so results are not lost. */
+const openProfile = e => {
   const link = e.target.closest('button.era-link');
   if (!link) return;
   const dialog = document.getElementById('profile');
-  dialog.innerHTML = (link.dataset.kind === 'person' ? personDetailHTML : ideologyDetailHTML)(link.dataset.id);
+  dialog.innerHTML = ({ person: personDetailHTML, ideology: ideologyDetailHTML, country: countryDetailHTML })[link.dataset.kind](link.dataset.id);
   dialog.showModal();
   dialog.scrollTop = 0;
-});
+};
+on('periodResults', 'click', openProfile);
+on('countryMatches', 'click', openProfile);
 on('profile', 'click', e => {
   if (e.target.id === 'profile' || e.target.closest('[data-action="close-detail"]')) e.currentTarget.close();
 });
 on('ideologySearch', 'input', () => renderIdeologyBrowser());
 on('browseMode', 'change', () => renderIdeologyBrowser());
 
-on('openCompareBtn', 'click', () => openCompare());
-on('closeCompareBtn', 'click', () => closeCompare());
+on('openCompareBtn', 'click', () => { showExploreTabs(false); openCompare(); });
+on('closeCompareBtn', 'click', () => {
+  closeCompare();
+  showExploreTabs(!document.getElementById('explore').classList.contains('hidden'));
+});
 on('addCompare', 'click', () => addCompare());
 
 on('helpToggle', 'click', () => toggleHelp());

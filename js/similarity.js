@@ -33,9 +33,9 @@ export function shortReason({ alike, apart }) {
     apart.length ? `Apart: ${apart[0].domain}` : ''].filter(Boolean).join(' · ');
 }
 
-export function longReason({ shared, near, alike, apart }) {
+export function longReason({ shared, near, alike, apart }, other = 'them') {
   const parts = [`Within ${NEAR} points of you on ${near} of ${shared} shared domains.`];
   if (alike.length) parts.push(`Closest on ${list(alike.map(s => `${s.domain} (${s.themLabel.toLowerCase()})`))}.`);
-  if (apart.length) parts.push(`Furthest apart on ${list(apart.map(s => `${s.domain} (you: ${s.youLabel.toLowerCase()}; them: ${s.themLabel.toLowerCase()})`))}.`);
+  if (apart.length) parts.push(`Furthest apart on ${list(apart.map(s => `${s.domain} (you: ${s.youLabel.toLowerCase()}; ${other}: ${s.themLabel.toLowerCase()})`))}.`);
   return parts.join(' ');
 }
