@@ -3,6 +3,9 @@ import { DOMAINS, DOMAIN_SCALE_LABELS, scaleLabel, formatScore, periods, OTHER_L
 import { people, isMatchable, estimatedCount, MIN_PERSON_DOMAINS } from './people.js';
 import { escapeHTML } from './app.js';
 import { domainRows, sourceList } from './profileView.js';
+import { BIOGRAPHIES } from '../data/biographies.js';
+
+const BIO_HEADINGS = ['Background', 'Main ideas', 'Works and contributions', 'Political life and influence', 'How their views developed', 'Behind the scores'];
 
 let era = 'all';
 const byId = id => document.getElementById(id);
@@ -60,15 +63,16 @@ export function showPerson(id) {
     </div>
     <section class="info-card">
       <p class="detail-desc">${escapeHTML(p.desc)}</p>
+      ${(BIOGRAPHIES[p.id] ?? []).map((text, i) => `<h5>${BIO_HEADINGS[i]}</h5><p class="bio-text">${escapeHTML(text)}</p>`).join('')}
       <p class="subtle-note">${escapeHTML(p.roles.join(', '))} · Period assessed: ${escapeHTML(p.period)}</p>
       <h5>Historical periods</h5>
       <ul class="period-list">${eraNames(p).map(n => `<li>${escapeHTML(n)}</li>`).join('')}</ul>
-      <h5>Works and record the scores rest on</h5>
+      <h5>Sources</h5>
       ${sourceList(p.sources)}
     </section>
     <section class="info-card">
       <h4>Positions across the 20 domains</h4>
-      <p class="subtle-note">${count} of 20 domains have a score.${estimatedCount(p) ? ` ${estimatedCount(p)} of them are estimates with no direct basis.` : ''}${isMatchable(p) ? '' : ` At least ${MIN_PERSON_DOMAINS} are needed to appear in your matches, so this profile is for browsing only.`}
+      <p class="subtle-note">${count} of 20 domains have a score.${estimatedCount(p) ? ` ${estimatedCount(p)} of them are estimates with no direct basis, marked “Estimate”.` : ''}${isMatchable(p) ? '' : ` At least ${MIN_PERSON_DOMAINS} are needed to appear in your matches, so this profile is for browsing only.`}
       Every number is a judgement, and these profiles are awaiting review.</p>
       <div class="domain-profile-list">${domainRows(DOMAINS, p.profile, p.notes, { DOMAIN_SCALE_LABELS, scaleLabel, formatScore })}</div>
     </section>`;

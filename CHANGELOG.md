@@ -2,6 +2,8 @@
 
 ## v0.5.1 (in development)
 
+In short: a restructured results page, a "Your values" card, 25 new ideologies, 90 philosophers and politicians with biographies, "Don't know", and all original questions scored. Sections below follow the order of development, so later ones supersede earlier ones.
+
 ### Added
 - A permanent id for each of the 180 ideologies, kept separate from its name.
 - A version stamp on saved sessions. Sessions saved by v0.5.0, which have no stamp, still load.
@@ -62,7 +64,7 @@ No scoring, matching or question results change in this stage.
 ### Stages 6 and 7: new ideologies
 
 #### Added
-- 25 ideologies, including Postmodernism and Byronism, bringing matching to 205. Each of their 500 scores has a basis, confidence and reason, shown in Explore.
+- 25 ideologies, including Postmodernism and Byronism, bringing matching to 205. Each of their 500 scores has a basis, confidence and reason. Explore shows the reason.
 
 ### Stages 7 and 8: philosophers and politicians
 
@@ -92,7 +94,7 @@ No scoring, matching or question results change in this stage.
 - "How your values were formed": all 20 domain results under the "Your values" card, grouped by value, with Low, Middle or High.
 
 #### Changed
-- Hirohito (12 domains) and Rachel Carson (7) include low-confidence estimates so that they can be matched. All 90 people are matchable.
+- Hirohito (11 domains) and Rachel Carson (7) include low-confidence estimates so that they can be matched. All 90 people are matchable.
 - A domain with no known position for a person now reads "No recorded position".
 
 #### Fixed
@@ -100,6 +102,24 @@ No scoring, matching or question results change in this stage.
 
 #### Validation
 - Checks that every ideology has a label for all 20 domains, that every value defines all nine outcomes with descriptions, and that the website changelog covers each version.
+
+### Results page, profile research and biographies
+
+#### Changed
+- Results order: Your Values, How Your Values Were Formed, Overall Closest Ideologies, Historical Placement, Closest Philosophers and Politicians. Compare with your results is kept. The test-length line moved to the foot of the page.
+- Profile pages no longer show basis, confidence or "Document position". This data stays in `research/` and `data/`. Estimates are still marked "Estimate:", and one note says that not every source has been checked.
+- Sources added for 21 people. 14 scores revised for 11 of them; one Hirohito estimate became an interpretation.
+- No new research was done on ideology profiles in this pass.
+- Matching method is unchanged. Revised person scores can change which people are closest.
+
+#### Added
+- A six-part biography for each of the 90 people (`research/biographies.txt`, generated into `data/biographies.js`).
+
+#### Removed
+- The "Domain Tendencies" grid.
+
+#### Validation
+- Checks that every person has a full biography and that profile pages show no basis or confidence labels. Browser tests check the section order and compare v0.5.0 domain labels with the new breakdown.
 
 ## v0.5.0: four test lengths and a -5 to +5 scale (30 December 2026)
 

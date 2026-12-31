@@ -1,19 +1,19 @@
 /* Shared pieces of the ideology and person detail pages. */
 import { escapeHTML } from './app.js';
 
-const BASIS = { D: 'Documented position', I: 'Interpretation', E: 'Estimate' };
-const CONFIDENCE = { h: 'high', m: 'medium', l: 'low' };
-
+/* Only the reasoning is shown. Basis and confidence stay in the research
+   files. An estimate is still named, so it is not taken for a known position. */
 export function noteHTML(note) {
   if (!note) return '';
-  const [basis, confidence, reason] = note;
-  return `<div class="domain-note">${BASIS[basis]} · ${CONFIDENCE[confidence]} confidence<br>${escapeHTML(reason)}</div>`;
+  const [basis, , reason] = note;
+  return `<div class="domain-note">${basis === 'E' ? 'Estimate: ' : ''}${escapeHTML(reason)}</div>`;
 }
 
 export function sourceList(sources) {
   return `<ul class="period-list">${sources.map(s => `<li>${s.url
     ? `<a style="color:var(--accent)" href="${escapeHTML(s.url)}" target="_blank" rel="noopener">${escapeHTML(s.title)}</a>`
-    : escapeHTML(s.title)}${s.retrieved ? '' : ' <span class="subtle-note">(not re-checked)</span>'}</li>`).join('')}</ul>`;
+    : escapeHTML(s.title)}</li>`).join('')}</ul>
+    <p class="subtle-note">Not every source listed has been checked.</p>`;
 }
 
 export function domainRows(domains, profile, notes, { DOMAIN_SCALE_LABELS, scaleLabel, formatScore }) {

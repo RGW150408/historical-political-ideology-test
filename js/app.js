@@ -1,4 +1,6 @@
-import { startTest, resumeTest, compareResults, clearSession, toggleHelp, selectAnswer, nextQuestion, prevQuestion } from './quiz.js';
+import { startTest, resumeTest, compareResults, clearSession, toggleHelp, selectAnswer, nextQuestion, prevQuestion, isLastQuestion } from './quiz.js';
+import { initQuestionControls } from './questionView.js';
+import { initResultsControls } from './resultsView.js';
 import {
   openExplore, closeExplore, renderIdeologyBrowser, closeIdeologyDetail,
   openCompare, closeCompare, addCompare, removeCompare, setCompare
@@ -47,14 +49,18 @@ on('helpToggle', 'click', () => toggleHelp());
 on('prevBtn', 'click', () => prevQuestion());
 on('nextBtn', 'click', () => nextQuestion());
 const restart = () => { clearSession(); location.reload(); };
-on('restartBtn', 'click', restart);
+const retake = () => {
+  if (confirm('Start again? Your current results will be cleared.')) restart();
+};
+on('restartBtn', 'click', retake);
+initResultsControls({ retake });
 on('compareResultsBtn', 'click', () => compareResults());
 on('quitBtn', 'click', () => {
   if (confirm('Leave this test? Your answers will be cleared.')) restart();
 });
 
 /* Delegated listeners for elements that are re-rendered */
-on('scaleOptions', 'change', e => selectAnswer(e.target.value === 'dk' ? 'dk' : Number(e.target.value)));
+initQuestionControls({ select: selectAnswer, next: nextQuestion, prev: prevQuestion, isLast: isLastQuestion });
 on('ideologyDetail', 'click', e => {
   if (e.target.closest('[data-action="close-detail"]')) closeIdeologyDetail();
 });

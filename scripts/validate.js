@@ -19,6 +19,8 @@ import { CHANGELOG } from '../data/changelog.js';
 import { resolveValuesCard } from '../js/valuesCard.js';
 import { people, isMatchable, closestPeople } from '../js/people.js';
 import { generate } from './build-profiles.js';
+import { BIOGRAPHIES } from '../data/biographies.js';
+import { similarity, compareProfile } from '../js/similarity.js';
 import { questionFor, DONT_KNOW, ideologiesFor } from '../js/bank.js';
 import { V050_UNSCORED } from '../data/questions-v050.js';
 import { eraMatches, eraNote, selectWithCap, ERA_CAP } from '../js/eras.js';
@@ -440,6 +442,19 @@ for (const p of people) {
   if (estimates.some(n => n[1] !== 'l')) fail(`${p.name}: estimates must be low confidence`);
   if (estimates.length && !['hirohito-emperor-showa', 'rachel-carson'].includes(p.id)) fail(`${p.name}: unapproved estimate`);
   if (!isMatchable(p)) fail(`${p.name}: not matchable`);
+}
+
+// Every person has a full biography, and no profile label shows basis or confidence.
+for (const p of people) if (BIOGRAPHIES[p.id]?.length !== 6) fail(`${p.name}: biography missing`);
+if (Object.keys(BIOGRAPHIES).length !== people.length) fail('Biographies must match the people list');
+if (/confidence|Documented position|Interpretation/.test(readFileSync(new URL('../js/profileView.js', import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, ''))) fail('Profile pages must not show basis or confidence labels');
+
+// Similarity and its explanation come from the same numbers as matching.
+{
+  const me = { profile: { Authority: 2, Nation: -3, Culture: 0 }, notes: { Culture: ['E'] } };
+  const c = compareProfile({ Authority: 2, Nation: 2, Culture: 0 }, me);
+  if (similarity(0) !== 100 || similarity(10) !== 0 || similarity(2) !== 80) fail('Similarity scale');
+  if (c.shared !== 3 || c.near !== 2 || c.alike.map(s => s.domain).join() !== 'Authority' || c.apart.map(s => s.domain).join() !== 'Nation') fail('Profile comparison');
 }
 
 // 18. Every ideology shows a label for every domain, and the scale labels are complete.
