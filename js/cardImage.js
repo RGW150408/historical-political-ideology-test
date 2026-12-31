@@ -1,99 +1,129 @@
-/* Draws the results card on a canvas, so it can be saved without any library. */
+/* The downloadable images: the whole results card and one per results section.
+   Everything drawn comes from the results already on screen. */
 import { VALUES } from '../data/valuesCard.config.js';
 import { splitEra } from './valuesCardView.js';
+import { render, PAD, INNER, WIDTH, INK, MUTED, LINE, ACCENT } from './imageKit.js';
+import { similarity, longReason } from './similarity.js';
+import { eraNames } from './peopleView.js';
+import { dates } from './countries.js';
+import { eraName } from './countriesView.js';
 
-const WIDTH = 1080, PAD = 64, FONT = "'Segoe UI', system-ui, -apple-system, sans-serif";
-const INK = '#f1f5fb', MUTED = '#9fadc4', LINE = '#2d3a4f', ACCENT = '#60a5fa', BG = '#0c121c';
+const NOTE = 'Similarity is 100% minus the typical gap in scores, as a share of the ten-point scale.';
 
-function wrap(ctx, text, width) {
-  const lines = [''];
-  for (const word of text.split(' ')) {
-    const next = lines.at(-1) ? `${lines.at(-1)} ${word}` : word;
-    if (ctx.measureText(next).width <= width || !lines.at(-1)) lines[lines.length - 1] = next;
-    else lines.push(word);
-  }
-  return lines;
-}
-
-/* Lays the card out once; "paint" false only measures its height. */
-function layout(ctx, { card, scores, matches }, paint) {
-  let y = PAD;
-  const text = (value, x, size, colour, weight = 400, max = WIDTH - PAD - x) => {
-    ctx.font = `${weight} ${size}px ${FONT}`;
-    const lines = wrap(ctx, value, max);
-    if (paint) { ctx.fillStyle = colour; lines.forEach((l, i) => ctx.fillText(l, x, y + size + i * size * 1.3)); }
-    return lines.length * size * 1.3;
-  };
-  const rule = () => { if (paint) { ctx.fillStyle = LINE; ctx.fillRect(PAD, y, WIDTH - 2 * PAD, 2); } y += 26; };
-  const heading = value => { rule(); y += text(value.toUpperCase(), PAD, 22, ACCENT, 700) + 14; };
-
-  y += text('Your values', PAD, 56, INK, 700) + 6;
-  y += text('Historical Political Ideology Test', PAD, 26, MUTED) + 24;
-  rule();
-
-  const column = (WIDTH - 2 * PAD - 40) / 2;
-  for (let i = 0; i < card.values.length; i += 2) {
-    const top = y;
-    let bottom = y;
-    card.values.slice(i, i + 2).forEach((v, k) => {
+function valueGrid(p, values, scores) {
+  const column = (INNER - 40) / 2;
+  for (let i = 0; i < values.length; i += 2) {
+    const top = p.y;
+    let bottom = top;
+    values.slice(i, i + 2).forEach((v, k) => {
       const x = PAD + k * (column + 40);
-      y = top;
-      y += text(v.category, x, 22, MUTED, 400, column);
-      y += text(v.label, x, 32, INK, 700, column) + 8;
+      p.y = top;
+      p.add(v.category, 22, MUTED, 400, 0, x, column);
+      p.add(v.label, 32, INK, 700, 8, x, column);
       VALUES.find(c => c.id === v.categoryId).domains.forEach((domain, n) => {
         const score = scores[domain], tx = x + n * 150;
-        if (!paint) return;
-        ctx.fillStyle = LINE; ctx.fillRect(tx, y + 6, 130, 6);
-        ctx.fillStyle = MUTED; ctx.fillRect(tx + 64, y + 2, 2, 14);
-        if (score !== undefined) { ctx.fillStyle = ACCENT; ctx.beginPath(); ctx.arc(tx + (score + 5) * 13, y + 9, 9, 0, 2 * Math.PI); ctx.fill(); }
+        p.box(tx, p.y + 6, 130, 6, LINE);
+        p.box(tx + 64, p.y + 2, 2, 14, MUTED);
+        if (score !== undefined) p.dot(tx + (score + 5) * 13, p.y + 9, 9, ACCENT);
       });
-      bottom = Math.max(bottom, y + 36);
+      bottom = Math.max(bottom, p.y + 36);
     });
-    y = bottom;
+    p.y = bottom;
   }
-
-  if (card.eras.length) {
-    heading('Across history');
-    card.eras.forEach((e, i) => {
-      const { name, years } = splitEra(e.era);
-      const top = y;
-      text(`${years} · ${name}`, PAD + 36, 21, MUTED);
-      y += 28;
-      y += text(e.ideology, PAD + 36, 28, INK, 600);
-      y += text(`Thinker: ${e.thinker ?? 'No eligible match'}`, PAD + 36, 24, INK) + 14;
-      if (paint) {
-        ctx.fillStyle = LINE; if (i < card.eras.length - 1) ctx.fillRect(PAD + 7, top + 18, 3, y - top);
-        ctx.fillStyle = ACCENT; ctx.beginPath(); ctx.arc(PAD + 8.5, top + 18, 8, 0, 2 * Math.PI); ctx.fill();
-      }
-    });
-    y += 8;
-  }
-
-  if (matches.length) {
-    heading('Closest philosophers and politicians');
-    matches.slice(0, 3).forEach((p, i) => {
-      text(`${p.similarity}%`, WIDTH - PAD - 90, 30, ACCENT, 700);
-      y += text(`${i + 1}. ${p.name}`, PAD, 30, INK, 700, WIDTH - 2 * PAD - 110) + 6;
-      if (paint) {
-        ctx.fillStyle = LINE; ctx.fillRect(PAD, y, WIDTH - 2 * PAD, 8);
-        ctx.fillStyle = ACCENT; ctx.fillRect(PAD, y, (WIDTH - 2 * PAD) * p.similarity / 100, 8);
-      }
-      y += 14;
-      y += text(p.short, PAD, 22, MUTED) + 20;
-    });
-  }
-  return y + PAD - 20;
 }
 
-export function drawCard(data) {
-  const canvas = document.createElement('canvas');
-  canvas.width = WIDTH;
-  canvas.height = 100;
-  const height = Math.ceil(layout(canvas.getContext('2d'), data, false));
-  canvas.height = height;
-  const ctx = canvas.getContext('2d');
-  ctx.fillStyle = BG;
-  ctx.fillRect(0, 0, WIDTH, height);
-  layout(ctx, data, true);
-  return canvas;
+/* One era per entry on a vertical line: [year line, ...[size, colour, weight, text]] */
+function timeline(p, entries) {
+  entries.forEach(([when, lines], i) => {
+    const top = p.y;
+    p.add(when, 21, MUTED, 400, 0, PAD + 36);
+    lines.forEach(([text, size, colour, weight]) => p.add(text, size, colour, weight, 0, PAD + 36));
+    p.y += 18;
+    if (i < entries.length - 1) p.box(PAD + 7, top + 18, 3, p.y - top, LINE);
+    p.dot(PAD + 8.5, top + 18, 8, ACCENT);
+  });
+}
+
+const eraWhen = label => { const { name, years } = splitEra(label); return `${years} · ${name}`; };
+
+/* The whole card: values, history, people and countries. */
+export function drawCard({ card, scores, matches, countries }) {
+  return render(p => {
+    p.title('Your values');
+    valueGrid(p, card.values, scores);
+    if (card.eras.length) {
+      p.heading('Across history');
+      timeline(p, card.eras.map(e => [eraWhen(e.era), [[e.ideology, 28, INK, 600], [`Thinker: ${e.thinker ?? 'No eligible match'}`, 24, INK, 400]]]));
+    }
+    if (matches.length) {
+      p.heading('Closest philosophers and politicians');
+      matches.slice(0, 3).forEach((m, i) => { p.ranked(`${i + 1}. ${m.name}`, m.similarity, 30); p.add(m.short, 22, MUTED, 400, 20); });
+    }
+    if (countries.length) {
+      p.heading('Closest historical countries');
+      countries.slice(0, 3).forEach((c, i) => {
+        p.ranked(`${i + 1}. ${c.name}`, c.similarity, 30);
+        p.add(`${dates(c)} · ${splitEra(eraName(c.era)).name}`, 22, MUTED);
+        p.add(c.short, 22, MUTED, 400, 20);
+      });
+    }
+  });
+}
+
+export function drawIdeologies({ card, scores, top }) {
+  return render(p => {
+    p.title('Your closest ideologies');
+    top.forEach((m, i) => {
+      p.ranked(`${i + 1}. ${m.name}`, similarity(m.dist));
+      p.add(`Distance ${m.dist.toFixed(2)}`, 20, MUTED, 400, 4);
+      p.add(m.desc, 22, MUTED, 400, 26);
+    });
+    p.heading('Your values');
+    valueGrid(p, card.values, scores);
+    p.y += 6;
+    p.add(NOTE, 19, MUTED);
+  });
+}
+
+export function drawPlacement({ placement }) {
+  return render(p => {
+    p.title('Your historical placement');
+    timeline(p, placement.map(({ period, ideology, thinker }) => [eraWhen(period.name), [
+      [`Ideology · ${similarity(ideology.dist)}% similar`, 19, ACCENT, 700], [ideology.name, 30, INK, 700],
+      [thinker ? `Thinker · ${similarity(thinker.dist)}% similar` : 'Thinker', 19, ACCENT, 700],
+      [thinker?.name ?? 'No eligible match', 30, INK, 700]
+    ]]));
+    p.add('No ideology or thinker appears in more than two eras.', 19, MUTED, 400, 4);
+    p.add(NOTE, 19, MUTED);
+  });
+}
+
+export function drawPeople({ matches }) {
+  return render(p => {
+    p.title('Your closest philosophers and politicians');
+    matches.forEach((m, i) => {
+      p.ranked(`${i + 1}. ${m.name}`, m.similarity);
+      p.add(longReason(m.comparison), 22, INK, 400, 6);
+      p.add(eraNames(m).join(' · '), 20, MUTED, 400, 30);
+    });
+    p.add(NOTE, 19, MUTED, 400, 4);
+    p.add('Similar positions are not an endorsement of anyone’s actions.', 19, MUTED);
+  });
+}
+
+export function drawCountries({ countries, countryEras }) {
+  return render(p => {
+    p.title('Your closest historical countries');
+    countries.forEach((c, i) => {
+      p.ranked(`${i + 1}. ${c.name}`, c.similarity);
+      p.add(`${dates(c)} · ${eraName(c.era)}`, 21, MUTED, 400, 6);
+      p.add(c.short, 22, INK, 400, 28);
+    });
+    p.heading('Closest in each era');
+    timeline(p, countryEras.filter(r => r.match).map(({ period, match }) => [eraWhen(period.name), [
+      [match.name, 28, INK, 700], [`${dates(match)} · ${similarity(match.dist)}% similar`, 21, MUTED, 400]
+    ]]));
+    p.add(NOTE, 19, MUTED, 400, 4);
+    p.add('A resemblance in policy and institutions is not an endorsement of a state or its actions.', 19, MUTED, 400, 0, PAD, WIDTH - 2 * PAD);
+  });
 }

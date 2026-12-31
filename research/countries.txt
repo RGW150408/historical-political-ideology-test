@@ -1,0 +1,703 @@
+# Historical countries and political entities, for "Closest Historical Countries".
+# One block per state in one period. Header: @id|name|polity|era|from|to|type   (to 9999 = present)
+# A description, G government, E economy and society, P political character, U uncertainty,
+# W works (separated by ";", "(retrieved)" = a page or search extract was read),
+# S the 20 domains: CODE:value basis(D/I/E)confidence(h/m/l) reason.
+# The same polity appears at most once in a user's overall matches.
+
+@britain-georgian|Kingdom of Great Britain|britain|enlightenment|1707|1789|Constitutional monarchy
+A: Parliamentary monarchy that joined a mixed constitution to commercial and colonial expansion.
+G: Crown, Lords and Commons shared power; ministers needed parliamentary support. The franchise was narrow and uneven.
+E: Commercial agriculture, expanding trade and finance, a powerful landed elite, and heavy involvement in Atlantic slavery.
+P: Whig ideas of liberty, property and the Protestant succession, with an established church and limited toleration.
+U: Historians differ on whether it is better seen as an open commercial society or a conservative confessional state.
+W: J. Brewer, The Sinews of Power; P. Langford, A Polite and Commercial People
+S: EC:3Ih Private property and commerce; RM:2.5Ih Enclosure and private allocation; CU:1Im Custom and established church; AU:-1.5Dh Parliament limited the Crown; NA:2Im Protestant patriotism; FP:3Ih Frequent wars and colonial expansion; TE:2.5Im Encouraged improvement and invention; SC:-0.5Im Freer press, religious disabilities; TO:1Im Parliament supreme, local magistrates active; PV:1.5Im Empiricism and natural philosophy; EV:-2.5Ih Slavery and harsh penal law; PR:3.5Ih Politics through Parliament and courts; MO:1.5Dm Established Protestant church; PE:3.5Ih Mercantile and financial capital; IC:-1Im Property rights of individuals; EH:3Ih Ranked society led by landowners; GD:-0.5Ih Narrow representative government; HO:1Il Confidence in improvement; EN:2.5Il Exploitation of land and resources; CH:2Im Defence of the 1688 settlement
+@dutch-republic|Dutch Republic|netherlands|enlightenment|1680|1789|Federal republic
+A: Confederation of seven provinces built on trade, urban regents and comparative religious tolerance.
+G: Sovereignty lay with provincial estates; the States General handled war and diplomacy. A stadtholder from the House of Orange held office in varying degrees.
+E: A highly commercial, urban economy with chartered companies, including slave trading and colonial rule.
+P: Republican self-government by merchant oligarchs, Calvinist public church and practical toleration.
+U: Its eighteenth-century condition differs from the seventeenth-century peak; the 1747 and 1787 crises strengthened the Orange party.
+W: J. Israel, The Dutch Republic; Politics and government of the Dutch Republic (retrieved) https://en.wikipedia.org/wiki/Politics_and_government_of_the_Dutch_Republic
+S: EC:3.5Ih Market and trading economy; RM:2.5Im Private allocation with water boards; CU:-1Im Unusually diverse for its time; AU:-3Ih Dispersed sovereignty; NA:0Im Provincial and commercial outlook; FP:0.5Im Trade defence, increasingly cautious; TE:2.5Im Engineering and navigation; SC:-1.5Im Comparative toleration and printing; TO:-3.5Dh Strong provincial autonomy; PV:2Im Centre of Enlightenment publishing; EV:-1.5Im Relief at home, slavery abroad; PR:3.5Ih Negotiation among estates; MO:0.5Im Public church, practical tolerance; PE:4Ih Merchant and financial capital; IC:-1Il Commercial individual initiative with civic duty; EH:2Ih Oligarchy of regent families; GD:0Im Republican but oligarchic; HO:0Il No strong doctrine; EN:2Il Land reclamation and trade; CH:2Il Defence of provincial privileges
+@france-ancien-regime|Kingdom of France (Ancien Régime)|france|enlightenment|1680|1789|Absolute monarchy
+A: Catholic monarchy claiming divine-right authority over a society of legally unequal orders.
+G: Royal sovereignty, ministers and intendants, limited in practice by parlements, provincial estates and privileges.
+E: Peasant agriculture, seigneurial dues, guilds, royal economic regulation and a plantation colonial system.
+P: Divine-right kingship and corporate privilege, challenged from within by Enlightenment argument.
+U: "Absolute" overstates royal control; reform attempts under Louis XVI changed direction repeatedly.
+W: W. Doyle, The Oxford History of the French Revolution; J. Collins, The State in Early Modern France
+S: EC:0.5Im Property within royal and guild regulation; RM:0.5Il Seigneurial and royal control; CU:2.5Ih Tradition and Catholic order; AU:3.5Ih Royal sovereignty; NA:2Im Dynastic and national glory; FP:3Ih Repeated dynastic wars; TE:1.5Im Royal academies and engineering; SC:3Ih Censorship, revocation of toleration until 1787; TO:2.5Ih Intendants, with regional privilege; PV:0.5Il Sacral monarchy alongside rational administration; EV:-2.5Ih Legal privilege and plantation slavery; PR:2.5Im Court, councils and courts; MO:3.5Ih Catholic monarchy; PE:0.5Im Mercantilism and privilege; IC:2Im Corporate orders over individuals; EH:4.5Ih Estates society; GD:-4Ih No national representation before 1789; HO:-1Il Inherited order; EN:1Il Agrarian expansion; CH:3Im Preservation of privilege
+@prussia-frederick|Prussia under Frederick the Great|prussia|enlightenment|1740|1786|Enlightened absolute monarchy
+A: Militarised monarchy that combined rational administration and religious toleration with noble privilege.
+G: The king governed personally through a disciplined bureaucracy; there was no national representation.
+E: Agrarian economy with serfdom in the east, state granaries, manufactures promoted by the crown and a very large army.
+P: The ruler as first servant of the state: enlightened absolutism, duty and order.
+U: The reach of enlightened reform is debated, since serfdom and noble privilege remained.
+W: C. Clark, Iron Kingdom; H. M. Scott (ed.), Enlightened Absolutism
+S: EC:-0.5Im Crown-directed manufactures; RM:-0.5Im Royal domains and granaries; CU:0.5Il Toleration within a traditional order; AU:4Dh Personal royal rule; NA:2Im State and dynasty first; FP:3.5Ih Seizure of Silesia and Polish land; TE:2Im Agricultural and administrative improvement; SC:0.5Im Religious tolerance, military discipline; TO:3Im Centralising directory; PV:3Dm Rational statecraft; EV:-0.5Im Legal reform, serfdom retained; PR:3Ih Orderly bureaucracy; MO:-1Dm Sceptical king, confessional pluralism; PE:-0.5Im Cameralist direction; IC:2.5Ih Duty to the state; EH:3.5Ih Noble officer class; GD:-4Dh Absolute rule; HO:1Il Improvement from above; EN:2Il Drainage and settlement; CH:1.5Il Reform to strengthen the order
+@austria-joseph|Habsburg Monarchy under Joseph II|habsburg|enlightenment|1765|1790|Enlightened absolute monarchy
+A: Multinational monarchy whose ruler pressed rapid centralising and humanitarian reforms from above.
+G: Joseph co-ruled from 1765 and ruled alone from 1780, overriding estates and provincial institutions.
+E: Agrarian, with limits on serfdom in 1781, tax reform plans and state encouragement of production.
+P: Utilitarian absolutism: toleration, subordination of the church to the state and uniform administration.
+U: Many measures were reversed around his death after strong resistance in Hungary and the Netherlands.
+W: D. Beales, Joseph II; P. Judson, The Habsburg Empire
+S: EC:-0.5Il Managed agrarian economy; RM:0Il Mixed crown and estate control; CU:-2Im Broke with custom and church privilege; AU:3.5Dh Reform by decree; NA:0Im Supranational dynasty; FP:2Im Territorial ambitions; TE:1.5Il Practical improvement; SC:0Im Tolerance and looser censorship, police supervision; TO:3.5Dh Uniform centralised rule; PV:3.5Dm Utilitarian rationalism; EV:2Im Penal and serf reforms; PR:2.5Im Decree and bureaucracy; MO:0Im State-controlled church; PE:-0.5Il State direction; IC:2Il Subjects serve the common good; EH:2Im Reduced but retained rank; GD:-4Dh No popular consent; HO:2.5Im Confident reforming progress; EN:1.5Il Cultivation and settlement; CH:-1.5Im Sweeping reform
+@russia-catherine|Russian Empire under Catherine II|russia|enlightenment|1762|1796|Autocracy
+A: Expanding autocracy that used Enlightenment language while deepening noble power over serfs.
+G: The empress held unlimited authority; the 1775 provincial reform and 1785 charter organised noble self-administration.
+E: Agrarian economy based on serfdom, with growing grain trade and state-supported industry.
+P: Autocracy justified as necessary for a vast realm, with selective Enlightenment reform.
+U: The sincerity of the 1767 legislative commission and Instruction is disputed.
+W: I. de Madariaga, Russia in the Age of Catherine the Great
+S: EC:0Il Noble estates and state enterprise; RM:-0.5Il Crown and noble control of land; CU:1Il Westernising court over traditional society; AU:4.5Dh Autocracy; NA:2.5Im Imperial greatness; FP:4Ih Wars, annexations, partitions of Poland; TE:1.5Il Selective modernisation; SC:2.5Im Censorship tightened after 1789; TO:3Im Provinces under imperial control; PV:1.5Im Enlightenment rhetoric; EV:-3.5Ih Extension of serfdom; PR:2.5Il Decree and administration; MO:2Im Orthodox legitimacy under state control; PE:0.5Il Noble and state economy; IC:2Il Service and estate duties; EH:4.5Ih Serf society; GD:-4.5Dh No popular representation; HO:1Il Guided improvement; EN:2.5Il Colonisation of new land; CH:2Im Preservation after early reform
+@qing-high|Qing Empire (High Qing)|china|enlightenment|1680|1796|Imperial monarchy
+A: Manchu-led empire governing through the emperor, a scholar bureaucracy and Confucian orthodoxy.
+G: Emperor, Grand Council and examination-based officials; distinct arrangements for Inner Asian territories.
+E: Large commercialised agrarian economy, state granaries, salt monopoly and regulated foreign trade.
+P: Neo-Confucian moral order, filial hierarchy and the Mandate of Heaven, combined with Manchu dynastic rule.
+U: Rule varied greatly between China proper, Tibet, Mongolia and Xinjiang.
+W: W. Rowe, China's Last Empire; P. Perdue, China Marches West
+S: EC:0.5Im Private farming with state monopolies; RM:-1Im Granaries, waterworks, salt control; CU:4Ih Classical learning and ancestral order; AU:4Ih Imperial supremacy; NA:1Il Universal empire rather than nation; FP:1.5Im Inner Asian conquest, restrained maritime policy; TE:0Il Practical technique without programme; SC:3.5Ih Orthodoxy and literary inquisitions; TO:2Im Central appointments, thin local reach; PV:0.5Il Moral learning and evidential scholarship; EV:0Im Benevolent rule in a hierarchy; PR:3Im Bureaucratic procedure; MO:1.5Im Cosmic order, Confucian and imperial ritual; PE:0Im Markets under official paternalism; IC:3.5Ih Family and lineage; EH:4Ih Ruler, officials, subjects; GD:-4Ih No representation; HO:-2.5Im Model in antiquity; EN:1.5Il Land reclamation; CH:3.5Ih Preservation of order
+@japan-tokugawa-high|Tokugawa Japan (mid-Edo)|japan|enlightenment|1680|1789|Shogunate
+A: Hereditary military government ruling through domains, fixed status groups and tightly controlled foreign contact.
+G: The shogun held national authority; daimyo governed their own domains under attendance and other obligations.
+E: Rice-based taxation alongside lively urban commerce; forestry regulation was developed.
+P: Order, status duty and Neo-Confucian ethics, with Buddhist and Shinto institutions.
+U: "Seclusion" is now qualified, since trade continued through several controlled channels.
+W: C. Totman, Early Modern Japan; Tokugawa essay, University of Colorado (retrieved) https://www.colorado.edu/ptea-curriculum/sites/default/files/attached-files/tokugawa-essay.pdf
+S: EC:0Im Regulated commerce and domain control; RM:-1.5Im Forest and water regulation; CU:4Ih Continuity and status custom; AU:2.5Im Military rule shared with domains; NA:2.5Il Guarded separation from outside; FP:-4Ih No foreign wars, restricted contact; TE:-1Il Cautious adoption; SC:3.5Ih Status rules and ban on Christianity; TO:-1.5Ih Substantial domain autonomy; PV:-0.5Il Ethical learning over system; EV:-1.5Im Unequal status obligations; PR:2Im Administration and petition; MO:1Il Buddhist, Shinto and Confucian mix; PE:-0.5Il Merchants officially ranked low; IC:4Ih Household and village duty; EH:4.5Ih Hereditary status; GD:-4Ih No popular government; HO:-2Il Restorative ideals of order; EN:-2Im Forest conservation and limits; CH:4Ih Preservation
+@poland-lithuania|Polish–Lithuanian Commonwealth|poland|enlightenment|1680|1789|Elective monarchy and noble republic
+A: Vast union in which the nobility elected the king and controlled a powerful parliament.
+G: Elected monarch limited by the Sejm and local sejmiks; the liberum veto let one deputy block proceedings.
+E: Manorial grain economy resting on enserfed peasants, with self-governing but weakened towns.
+P: Golden Liberty: equality and freedom for nobles, suspicion of royal power.
+U: Its weakness owed both to institutions and to foreign interference; reform revived after 1764.
+W: R. Butterwick, The Polish-Lithuanian Commonwealth 1733–1795; World History Encyclopedia, Polish-Lithuanian Commonwealth (retrieved) https://www.worldhistory.org/article/2754
+S: EC:1Im Noble estates and grain trade; RM:1.5Il Private noble control; CU:2.5Im Sarmatian custom and Catholicism; AU:-4.5Dh Extremely weak central power; NA:1Il Noble political nation, multi-ethnic; FP:-2.5Im Largely passive and defensive; TE:-0.5Il Slow adoption; SC:0.5Il Noble liberty, serf subjection; TO:-4Ih Local noble assemblies dominant; PV:-0.5Il Tradition of liberty over system; EV:-2.5Ih Serfdom; PR:1Im Parliament and confederations; MO:3Im Catholic public identity; PE:0Il Agrarian rather than capitalist; IC:-1Im Noble individual veto; EH:3.5Ih Sharp noble-peasant divide; GD:-0.5Im Broad noble participation only; HO:-1.5Il Defence of ancient liberties; EN:0.5Il No policy; CH:3Im Resistance to constitutional change
+@venice|Republic of Venice|venice|enlightenment|1680|1797|Aristocratic republic
+A: Old maritime republic ruled by a closed hereditary patriciate through elaborate offices.
+G: Great Council of patricians, Senate, elected Doge with little personal power and the watchful Council of Ten.
+E: Trade, manufactures and mainland agriculture with guild and state regulation.
+P: Civic republican myth of balance and stability; Catholic but protective of state authority over the church.
+U: Once portrayed as stagnant, its eighteenth century is now seen as more varied.
+W: F. Lane, Venice: A Maritime Republic; J. J. Norwich, A History of Venice
+S: EC:2Im Commerce with regulation; RM:-0.5Il State management of lagoon and forests; CU:2Im Ceremony and precedent; AU:0Ih Collective checks within oligarchy; NA:1.5Il City patriotism; FP:-2.5Ih Neutrality; TE:0.5Il Modest; SC:2Im State inquisitors and censorship; TO:1Il Capital dominated mainland with local privileges; PV:0Il Pragmatic; EV:-1.5Il Privileged order with civic charity; PR:4Ih Procedure and councils; MO:1.5Im Catholic culture, secular statecraft; PE:2.5Im Mercantile; IC:2Il Service to the Republic; EH:4Ih Closed nobility; GD:-2.5Ih Oligarchy; HO:-2Im Stability over change; EN:-0.5Il Managed lagoon and timber; CH:4Ih Preservation
+
+@britain-industrial|United Kingdom in early industrialisation|britain|industrial|1783|1832|Constitutional monarchy
+A: Unreformed parliamentary state presiding over rapid industrial and imperial growth.
+G: Parliament dominated by landed interests before the 1832 Reform Act; executive accountable to it.
+E: Factory industry, private capital, enclosure, harsh labour conditions and growing opposition to slavery.
+P: Conservative constitutionalism after the French Revolution alongside political economy.
+U: The period contains both wartime repression and later liberalisation.
+W: B. Hilton, A Mad, Bad, and Dangerous People?; E. P. Thompson, The Making of the English Working Class
+S: EC:3.5Ih Private enterprise; RM:3Ih Private property in land and minerals; CU:2Im Church and constitution; AU:0Im Parliamentary rule with repression; NA:2.5Im Wartime patriotism; FP:3Ih War with France and empire; TE:4Ih Industrial innovation; SC:1Im Restrictions on combination and press; TO:0.5Im Local elites run much; PV:1.5Im Political economy and common law; EV:-2Ih Child labour, slavery until 1833; PR:3.5Ih Parliament and petition; MO:1.5Im Established church; PE:4Ih Capitalist industry; IC:-1.5Im Individual contract; EH:3Ih Class and rank; GD:-1Ih Restricted franchise; HO:1.5Im Improvement; EN:3.5Ih Coal-based expansion; CH:2.5Im Resistance to reform before 1830
+@usa-early|United States (early republic)|usa|industrial|1789|1828|Federal republic
+A: Written-constitution republic of divided powers, expanding westward and dependent in part on slavery.
+G: President, Congress and courts, with large powers reserved to states; suffrage mainly for white men and widening.
+E: Agrarian and commercial, private property, plantation slavery in the South and dispossession of Native nations.
+P: Republican liberty, natural rights and religious disestablishment at federal level.
+U: Federalists and Jeffersonian Republicans held quite different views of federal power.
+W: G. Wood, Empire of Liberty; D. W. Howe, What Hath God Wrought
+S: EC:3Ih Private economy with some public works; RM:3.5Ih Sale of public land to private owners; CU:0.5Il New republic, traditional society; AU:-3Dh Limited, separated powers; NA:1.5Im Republican national identity; FP:0Im Neutrality abroad, expansion on the continent; TE:3Im Enterprise and invention; SC:-1.5Dm Speech and worship protected, with exceptions; TO:-3Dh Federalism and states' rights; PV:2.5Dm Enlightenment principles; EV:-2.5Ih Slavery and Native removal; PR:3.5Ih Constitution, parties, courts; MO:1Im No national church, devout society; PE:3.5Ih Commercial capitalism; IC:-3Ih Individual rights and self-reliance; EH:1.5Ih Formal equality for white men, racial caste; GD:2.5Ih Elections with expanding franchise; HO:3Im Confidence in the future; EN:3.5Ih Settlement and resource use; CH:0.5Il Defence of the revolutionary settlement
+@france-july-monarchy|July Monarchy France|france|industrial|1830|1848|Constitutional monarchy
+A: Liberal monarchy of a propertied electorate after the 1830 revolution.
+G: King Louis-Philippe governed with two chambers; the franchise depended on high tax payments.
+E: Private capitalism, early railways, bourgeois ascendancy and repression of worker risings.
+P: The juste milieu: order and liberty between reaction and democracy.
+U: The regime began more liberal than it ended.
+W: P. Pilbeam, The 1830 Revolution in France; H. A. C. Collingham, The July Monarchy
+S: EC:2.5Ih Private enterprise; RM:2Im Private allocation with public works; CU:0.5Il Moderate; AU:0.5Im Constitutional monarchy with firm ministries; NA:1.5Il Cautious patriotism; FP:-0.5Im Sought peace, conquered Algeria; TE:2.5Im Railways and industry; SC:1Im Press limits after 1835; TO:2.5Ih Centralised prefectures; PV:2.5Im Doctrinaire liberal reason; EV:-1Im Limited social concern; PR:3.5Ih Chambers and law; MO:-0.5Il No state religion, church tolerated; PE:3.5Ih Bourgeois capitalism; IC:-1.5Il Individual property; EH:2.5Ih Property-based rank; GD:-1Ih Very narrow franchise; HO:2Im Measured progress; EN:2Il Industrial development; CH:1.5Ih Resistance to further reform
+@prussia-reform|Prussia in the reform era|prussia|industrial|1807|1840|Bureaucratic monarchy
+A: Monarchy that modernised army, schooling and economy from above while refusing a national constitution.
+G: Royal sovereignty administered by an educated bureaucracy; promised representation was not delivered.
+E: Emancipation of serfs on terms favouring landowners, freedom of trade and a customs union from 1834.
+P: Reform bureaucracy influenced by Kantian and Hegelian thought, then conservative restoration.
+U: The reforming years to 1819 differ markedly from the restrictive period after them.
+W: C. Clark, Iron Kingdom; T. Nipperdey, Germany from Napoleon to Bismarck
+S: EC:1.5Im Freer trade and labour; RM:1.5Im Private land tenure; CU:1.5Il Mixed reform and restoration; AU:3Ih No constitution; NA:2Il State patriotism; FP:-0.5Im Peaceful after 1815; TE:2.5Im Technical education; SC:2.5Im Censorship after 1819; TO:2Im Central ministries, provincial diets; PV:3Im Idealist and rational administration; EV:-0.5Il Schooling and emancipation; PR:3Ih Bureaucratic process; MO:2Im Protestant monarchy; PE:1.5Im Economic liberalisation; IC:2Im Duty and state; EH:3Ih Noble dominance; GD:-3.5Dh No national parliament; HO:1.5Il Gradual development; EN:1.5Il Agrarian and industrial growth; CH:1.5Im Controlled modernisation
+@belgium-early|Kingdom of Belgium (early decades)|belgium|industrial|1830|1840|Constitutional monarchy
+A: New state with one of the most liberal constitutions of its day and early heavy industry.
+G: Parliamentary monarchy; the 1831 constitution guaranteed civil liberties with a tax-based franchise.
+E: Coal, iron and state-planned railways alongside private capital and poor working conditions.
+P: Union of Catholics and liberals around constitutional freedoms and national independence.
+U: A short period; social policy was minimal and language divisions were growing.
+W: E. Witte, J. Craeybeckx and A. Meynen, Political History of Belgium
+S: EC:2.5Im Private industry, public rail; RM:1.5Il Mostly private allocation; CU:0.5Il Catholic and liberal mix; AU:-2.5Dh Constitutional limits; NA:1.5Im New national independence; FP:-4Dh Guaranteed neutrality; TE:3.5Ih Early industrialiser; SC:-2.5Dh Liberties of press, worship, association; TO:-1Im Strong communes and provinces; PV:1.5Il Liberal constitutionalism; EV:-1.5Im Little labour protection; PR:3.5Ih Parliamentary; MO:1.5Im Strong Catholic society, separate state; PE:3.5Ih Industrial capitalism; IC:-1.5Il Individual liberties; EH:2Im Propertied franchise; GD:0.5Im Representative but restricted; HO:2.5Il Liberal progress; EN:3Im Coal and iron growth; CH:0.5Il Consolidating a revolutionary settlement
+@egypt-muhammad-ali|Egypt under Muhammad Ali|egypt|industrial|1805|1848|Autocratic viceroyalty
+A: Ottoman province turned into an autonomous, militarised state with monopolies and forced modernisation.
+G: Personal rule by the pasha through a new central administration; nominal Ottoman suzerainty.
+E: State control of land revenue and crops, state factories, conscription and corvée labour.
+P: Dynastic state-building and military strength rather than a declared philosophy.
+U: Whether the industrial programme succeeded, and for whom, is debated.
+W: K. Fahmy, All the Pasha's Men; L. Panza and J. Williamson, Did Muhammad Ali Foster Industrialization? (retrieved) https://repec.cepr.org/repec/cpr/ceprdp/DP9363.pdf
+S: EC:-3.5Ih State monopolies; RM:-3.5Ih State control of land and crops; CU:0.5Il Selective change within Islamic society; AU:4.5Ih Personal centralised rule; NA:1.5Il Dynastic more than national; FP:4Ih Campaigns in Arabia, Sudan, Syria; TE:4Ih Imported military and industrial technology; SC:3Im Conscription and compulsion; TO:4Ih Centralised administration; PV:1.5Il Practical Western learning; EV:-3Ih Forced labour; PR:1.5Il Command administration; MO:1Il Muslim legitimacy, pragmatic rule; PE:-1.5Im State capitalism; IC:2.5Il Subjects serve the state; EH:4Ih Ruling elite over peasants; GD:-4.5Dh Autocracy; HO:2Il Drive to strengthen; EN:3Im Irrigation and expansion; CH:-1.5Im Deep top-down change
+@mysore|Sultanate of Mysore|mysore|industrial|1761|1799|Sultanate
+A: South Indian state that built a centralised military and fiscal system to resist East India Company expansion.
+G: Personal rule by Haidar Ali and then Tipu Sultan, with departmental administration.
+E: State trading and workshops, revenue reform, sericulture and irrigation.
+P: Islamic sovereignty over a largely Hindu population, with military modernisation and foreign diplomacy.
+U: Tipu's religious policy and treatment of opponents remain strongly disputed.
+W: I. Habib (ed.), Confronting Colonialism; Sultanate of Mysore (retrieved) https://en.wikipedia.org/wiki/Sultanate_of_Mysore
+S: EC:-2Im State trade and workshops; RM:-2.5Im State control of key commodities; CU:1.5Il Innovation within religious kingship; AU:3.5Ih Sultan's personal rule; NA:1.5Il Dynastic defence of territory; FP:3.5Ih Repeated wars; TE:3.5Im Rocketry, manufactures; SC:2.5Im Regulation of conduct; TO:2.5Im Centralising revenue system; PV:1Il Practical statecraft; EV:-1.5Il Mixed patronage and coercion; PR:2Il Administrative reform; MO:2.5Im Religiously framed sovereignty; PE:-1Il State commercialism; IC:2Il Duty to the state; EH:3.5Im Monarchical hierarchy; GD:-4Ih Autocracy; HO:1Il Renewal; EN:2Im Irrigation and production; CH:-1Il Administrative transformation
+@austria-metternich|Austrian Empire (Metternich era)|habsburg|industrial|1815|1840|Conservative monarchy
+A: Multinational empire that led European conservatism through censorship, police and dynastic diplomacy.
+G: Emperor and central councils; provincial estates had little power; Metternich directed foreign policy.
+E: Mainly agrarian with serf obligations, regional industry and growing railways.
+P: Legitimism, order and balance of power against nationalism and liberalism.
+U: Recent work stresses administrative competence and economic growth alongside repression.
+W: A. Sked, The Decline and Fall of the Habsburg Empire; P. Judson, The Habsburg Empire
+S: EC:1Il Agrarian private and manorial; RM:0.5Il Mixed control; CU:3Im Church, dynasty and custom; AU:3.5Ih Imperial absolutism; NA:-2.5Dh Hostile to nationalism; FP:1Im Intervention to preserve order, peace among powers; TE:1Il Cautious modernisation; SC:3.5Ih Censorship and police; TO:2Im Central rule over diverse lands; PV:-1.5Im Suspicion of abstract reason; EV:-1Il Paternalism; PR:2.5Im Diplomacy and administration; MO:2.5Im Catholic monarchy; PE:0.5Il Limited capitalism; IC:2Im Order and estates; EH:4Ih Aristocratic hierarchy; GD:-4Dh Anti-constitutional; HO:-2Im Against revolutionary progress; EN:1Il Little developed; CH:4.5Dh Preservation
+@qing-crisis-early|Qing Empire (early nineteenth century)|china|industrial|1796|1840|Imperial monarchy
+A: Imperial order facing rebellion, fiscal strain and the opium trade before the First Opium War.
+G: Emperor and bureaucracy, with increasing reliance on local elites and militias.
+E: Agrarian commercial economy under population pressure; weakened granary and water systems.
+P: Confucian orthodoxy with statecraft scholars urging practical reform.
+U: "Decline" narratives are debated; the state still managed major tasks.
+W: W. Rowe, China's Last Empire; S. Jones and P. Kuhn, in The Cambridge History of China vol. 10
+S: EC:0.5Im Private farming with monopolies; RM:-0.5Im Weakening state waterworks; CU:4Ih Classical orthodoxy; AU:3Im Imperial authority under strain; NA:1Il Universal empire; FP:-2Im Defensive; TE:-0.5Il Little priority; SC:3Im Suppression of sects and opium; TO:1Im Growing local elite role; PV:0Il Statecraft pragmatism; EV:0Il Paternal ideal; PR:2.5Im Bureaucratic; MO:1.5Il Cosmic-moral order; PE:0Il Paternal market economy; IC:3.5Ih Lineage and community; EH:4Ih Hierarchy; GD:-4Ih No representation; HO:-2.5Im Restoration of good order; EN:1Il Pressure on land; CH:3Im Preservation with repair
+@japan-tokugawa-late|Tokugawa Japan (late Edo)|japan|industrial|1790|1840|Shogunate
+A: Status-based shogunate under fiscal and social strain, still restricting foreign contact.
+G: Shogunate and semi-autonomous domains; periodic conservative reform drives.
+E: Commercialised countryside, merchant wealth, famine and rural protest.
+P: Orthodox Neo-Confucianism, with National Learning and Dutch Studies gaining ground.
+U: Domains differed widely in policy and prosperity.
+W: M. Jansen, The Making of Modern Japan; C. Totman, Early Modern Japan
+S: EC:0Im Regulated commerce; RM:-1.5Im Domain resource controls; CU:4Ih Orthodoxy and status; AU:2Im Shogun and domains; NA:3Im Rising guard against foreigners; FP:-4Ih Seclusion policy; TE:-0.5Il Selective interest; SC:4Ih Orthodoxy edicts and censorship; TO:-2Ih Domain autonomy; PV:0Il Competing schools; EV:-1.5Il Unequal obligations; PR:2Im Administration; MO:1.5Il Plural religious order; PE:-1Il Anti-merchant reforms; IC:4Ih Group duty; EH:4.5Ih Hereditary status; GD:-4Ih No popular government; HO:-2.5Im Restorative reforms; EN:-1.5Il Managed woodland and limits; CH:3.5Ih Preservation
+
+@france-first-republic|French First Republic|france|revolutions|1792|1799|Revolutionary republic
+A: Republic that abolished monarchy and privilege amid war, terror and political upheaval.
+G: National Convention with emergency committees to 1794, then the Directory with two councils.
+E: Abolition of feudal dues, sale of church lands, wartime price controls and later their removal.
+P: Popular sovereignty, legal equality, republican virtue and secularisation.
+U: The Jacobin and Directory phases differed sharply; this profile is weighted to shared features and 1792 to 1794.
+W: W. Doyle, The Oxford History of the French Revolution; P. McPhee, The French Revolution
+S: EC:0Im Private property with wartime controls; RM:-0.5Il Requisition and land sales; CU:-4.5Ih Remaking of calendar and custom; AU:2.5Ih Emergency central power; NA:3.5Ih Nation in arms; FP:4Ih Revolutionary war and expansion; TE:2.5Il Metric system and science; SC:2Im Surveillance and terror; TO:3Ih Unitary republic; PV:4Dh Reason as public principle; EV:1.5Im Equality and abolition of slavery in 1794, with mass violence; PR:-0.5Il Assemblies and popular insurrection; MO:-3.5Ih De-Christianisation; PE:0.5Il Mixed; IC:2.5Im Civic duty to the nation; EH:-3Dh Privilege abolished; GD:2Im Popular sovereignty, unevenly practised; HO:4.5Dh New era of progress; EN:1.5Il Development; CH:-5Dh Revolution
+@france-napoleon|Napoleonic Empire|france|revolutions|1804|1815|Military empire
+A: Centralised empire that kept legal equality and administrative reform while ending political freedom.
+G: Emperor, prefects and weak assemblies; plebiscites supplied approval.
+E: Private property protected by the Civil Code, state direction for war and the Continental System.
+P: Order, merit and national glory; a concordat with the Catholic Church.
+U: Whether it preserved or betrayed the Revolution is a long-running debate.
+W: M. Broers, Europe under Napoleon; A. Forrest, Napoleon
+S: EC:1.5Im Property with state direction; RM:0.5Il State priorities in war; CU:0Im Code reforms with patriarchal family law; AU:4.5Ih Emperor's rule; NA:3.5Ih Imperial France first; FP:5Ih Continental conquest; TE:3Im Science and engineering patronage; SC:2.5Ih Censorship and police; TO:4.5Dh Prefect system; PV:3Im Rational codification; EV:-1.5Im Restored colonial slavery, legal equality at home; PR:2.5Im Administration and army; MO:-0.5Im Church used under state control; PE:2Im Property and state industry policy; IC:1.5Il Service and careers; EH:2Im Merit with new nobility; GD:-3.5Ih Plebiscitary autocracy; HO:2Il Modernising confidence; EN:2Il Development; CH:-1.5Im Exported institutional change
+@haiti-early|Haiti after independence|haiti|revolutions|1804|1820|Post-revolutionary states
+A: State born of the only successful large slave revolution, then divided between monarchy in the north and republic in the south.
+G: Military rule under Dessalines; from 1807 Christophe's state and kingdom in the north and Pétion's republic in the south.
+E: Slavery abolished; coerced plantation labour in the north, land distribution to smallholders in the south.
+P: Black freedom and independence, defended by a militarised state.
+U: A single profile joins two very different regimes and is weighted to what they shared.
+W: L. Dubois, Haiti: The Aftershocks of History; Island Luminous, Haiti after independence (retrieved) https://islandluminous.fiu.edu/3.html
+S: EC:-0.5Il State estates and smallholdings; RM:-1Il State land control then distribution; CU:-2Im Overthrew the colonial slave order; AU:3Im Military executives; NA:3.5Ih Independence and Black nationhood; FP:-1.5Im Defensive, aided some liberation causes; TE:0.5Il Limited means; SC:2.5Im Labour codes and army; TO:1.5Il Central but divided; PV:1Il Revolutionary rights language; EV:2Im Abolition of slavery, with massacre and forced labour; PR:-0.5Il Force and state institutions; MO:1Il Catholic official forms, popular Vodou; PE:-0.5Il Mixed; IC:2.5Il National survival; EH:0.5Il Racial equality with military elite; GD:-2.5Im Little popular government; HO:3Im Emancipation as new beginning; EN:0.5Il No clear policy; CH:-4.5Ih Revolutionary
+@gran-colombia|Gran Colombia|colombia|revolutions|1819|1831|Centralist republic
+A: Short-lived union of northern South America under Bolívar, republican in form and centralist in design.
+G: The 1821 Cúcuta constitution created a president and congress with limited suffrage; Bolívar assumed dictatorial powers in 1828.
+E: Agrarian and mining economy, gradual emancipation and war debts.
+P: Independence, republican order and continental unity, torn between centralism and federalism.
+U: Practice diverged from the constitution, especially in the last years.
+W: D. Bushnell, The Santander Regime in Gran Colombia; Gran Colombia (retrieved) https://en.wikipedia.org/wiki/Gran_Colombia
+S: EC:2Il Liberalising economic laws; RM:1.5Il Private land sales; CU:-1.5Im Ended colonial order, kept Catholic society; AU:2Im Strong executive; NA:1.5Im New continental patriotism; FP:2.5Im Campaigns to free neighbours; TE:1Il Limited; SC:0.5Il Liberties with war measures; TO:3.5Dh Centralism; PV:2.5Im Enlightenment republicanism; EV:0.5Im Gradual abolition, persistent inequality; PR:1.5Il Constitution and military force; MO:1.5Il Catholic public religion; PE:1.5Il Moderately liberal; IC:1Il Civic republic; EH:1Im Legal equality with elite rule; GD:0Im Restricted representative rule; HO:3Im Emancipatory progress; EN:1.5Il Resource development; CH:-3Ih Revolutionary independence
+@paraguay-francia|Paraguay under Francia|paraguay|revolutions|1814|1840|Personal dictatorship
+A: Isolated republic ruled by one man who broke the old elite and the church and kept large state holdings.
+G: Francia held all powers, as dictator for life from 1816, without a functioning congress.
+E: State ranches and land rental, tightly controlled trade and self-sufficiency.
+P: Independence from Buenos Aires, hostility to elite and clerical power, Enlightenment reading.
+U: Judgements range from brutal tyranny to popular egalitarian rule.
+W: J. H. Williams, The Rise and Fall of the Paraguayan Republic; Paraguay: A Country Study, El Supremo Dictador (retrieved) https://countrystudies.us/paraguay/8.htm
+S: EC:-3.5Ih State estates and trade control; RM:-3.5Ih State land ownership; CU:-1.5Il Attacked elite and church privilege; AU:5Dh Total personal rule; NA:4Ih Independent self-reliance; FP:-4.5Ih Isolation; TE:0Il Modest improvement; SC:4Ih Secret police and repression; TO:4Ih All power at centre; PV:2Il Enlightenment influence; EV:-0.5Il Aid to poor, cruelty to opponents; PR:1Il Personal command; MO:-2.5Im Church subordinated and stripped; PE:-3Im Anti-oligarchic state economy; IC:3Il Collective self-sufficiency; EH:-1.5Im Elite broken; GD:-5Dh Dictatorship; HO:0.5Il No clear doctrine; EN:-0.5Il Small self-sufficient economy; CH:-2.5Im Social levelling
+@usa-antebellum|United States before the Civil War|usa|revolutions|1830|1860|Federal republic
+A: Mass-party democracy for white men, expanding fast while divided over slavery.
+G: Federal constitution with competitive parties and near-universal white male suffrage.
+E: Commercial and industrial growth in the North, slave plantation economy in the South.
+P: Individual liberty, popular sovereignty and manifest destiny, in open conflict over slavery.
+U: North and South differed so much that one profile is necessarily an average of national institutions.
+W: D. W. Howe, What Hath God Wrought; J. McPherson, Battle Cry of Freedom
+S: EC:3.5Ih Private enterprise; RM:4Ih Privatisation of land and minerals; CU:1Il Evangelical and mobile society; AU:-3Dh Limited federal power; NA:2.5Im Expansionist nationalism; FP:2Im War with Mexico, westward expansion; TE:3.5Ih Railways, telegraph, machinery; SC:-1Im Wide white liberty, censorship on slavery in the South; TO:-3.5Dh States' rights; PV:1Il Pragmatic and religious; EV:-3Ih Slavery and Indian removal; PR:3.5Ih Elections, parties, courts; MO:2Im Religious society, secular constitution; PE:4Ih Market capitalism; IC:-3.5Ih Individualism; EH:2Ih Racial caste; GD:2.5Ih Mass white male democracy; HO:3.5Im Confident progress; EN:4Ih Rapid exploitation; CH:1Il Constitutional continuity
+@switzerland-federal|Swiss Federal State (founding decades)|switzerland|revolutions|1848|1871|Federal republic
+A: Liberal federal republic created after a brief civil war, with strong cantonal self-government and neutrality.
+G: Collegial Federal Council, two chambers and referendum for constitutional change.
+E: Private industry and finance, a common market and currency, militia service.
+P: Liberal radicalism, federal compromise and armed neutrality.
+U: Cantonal practice varied; Jews did not gain full equality until the 1860s and 1870s.
+W: C. Church and R. Head, A Concise History of Switzerland
+S: EC:3Ih Private market economy; RM:1.5Il Cantonal and commons management; CU:-0.5Il Liberal change, local custom; AU:-3.5Dh Collegial limited executive; NA:0.5Im Civic multilingual nation; FP:-4.5Dh Neutrality; TE:2.5Im Industrial adoption; SC:-1.5Im Civil liberties, Jesuit ban; TO:-3.5Dh Cantonal power; PV:2.5Il Liberal reason; EV:1Il Humanitarian initiatives; PR:3.5Ih Constitutional process; MO:0Il Confessional society, civic state; PE:3Ih Capitalist; IC:-0.5Il Liberty with communal duty; EH:-0.5Im Republican equality of male citizens; GD:4Ih Male suffrage and referendum; HO:2.5Il Liberal progress; EN:1.5Il Development with commons; CH:0Il Consolidation
+@ottoman-tanzimat|Ottoman Empire (Tanzimat)|ottoman|revolutions|1839|1871|Reforming monarchy
+A: Imperial reform programme to centralise the state and promise legal equality to subjects of all faiths.
+G: Sultan and a powerful Porte bureaucracy; councils but no parliament.
+E: Agrarian, with new land code, tax reform, free-trade treaties and foreign borrowing.
+P: Ottomanism, reform to preserve the empire, combining Islamic legitimacy and European models.
+U: Implementation varied widely and reforms met resistance.
+W: C. Findley, Bureaucratic Reform in the Ottoman Empire; M. Ş. Hanioğlu, A Brief History of the Late Ottoman Empire
+S: EC:1Il Freer trade, private title; RM:0.5Im State land with private use; CU:-0.5Im Reform within religious society; AU:3Ih Central bureaucratic sovereign; NA:0Im Supranational Ottomanism; FP:-0.5Im Defensive diplomacy; TE:2Im Telegraph, schools, army; SC:1Im Legal reform with censorship; TO:3Ih Centralisation; PV:2Il Administrative rationalism; EV:1Im Promise of equality; PR:3Ih Edicts and bureaucracy; MO:2Im Sultan-caliph, reforming law; PE:1Il Opening to capital; IC:2Il Community-based society; EH:3Im Sovereign and official elite; GD:-3.5Ih No representation; HO:1.5Il Reform as renewal; EN:1.5Il Agrarian development; CH:-1Im Reform to preserve
+@france-second-empire|Second French Empire|france|revolutions|1852|1870|Plebiscitary empire
+A: Bonapartist regime joining universal male voting with strong executive rule and state-backed growth.
+G: Emperor with plebiscites and a managed legislature, liberalising in the 1860s.
+E: Private capitalism with large public works, credit banks, railways and a trade treaty with Britain.
+P: Bonapartism: order, national prestige, popular appeal and material progress.
+U: The authoritarian and liberal phases differ considerably.
+W: R. Price, The French Second Empire
+S: EC:2Ih Capitalism with state promotion; RM:1.5Im Public works and private firms; CU:1Il Order and church support early; AU:3Ih Dominant executive; NA:3Ih National prestige; FP:3.5Ih Crimea, Italy, Mexico; TE:4Ih Modernisation and rebuilding of Paris; SC:2Im Press control, later relaxed; TO:4Ih Prefects; PV:2Il Saint-Simonian strands; EV:-0.5Il Limited social measures; PR:2.5Im State action and plebiscite; MO:0.5Il Alliance with church; PE:3Ih Finance and industry; IC:0.5Il Mixed; EH:2Im New elites; GD:-1.5Im Managed male suffrage; HO:3Im Material progress; EN:3Im Growth and construction; CH:1Il Order with modernisation
+@paris-commune|Paris Commune|paris-commune|revolutions|1871|1871|Revolutionary city government
+A: Two-month elected city government with radical democratic, secular and labour measures, crushed with great loss of life.
+G: Elected, recallable council; a proposed federation of free communes.
+E: Some abandoned workshops to worker associations; rent and debt relief; night baking banned.
+P: Mixture of Jacobin republicanism, Proudhonism, Blanquism and internationalist socialism.
+U: It lasted too briefly to show a settled system; economic and technology scores rest on limited evidence.
+W: R. Tombs, The Paris Commune 1871; C. Eichner, The Paris Commune
+S: EC:-3Im Cooperative aims; RM:-2.5Il Social control of idle workshops; CU:-4Ih Secular schooling, women's activism; AU:-3Dm Recall and communal power; NA:0Il Patriotic defence and internationalism; FP:-0.5Il Defensive; TE:1Il No programme; SC:-1.5Im Freedoms claimed, opponents suppressed; TO:-4.5Dh Communal autonomy; PV:2.5Il Secular rational education; EV:3Im Social relief, executions of hostages; PR:-4Ih Insurrection; MO:-4.5Dh Separation of church and state; PE:-4Ih Against private capital; IC:3Im Collective solidarity; EH:-4.5Dh Egalitarian; GD:4.5Dh Direct democratic mandate; HO:4Im New social era; EN:0Il No position; CH:-5Dh Revolution
+
+@britain-empire|British Empire: the United Kingdom as imperial power|britain|empires|1871|1914|Parliamentary monarchy and empire
+A: Liberalising parliamentary state at home that ruled a vast empire, mostly without representation.
+G: Cabinet government accountable to an increasingly broad male electorate; colonies ranged from self-governing dominions to direct rule.
+E: Industrial capitalism, free trade, global finance, growing unions and the welfare reforms of 1906 to 1914.
+P: Liberalism and popular conservatism, constitutional continuity and imperial mission.
+U: Government at home and in the colonies differed radically; scores describe the governing state as a whole.
+W: J. Darwin, The Empire Project; J. Harris, Private Lives, Public Spirit
+S: EC:3Ih Free trade with growing social provision; RM:3Ih Private ownership; CU:1.5Im Monarchy and custom with reform; AU:-1.5Ih Parliamentary limits at home; NA:2.5Ih Imperial patriotism; FP:3.5Ih Global empire and naval power; TE:3.5Ih Industry and engineering; SC:-0.5Im Civil liberties at home; TO:0.5Il Unitary kingdom, devolved empire; PV:2Im Empirical liberalism; EV:-1.5Im Reform at home, colonial coercion; PR:4Ih Parliament and parties; MO:0.5Il Established church, pluralism; PE:3.5Ih Capital and finance; IC:-1.5Im Liberal individual rights; EH:2.5Ih Class and racial hierarchy; GD:0.5Im Male household franchise, subject colonies; HO:3Im Imperial progress; EN:3Ih Extraction and growth; CH:1.5Im Gradual reform
+@germany-empire|German Empire|germany|empires|1871|1914|Federal constitutional monarchy
+A: Prussian-led federation joining rapid industrialisation, social insurance and strong monarchical and military power.
+G: Kaiser and chancellor not answerable to parliament; Reichstag elected by universal male suffrage; states kept powers.
+E: Advanced industry, cartels, protective tariffs from 1879 and pioneering social insurance.
+P: National monarchy, order and state service, with strong Catholic and socialist oppositions.
+U: Historians debate how authoritarian or how modern the Empire was.
+W: T. Nipperdey, Deutsche Geschichte 1866–1918; D. Blackbourn, The Long Nineteenth Century
+S: EC:1Ih Capitalism with cartels and social insurance; RM:1Im Private with state railways; CU:2.5Im Monarchy, church and national culture; AU:3Ih Executive above parliament; NA:4Ih National priority; FP:3.5Ih Armaments and world policy; TE:4.5Ih Science-led industry; SC:2.5Ih Anti-socialist and anti-Catholic laws; TO:-0.5Dm Federal states under Prussian lead; PV:1.5Il Scientific and idealist strands; EV:-1Im Social insurance, colonial atrocities; PR:3.5Ih Law and bureaucracy; MO:1Il Christian monarchy, secular science; PE:1.5Im Organised capitalism; IC:2.5Im Duty and collective organisation; EH:3Ih Aristocratic and military rank; GD:-1.5Dm Male suffrage without responsible government; HO:2Im National ascent; EN:3.5Ih Intensive growth; CH:2.5Im Defence of the order
+@france-third-republic|French Third Republic (before 1914)|france|empires|1871|1914|Parliamentary republic
+A: Parliamentary republic with male suffrage, secular schooling and a large colonial empire.
+G: Strong chambers, weak presidency and frequently changing cabinets.
+E: Capitalist economy of small proprietors and industry, with tariffs and limited social legislation.
+P: Republicanism: citizenship, laïcité and a civilising mission, contested by monarchists and socialists.
+U: The Republic was deeply divided, above all during the Dreyfus Affair.
+W: J.-M. Mayeur and M. Rebérioux, The Third Republic from its Origins to the Great War
+S: EC:2Ih Private property with tariffs; RM:2Im Private allocation; CU:-2Ih Secular republican reform; AU:-1.5Ih Parliament dominant; NA:2.5Ih Republican patriotism; FP:2.5Ih Colonial conquest and alliances; TE:2.5Im Science and progress; SC:-1.5Im Press and association freedoms; TO:3.5Ih Centralised prefects; PV:4Dh Positivist rationalism; EV:-0.5Im Rights at home, colonial subjection; PR:4Ih Elections and legislation; MO:-3.5Dh Separation of church and state in 1905; PE:2Im Property-owning capitalism; IC:-0.5Il Citizen rights with solidarity; EH:-0.5Im Civic equality of men; GD:3Ih Male universal suffrage; HO:3.5Ih Progress; EN:2Il Development; CH:0Il Consolidating the Republic
+@usa-gilded|United States (Gilded Age and Progressive Era)|usa|empires|1871|1914|Federal republic
+A: Industrial federal republic with mass parties, large corporations, segregation and new overseas territories.
+G: Separation of powers and states' rights; reforms widened direct democracy while Black voters were excluded in the South.
+E: Corporate capitalism, protective tariffs, violent labour conflict and early regulation and antitrust.
+P: Liberal constitutionalism, individualism and progressive reform.
+U: Gilded Age laissez-faire and Progressive regulation differ; scores balance them.
+W: R. White, The Republic for Which It Stands; M. McGerr, A Fierce Discontent
+S: EC:3.5Ih Private corporate capitalism; RM:3Ih Private extraction, early conservation; CU:0.5Il Change with religious conservatism; AU:-2.5Dh Divided powers; NA:2Im National confidence; FP:1.5Im Turn to overseas power; TE:4.5Ih Mass industry and invention; SC:0Il Liberties with moral and racial laws; TO:-2.5Ih Federalism; PV:2Il Pragmatism and expertise; EV:-2Im Segregation and Native dispossession; PR:3.5Ih Parties, courts, regulation; MO:1Il Secular constitution, devout public; PE:4Ih Big capital; IC:-3.5Ih Individualism; EH:2Ih Racial and wealth hierarchy; GD:2Im Mass democracy with exclusions; HO:4Ih Progress; EN:3.5Ih Exploitation with first parks; CH:0.5Il Reform within constitution
+@japan-meiji|Meiji Japan|japan|empires|1871|1912|Constitutional monarchy
+A: State-led modernisation around the emperor, ending domains and status privileges and building an empire.
+G: Oligarchs governed in the emperor's name; 1889 constitution created a Diet with limited suffrage.
+E: Land tax reform, state-founded industry later sold to private firms, rising conglomerates.
+P: Rich country and strong army, imperial loyalty, selective Western learning.
+U: Balance between genuine constitutionalism and oligarchic control is debated.
+W: M. Jansen, The Making of Modern Japan; A. Gordon, A Modern History of Japan
+S: EC:0.5Im State promotion of private industry; RM:1Il Private land title; CU:1Im Modernisation framed by imperial tradition; AU:3.5Ih Emperor-centred oligarchy; NA:4.5Ih National strength; FP:3.5Ih Wars with China and Russia, annexation of Korea; TE:4.5Ih Rapid technological adoption; SC:3Ih Police and press laws; TO:4Ih Prefectures replaced domains; PV:2Il Practical Western learning; EV:-1Il Loyalty ethic, colonial coercion; PR:3.5Ih Bureaucracy and constitution; MO:1.5Im State Shinto; PE:1.5Im Developmental capitalism; IC:4Ih Duty to nation and household; EH:3Ih Imperial hierarchy; GD:-2.5Ih Narrow franchise; HO:3Im National progress; EN:3Im Industrial growth; CH:-1.5Im Transformative reform
+@austria-hungary|Austria-Hungary|habsburg|empires|1871|1914|Dual monarchy
+A: Two constitutional states sharing a monarch, army and foreign policy, with many nationalities.
+G: Separate parliaments in Austria and Hungary; franchise broad in Austria from 1907, narrow in Hungary.
+E: Uneven but real industrial growth, agrarian estates in the east, a common market.
+P: Dynastic loyalty and legal pluralism against competing nationalisms.
+U: Austrian and Hungarian halves treated minorities quite differently.
+W: P. Judson, The Habsburg Empire
+S: EC:2Im Private market with agrarian estates; RM:1.5Il Private allocation; CU:1.5Im Dynastic and Catholic tradition; AU:1.5Im Constitutional monarchy with emergency powers; NA:-2Im Supranational dynasty; FP:1Im Cautious until the Balkan crises; TE:2.5Il Industrial growth; SC:0.5Il Legal liberties with censorship; TO:-1.5Im Dual and crownland autonomy; PV:1Il Mixed; EV:0Il Legal protections, unequal nationalities; PR:3Ih Bureaucracy and parliament; MO:1Il Catholic dynasty, religious toleration; PE:2Im Capitalist with privilege; IC:1Il Communities of nationality; EH:2.5Ih Aristocratic society; GD:-0.5Im Partial representation; HO:0.5Il Contingent; EN:2Il Development; CH:3Im Holding the settlement together
+@russia-late-imperial|Late Russian Empire|russia|empires|1881|1914|Autocracy
+A: Autocracy pursuing industrial growth while resisting political participation.
+G: Tsar with unlimited power until 1905; then a Duma with a restricted and repeatedly narrowed franchise.
+E: Peasant agriculture with communes, state-sponsored railways and industry, foreign capital.
+P: Orthodoxy, autocracy and nationality, with Russification of minorities.
+U: The extent of constitutional change after 1905 is debated.
+W: H. Rogger, Russia in the Age of Modernisation and Revolution
+S: EC:0Im State-led mixed industry; RM:-0.5Im State and communal land; CU:4Ih Orthodoxy and tradition; AU:4.5Dh Autocracy; NA:4Ih Russification; FP:3Ih Expansion in Asia and Balkan engagement; TE:2Im State industrialisation; SC:4Ih Police, censorship, restrictions on Jews; TO:4Ih Centralised rule; PV:-2Dm Suspicion of rationalist liberalism; EV:-3Ih Repression and pogroms; PR:2.5Im Decree and bureaucracy; MO:3.5Dh Official Orthodoxy; PE:0Il State and private; IC:2.5Im Communal and estate duty; EH:4Ih Estate hierarchy; GD:-3.5Ih Minimal representation; HO:-1.5Im Defence of tradition; EN:2Il Exploitation; CH:4Ih Preservation
+@qing-late|Late Qing China|china|empires|1871|1911|Imperial monarchy
+A: Empire under foreign pressure attempting self-strengthening and, after 1901, far-reaching reform.
+G: Court, with Empress Dowager Cixi dominant for decades; provincial leaders gained power; assemblies only from 1909.
+E: Agrarian with treaty ports, state-supervised enterprises and heavy indemnities.
+P: Confucian order, then reform borrowing Western methods to preserve it.
+U: Policy swung sharply between 1898 suppression and the New Policies.
+W: P. Zarrow, China in War and Revolution; W. Rowe, China's Last Empire
+S: EC:0Il Official supervision of enterprise; RM:-0.5Il State monopolies; CU:3Im Confucian order under revision; AU:3Im Court authority with provincial power; NA:2Im Dynastic survival and rising nationalism; FP:-1.5Im Largely defensive; TE:1Im Selective adoption; SC:2.5Im Repression of dissent; TO:0.5Il Devolution in practice; PV:0Il Mixed learning; EV:-0.5Il Paternal hierarchy; PR:2.5Im Edicts and officials; MO:1.5Il Imperial ritual; PE:0Il Mixed; IC:3Ih Family and lineage; EH:3.5Ih Hierarchy; GD:-3.5Ih Little representation; HO:-0.5Il Restoration and then reform; EN:1Il Limited; CH:1.5Im Preserve through reform
+@new-zealand-liberal|New Zealand under the Liberal government|new-zealand|empires|1891|1912|Parliamentary dominion
+A: Self-governing colony that enacted women's suffrage, old-age pensions and labour arbitration.
+G: Parliamentary government; women gained the vote in 1893.
+E: Family farming built partly on Māori land purchases, state advances, industrial arbitration.
+P: Pragmatic state intervention with egalitarian and settler nationalist ideas.
+U: Gains for settlers came with continued Māori land loss.
+W: Te Ara, History: Liberal to Labour (retrieved) https://teara.govt.nz/en/history/5; T. Brooking, Richard Seddon
+S: EC:-0.5Ih Mixed economy with state services; RM:0Im Land redistribution to private farms; CU:-1.5Im Early women's suffrage; AU:-1.5Im Parliamentary limits; NA:1.5Im Imperial and settler identity; FP:1.5Im Supported British wars; TE:2Il Agricultural improvement; SC:0.5Il Moral regulation, immigration limits; TO:2Il Unitary government; PV:2Il Practical experiment; EV:1.5Im Social provision with exclusions; PR:4Ih Legislation and arbitration; MO:-0.5Il Secular public schooling; PE:0Im Regulated capitalism; IC:1.5Im Collective welfare; EH:-2.5Ih Broadly egalitarian among settlers; GD:4Ih Wide adult suffrage; HO:3.5Im Social progress; EN:2.5Im Clearing land for farming; CH:-2Im Reforming
+@ethiopia-menelik|Ethiopian Empire under Menelik II|ethiopia|empires|1889|1913|Imperial monarchy
+A: African monarchy that defeated Italian invasion, expanded greatly and began modernisation.
+G: Emperor ruling with regional nobles and governors; new ministries from 1907.
+E: Agrarian tributary economy with land grants to soldiers in conquered regions; slavery persisted despite restrictions.
+P: Solomonic and Orthodox Christian legitimacy, independence and expansion.
+U: Conquest of southern peoples is judged very differently as unification or colonisation.
+W: Bahru Zewde, A History of Modern Ethiopia; Menelik II (retrieved) https://encyclopedia.com/people/history/african-history-biographies/menelik-ii
+S: EC:0Il Tributary and private trade; RM:-1Il Crown land grants; CU:3.5Im Church and court tradition; AU:3.5Ih Imperial consolidation; NA:3Im Defence of sovereignty; FP:3.5Ih Wars of expansion; TE:2.5Im Arms, railway, telephone; SC:2Il Customary and religious order; TO:2Im Central control through governors; PV:0Il Limited evidence; EV:-2.5Im Conquest and servitude; PR:2Il Court and military; MO:4Ih Christian monarchy; PE:0Il Limited capitalism; IC:3Im Community and lordship; EH:4Ih Aristocratic hierarchy; GD:-4.5Ih No representation; HO:0.5Il Renewal with modernisation; EN:1.5Il Settlement and exploitation; CH:1Il Modernisation to preserve independence
+@ottoman-hamidian|Ottoman Empire under Abdülhamid II|ottoman|empires|1878|1908|Autocratic monarchy
+A: Centralising autocracy that suspended the constitution and stressed Islamic unity while modernising administration.
+G: Parliament suspended in 1878; rule from the palace with surveillance and censorship.
+E: Agrarian, with foreign-supervised public debt, railway concessions and expanding schools.
+P: Pan-Islamic legitimacy around the caliph and defence of the empire.
+U: Includes the massacres of Armenians in the 1890s; modernising achievements and repression coexist.
+W: F. Georgeon, Abdülhamid II; S. Deringil, The Well-Protected Domains
+S: EC:0.5Il Private trade with foreign debt control; RM:0Il Concessions and state land; CU:3Im Islamic identity; AU:4.5Ih Palace autocracy; NA:2Im Imperial Muslim solidarity; FP:-1Im Defensive diplomacy; TE:2.5Im Telegraph, rail, schools; SC:4Ih Censorship and informers; TO:4Ih Centralisation; PV:0Il Religion with technical education; EV:-3.5Ih Mass violence against Armenians; PR:2.5Im Bureaucracy and decree; MO:3.5Dh Caliphal legitimacy; PE:0.5Il Mixed; IC:3Im Religious community; EH:3.5Ih Sovereign hierarchy; GD:-4.5Ih Parliament suspended; HO:-0.5Il Renewal of order; EN:1.5Il Development; CH:3Im Preservation
+
+@germany-weimar|Weimar Republic|germany|interwar|1919|1933|Federal parliamentary republic
+A: Democratic republic with extensive social rights, beset by crisis and violent opposition.
+G: President with emergency powers, Reichstag elected by proportional representation, federal states.
+E: Capitalist economy with strong unions, welfare provision, reparations and depression.
+P: Parliamentary democracy and social constitutionalism, rejected by large parts of left and right.
+U: The last years of presidential government were far less democratic.
+W: E. Weitz, Weimar Germany; D. Peukert, The Weimar Republic
+S: EC:0Ih Social market with collective bargaining; RM:0.5Il Private with socialisation clauses; CU:-2.5Im Cultural experiment and women's suffrage; AU:-1.5Im Parliamentary with emergency powers; NA:0Il Divided between nationalism and reconciliation; FP:-2.5Ih Disarmed, sought revision by diplomacy; TE:3Im Rationalisation and science; SC:-2.5Ih Broad civil liberties; TO:0Dm Federal; PV:2.5Im Rational constitutionalism; EV:2.5Im Equal rights and welfare; PR:3Ih Parties and parliament; MO:-1.5Im Separation without hostility; PE:0.5Im Regulated capitalism; IC:0.5Il Rights and social duty; EH:-2.5Dh Legal equality; GD:4Dh Universal suffrage, referenda; HO:2Il Progressive founding, deep pessimism; EN:1.5Il Recovery; CH:-1.5Im New democratic order
+@soviet-nep|Soviet Union in the New Economic Policy years|ussr|interwar|1921|1928|One-party socialist state
+A: Communist one-party state that allowed limited markets while keeping the commanding heights.
+G: Communist Party rule through soviets; other parties banned.
+E: State industry and banking, private peasant farming and small trade.
+P: Marxism-Leninism, atheism, proletarian internationalism and national-territorial autonomy.
+U: Policy was contested within the party and cultural life was relatively varied.
+W: S. Fitzpatrick, The Russian Revolution; M. Lewin, Russian Peasants and Soviet Power
+S: EC:-3Ih State commanding heights with private farms; RM:-4Dh State ownership of land and resources; CU:-4Ih Remaking family and religion; AU:4Ih Party monopoly; NA:-2.5Dm Internationalism and nationality policy; FP:1Im Revolutionary aims with diplomacy; TE:4Dm Electrification; SC:2.5Im Censorship and secret police; TO:2Il Formal federation under central party; PV:3.5Dh Scientific socialism; EV:0Il Egalitarian aims with terror; PR:2Im Party organisation and mobilisation; MO:-4.5Dh Official atheism; PE:-4Dh Anti-capitalist with concessions; IC:3.5Ih Class collective; EH:-2Im Egalitarian aims, party elite; GD:-3.5Ih No competitive elections; HO:4.5Dh Historical progress to socialism; EN:2.5Im Growth; CH:-4Dh Revolutionary
+@soviet-stalin|Stalinist Soviet Union (1930s)|ussr|interwar|1928|1939|One-party dictatorship
+A: Personal dictatorship that forced collectivisation and industrialisation with mass terror and famine.
+G: Stalin's rule through party and security police; the 1936 constitution did not limit it in practice.
+E: Central planning, collective farms, near abolition of private enterprise, forced labour.
+P: Marxism-Leninism, socialism in one country and a growing Russian patriotism.
+U: Scale and intent of particular policies continue to be researched.
+W: S. Kotkin, Stalin: Waiting for Hitler; S. Fitzpatrick, Everyday Stalinism
+S: EC:-5Ih Planned state economy; RM:-5Ih State and collective ownership; CU:-2Im Revolution with conservative turn on family; AU:5Ih Total dictatorship; NA:1.5Im Socialist patriotism; FP:0Im Cautious abroad until 1939; TE:4.5Dh Crash industrialisation; SC:5Ih Terror and censorship; TO:4.5Ih Centralised command; PV:2.5Im Dogmatic scientism; EV:-4Ih Terror, deportations, famine; PR:2.5Im Party-state campaigns; MO:-4.5Dh Persecution of religion; PE:-5Dh Private capital abolished; IC:4Ih Collective above individual; EH:0.5Im Formal equality, party privilege; GD:-5Ih No free choice; HO:4Dh Inevitable progress; EN:4Ih Conquest of nature; CH:-3Ih Forced transformation
+@italy-fascist|Fascist Italy|italy|interwar|1922|1939|One-party dictatorship
+A: Dictatorship under Mussolini glorifying the state, nation and war, with a corporative façade over private ownership.
+G: Duce's rule through the Fascist party within a retained monarchy; opposition banned.
+E: Private property with state intervention, corporations, banned strikes, autarky and state holdings.
+P: Totalitarian state doctrine, nationalism, hierarchy and rejection of liberalism and socialism.
+U: How totalitarian it was in practice is debated, given monarchy and church.
+W: R. J. B. Bosworth, Mussolini's Italy; E. Gentile, The Origins of Fascist Ideology
+S: EC:-0.5Ih Directed private economy; RM:0Il Private with state direction; CU:2Im Family, Romanity, with modernism; AU:5Dh Dictatorship; NA:5Dh Nation as supreme; FP:4.5Ih Ethiopia, Spain, Albania; TE:3Im Modernisation; SC:4Ih Censorship and police; TO:4Ih Centralised; PV:-3Dm Action and myth over reason; EV:-3.5Ih Violence, colonial atrocities, 1938 race laws; PR:2Im State organisation and mobilisation; MO:0.5Il Lateran accord, civic cult; PE:0.5Im Corporatism preserving capital; IC:4.5Dh Individual within the state; EH:4Dh Hierarchy; GD:-5Dh Anti-democratic; HO:-0.5Im National rebirth; EN:2Im Land reclamation and growth; CH:-1.5Il Claimed revolution, kept elites
+@germany-nazi|Nazi Germany (before the war)|germany|interwar|1933|1939|Totalitarian dictatorship
+A: Racial dictatorship that destroyed democracy, persecuted Jews and others, and prepared war.
+G: Führer rule, single party, abolition of federalism and independent institutions.
+E: Private ownership under state direction, rearmament, labour unions destroyed.
+P: Racial nationalism, antisemitism, anti-liberalism and anti-Marxism.
+U: Competing agencies complicate the image of orderly central command.
+W: R. Evans, The Third Reich in Power; I. Kershaw, The Nazi Dictatorship
+S: EC:-0.5Im State-directed private economy; RM:-0.5Il State priorities; CU:2.5Im Invented tradition and anti-modernism; AU:5Dh Führer principle; NA:5Dh Racial nation; FP:5Dh Expansion and war preparation; TE:3Im Military technology; SC:5Ih Terror and total control; TO:4.5Ih Abolished state autonomy; PV:-4Dh Race and will over universal reason; EV:-5Dh Racial persecution; PR:1.5Il Party mobilisation and force; MO:0Il Hostile to churches, pseudo-sacral; PE:0Il Capital tolerated and directed; IC:5Dh Racial community; EH:5Dh Racial hierarchy; GD:-5Dh Dictatorship; HO:-2Im Racial struggle and rebirth; EN:0.5Il Conservation rhetoric with rearmament; CH:-2Il Radical remaking
+@usa-new-deal|United States (New Deal)|usa|interwar|1933|1939|Federal republic
+A: Democratic expansion of federal regulation, relief and social insurance during depression.
+G: Constitutional federal democracy with a much stronger presidency.
+E: Private capitalism with banking regulation, public works, labour rights and Social Security.
+P: Modern American liberalism: security and opportunity within capitalism.
+U: Benefits and votes remained racially unequal, especially in the South.
+W: D. Kennedy, Freedom from Fear; I. Katznelson, Fear Itself
+S: EC:1Ih Regulated mixed economy; RM:1Im Public power and conservation with private ownership; CU:-0.5Il Moderate; AU:-0.5Im Stronger executive within checks; NA:1Il National recovery; FP:-2.5Ih Neutrality laws; TE:3Im Dams, electrification; SC:-1.5Im Civil liberties; TO:-0.5Im Federalism with growing centre; PV:2.5Il Pragmatic expertise; EV:1.5Im Relief with racial exclusions; PR:4Ih Legislation and agencies; MO:0.5Il Secular state, religious society; PE:1.5Ih Reformed capitalism; IC:-1Im Rights with shared security; EH:-1.5Im Reduced economic inequality; GD:3Im Democracy with exclusions; HO:3Im Recovery and progress; EN:1.5Im Conservation and development; CH:-1.5Im Major reform
+@turkey-kemalist|Republic of Turkey under Atatürk|turkey|interwar|1923|1938|One-party republic
+A: Secularising, nationalist one-party republic that transformed law, script, dress and schooling.
+G: Parliament dominated by the Republican People's Party; presidential leadership.
+E: Mixed economy, with statism and state enterprise in the 1930s.
+P: Six principles: republicanism, nationalism, populism, statism, secularism and reformism.
+U: Includes suppression of Kurdish revolts and opposition.
+W: E. Zürcher, Turkey: A Modern History; M. Ş. Hanioğlu, Atatürk: An Intellectual Biography
+S: EC:-1Dm Statism; RM:-1.5Im State enterprise; CU:-4Dh Sweeping cultural reform; AU:3.5Ih Strong leader and single party; NA:4Dh Turkish nationalism; FP:-2.5Dm Peace at home and abroad; TE:3.5Im Modernisation; SC:3Im Restrictions on dress, dissent, religious orders; TO:4Ih Unitary centralism; PV:4Dh Science as guide; EV:-0.5Il Legal equality, harsh suppression; PR:3Im State institutions; MO:-4Dh Secularism; PE:-0.5Il Mixed; IC:2.5Im Populist solidarity; EH:-0.5Il Citizen equality, elite guidance; GD:-2.5Ih Single party; HO:4Dm Progress to modern civilisation; EN:2Il Development; CH:-3.5Dh Revolutionary reforms
+@china-nationalist|Republic of China (Nanjing decade)|china|interwar|1928|1937|Party-state
+A: Nationalist party-state attempting unification and modernisation amid civil war and Japanese pressure.
+G: One-party tutelage under the Kuomintang, with Chiang Kai-shek's military leadership.
+E: Mixed economy, currency reform, state planning ambitions, agrarian problems unresolved.
+P: Sun Yat-sen's Three Principles, later combined with Confucian New Life campaign.
+U: Central control covered only part of the country.
+W: L. Eastman, The Abortive Revolution; R. Mitter, A Bitter Revolution
+S: EC:-0.5Il Planned ambitions, private economy; RM:-0.5Il State direction; CU:1.5Im New Life moralism with modernisation; AU:3Ih Party and military rule; NA:4Dh National unification; FP:-1Il Defensive; TE:2.5Im Modernisation; SC:3Ih Censorship and purges; TO:2Il Centralising with regional militarists; PV:1Il Mixed; EV:-0.5Il Social aims with repression; PR:2.5Im Party-state and army; MO:0.5Il Secular state, Confucian revival; PE:0Il Mixed; IC:3.5Im National duty; EH:2Im Leadership hierarchy; GD:-3Im Tutelage; HO:2Il National renewal; EN:1.5Il Development; CH:-1Il Nationalist reform
+@spain-republic|Second Spanish Republic|spain|interwar|1931|1936|Democratic republic
+A: Democratic republic that attempted land, church, military and regional reform amid sharp polarisation.
+G: Parliamentary government with women's suffrage and regional autonomy statutes.
+E: Capitalist and agrarian economy with contested land reform.
+P: Republican reformism, secularism, with powerful socialist, anarchist and Catholic conservative forces.
+U: Governments alternated between left and right; scores weight the founding constitution.
+W: H. Thomas, The Spanish Civil War; S. Payne, Spain's First Democracy
+S: EC:-0.5Im Mixed with reforming aims; RM:-1Im Land reform; CU:-3Ih Secular social reform; AU:-2Im Parliamentary limits; NA:0Il Civic republicanism with regional identities; FP:-4Dh Renounced war as policy; TE:1.5Il Modernisation; SC:-1.5Im Liberties with public order laws; TO:-2.5Dm Regional autonomy; PV:2.5Il Reforming reason; EV:2Im Social rights; PR:1.5Il Parliament amid strikes and risings; MO:-3.5Dh Separation and restrictions on orders; PE:-0.5Im Reformed capitalism; IC:0.5Il Mixed; EH:-3Ih Equality; GD:4Dh Universal suffrage; HO:3Im Progress; EN:1Il Limited; CH:-3Im Structural reform
+@sweden-interwar|Sweden under early social democracy|sweden|interwar|1932|1939|Parliamentary monarchy
+A: Democratic state building a "people's home" through compromise between labour, farmers and capital.
+G: Parliamentary democracy under a constitutional monarch.
+E: Private industry with active employment policy, social programmes and the 1938 labour-market agreement.
+P: Reformist social democracy, consensus and the folkhem idea.
+U: The period also saw eugenic sterilisation laws.
+W: F. Sejersted, The Age of Social Democracy
+S: EC:-0.5Ih Mixed welfare economy; RM:0Il Private industry, public services; CU:-1.5Im Reforming; AU:-2Ih Parliamentary; NA:0.5Im Civic national home; FP:-4Dh Neutrality; TE:3Im Rationalisation; SC:0Im Liberties with social engineering; TO:0.5Il Unitary with municipalities; PV:3.5Im Rational planning; EV:2.5Im Universal care, sterilisation laws; PR:4.5Ih Negotiation and legislation; MO:-1.5Il Secularising with state church; PE:-0.5Ih Capital under agreement; IC:2Im Folkhem solidarity; EH:-3.5Ih Egalitarian; GD:4.5Ih Full democracy; HO:4Im Social progress; EN:1.5Il Growth; CH:-1.5Im Steady reform
+@portugal-estado-novo|Portuguese Estado Novo|portugal|interwar|1933|1939|Corporatist dictatorship
+A: Catholic, corporatist and nationalist dictatorship under Salazar, with censorship and political police.
+G: Authoritarian rule by the prime minister; single permitted movement; controlled elections.
+E: Private property within compulsory corporative bodies, balanced budgets, colonial economy.
+P: God, fatherland and family; rejection of liberal democracy and communism.
+U: Its relation to fascism is debated.
+W: A. Costa Pinto, Salazar's Dictatorship and European Fascism; Estado Novo (retrieved) https://www.ebsco.com/research-starters/history/antonio-de-oliveira-salazar
+S: EC:0.5Im Private with corporative control; RM:0.5Il Private; CU:4.5Dh Catholic tradition; AU:4.5Ih Dictatorship; NA:4Dh Nation and empire; FP:-1Im Cautious, defended colonies; TE:-0.5Il Wary of rapid industrialisation; SC:4Ih Censorship and police; TO:3.5Ih Centralised; PV:-1.5Im Religious and traditional authority; EV:-1.5Im Repression and colonial forced labour; PR:2.5Im Corporations and administration; MO:3Dh Catholic foundation; PE:1Im Corporatist capitalism; IC:4Dh Family and corporate duty; EH:3.5Ih Hierarchy; GD:-4.5Dh Anti-democratic; HO:-3Im Restoration; EN:-0.5Il Rural ideal; CH:4Dh Preservation
+
+@britain-wartime|Wartime United Kingdom|britain|ww2|1939|1945|Parliamentary monarchy
+A: Parliamentary state under coalition government mobilising the whole economy for war while planning welfare.
+G: Coalition cabinet with wide emergency powers; general election suspended until 1945; empire ruled without consent in much of it.
+E: Rationing, direction of labour and production, private ownership retained.
+P: Parliamentary liberty, national unity and reconstruction.
+U: Emergency controls were temporary; the Bengal famine shows the limits of concern in the empire.
+W: A. Calder, The People's War; D. Edgerton, Britain's War Machine
+S: EC:-1Ih Directed war economy; RM:-1Im Controls and rationing; CU:0.5Il Continuity with social change; AU:1.5Im Emergency powers under Parliament; NA:2.5Ih National unity; FP:4Ih Total war; TE:4Ih Radar and research; SC:2Im Wartime censorship and internment; TO:2Il Centralised war effort; PV:2.5Il Expert planning; EV:1Il Fair shares, imperial failures; PR:4.5Ih Parliament and coalition; MO:0.5Il Christian rhetoric, secular state; PE:0Im Capital under controls; IC:2.5Ih Common sacrifice; EH:-0.5Il Levelling amid class; GD:2Im Parliament without elections; HO:2.5Im Better postwar world; EN:2Il War production; CH:0Il Defence with reconstruction
+@usa-wartime|Wartime United States|usa|ww2|1941|1945|Federal republic
+A: Constitutional democracy mobilising private industry for global war while segregation continued.
+G: Strong presidency with elections maintained and courts functioning.
+E: Private firms under war contracts, price controls, full employment.
+P: Four Freedoms, liberal democracy and internationalism.
+U: Japanese American incarceration and segregation contradict proclaimed ideals.
+W: D. Kennedy, Freedom from Fear
+S: EC:1.5Ih Private economy under war direction; RM:1Il Controls with private ownership; CU:0Il Mixed; AU:0.5Im Strong executive with elections; NA:2Im Patriotism and alliance; FP:4.5Ih Global war; TE:5Ih Atomic and mass production; SC:1Im Censorship and internment; TO:-0.5Il Federal with central mobilisation; PV:3Il Scientific mobilisation; EV:0Im Ideals with racial injustice; PR:4.5Ih Congress and agencies; MO:1Il Religious public culture; PE:2.5Ih Corporate war capitalism; IC:-0.5Il Liberty with sacrifice; EH:0.5Il Segregation and opportunity; GD:2.5Im Elections with exclusions; HO:3.5Im Confident progress; EN:3Im Vast production; CH:0Il Defence and new order
+@soviet-wartime|Wartime Soviet Union|ussr|ww2|1941|1945|One-party dictatorship
+A: Stalinist state fighting total war, combining terror with patriotic mobilisation.
+G: Stalin headed party, government and supreme command.
+E: Fully directed state economy and labour.
+P: Great Patriotic War: Soviet and Russian patriotism, with limited accommodation of the church.
+U: Popular motives ran from loyalty to coercion.
+W: R. Overy, Russia's War; C. Merridale, Ivan's War
+S: EC:-5Ih State war economy; RM:-5Ih State ownership; CU:0.5Im Patriotic traditions revived; AU:5Ih Dictatorship; NA:4Ih Patriotic war; FP:4.5Ih War and territorial expansion; TE:4Ih War industry; SC:5Ih Penal battalions, deportations; TO:5Ih Total centralisation; PV:2Im Official Marxism, pragmatic; EV:-4Ih Deportation of whole peoples; PR:2.5Im Command and party; MO:-3Im Atheist state easing on church; PE:-5Dh No private capital; IC:4.5Ih Sacrifice for the collective; EH:1Im Ranks restored; GD:-5Ih No choice; HO:3.5Im Historic victory; EN:3Il Maximum output; CH:0Il Defence of the system
+@germany-wartime|Wartime Nazi Germany|germany|ww2|1939|1945|Totalitarian dictatorship
+A: Genocidal dictatorship waging wars of conquest, responsible for the Holocaust.
+G: Führer rule with party, SS and ministries competing; no legal restraint.
+E: War economy with private firms, plunder and forced and slave labour.
+P: Racial empire, antisemitism and annihilation of enemies.
+U: Internal administration was chaotic; the genocide itself is firmly documented.
+W: R. Evans, The Third Reich at War; A. Tooze, The Wages of Destruction
+S: EC:-1Im War direction of private industry; RM:-1.5Il Plunder and allocation; CU:2Im Racialised tradition; AU:5Dh Dictatorship; NA:5Dh Racial empire; FP:5Ih Conquest; TE:3.5Im Weapons technology; SC:5Ih Terror; TO:4Ih Centralised with rival agencies; PV:-4Dh Anti-universalist race doctrine; EV:-5Ih Genocide; PR:0.5Il Organised violence; MO:-0.5Il Anti-church pressure; PE:0Il Directed capital and slave labour; IC:5Dh Racial community; EH:5Dh Racial hierarchy; GD:-5Dh No consent; HO:-2.5Im Apocalyptic struggle; EN:2Il Exploitation of conquered land; CH:-2.5Il Violent remaking
+@japan-wartime|Imperial Japan at war|japan|ww2|1937|1945|Militarist monarchy
+A: Military-dominated imperial state waging war across East Asia and the Pacific, with grave atrocities.
+G: Emperor-centred constitution with army and navy dominating cabinets; parties merged in 1940.
+E: State-controlled war economy working through large firms, with forced labour.
+P: Kokutai, loyalty to the emperor, pan-Asian rhetoric and militarism.
+U: Where decision power lay, including the emperor's role, is debated.
+W: A. Gordon, A Modern History of Japan; J. Dower, War Without Mercy
+S: EC:-1Im Controlled war economy; RM:-1.5Il State allocation; CU:4Ih Imperial tradition; AU:4.5Ih Military-state rule; NA:5Dh National mission; FP:5Ih Conquest; TE:3Im Military industry; SC:4.5Ih Thought police; TO:4Ih Centralised; PV:-3Dm Sacred national essence over reason; EV:-4.5Ih Massacres and forced labour; PR:2.5Il Bureaucracy and army; MO:3.5Dh State Shinto and divine emperor; PE:0Il Directed conglomerates; IC:5Dh Subordination to the whole; EH:4.5Ih Hierarchy; GD:-4Ih Military domination; HO:0Il Imperial mission; EN:2Il Resource conquest; CH:1.5Il Defence of national polity
+@italy-wartime|Fascist Italy at war|italy|ww2|1940|1943|One-party dictatorship
+A: Fascist regime allied with Germany whose war effort collapsed, ending in Mussolini's removal.
+G: Duce with monarchy and church retaining independent standing.
+E: Autarky and war controls over private ownership.
+P: Imperial nationalism and Fascist hierarchy, with anti-Jewish laws.
+U: Popular support eroded quickly; the Salò republic of 1943 to 1945 is not covered.
+W: R. J. B. Bosworth, Mussolini's Italy; M. Knox, Mussolini Unleashed
+S: EC:-1Im War controls; RM:-0.5Il State priorities; CU:2.5Im Family and Romanity; AU:4.5Dh Dictatorship; NA:5Dh National empire; FP:5Ih War of expansion; TE:2.5Il War industry; SC:4Ih Repression; TO:4Ih Centralised; PV:-3Dm Myth and will; EV:-3.5Ih Race laws and occupation crimes; PR:2Il Party and state; MO:0.5Il Accommodation with church; PE:0.5Il Corporatist capital; IC:4.5Dh State first; EH:4Dh Hierarchy; GD:-5Dh Dictatorship; HO:-0.5Il Imperial rebirth; EN:1.5Il War economy; CH:0Il Holding power
+@france-vichy|Vichy France|france|ww2|1940|1944|Authoritarian state
+A: Authoritarian, traditionalist regime that collaborated with Germany and persecuted Jews on its own authority.
+G: Pétain with full powers; parliament set aside; increasing German control.
+E: Private property with corporatist organisation committees and wartime shortage.
+P: National Revolution: work, family, fatherland; rejection of republican individualism.
+U: Freedom of action shrank greatly after German occupation of the south in 1942.
+W: R. Paxton, Vichy France: Old Guard and New Order; USHMM, France (retrieved) https://encyclopedia.ushmm.org/content/en/article/france
+S: EC:-0.5Im Corporatist private economy; RM:-0.5Il Wartime allocation; CU:4.5Dh Traditionalist revolution; AU:4.5Ih Full powers to Pétain; NA:3.5Im National renewal under collaboration; FP:-1.5Im Armistice and neutrality claim; TE:-0.5Il Rural and artisan ideal; SC:4Ih Repression and censorship; TO:2.5Il Central state with provincial rhetoric; PV:-2.5Dm Anti-rationalist traditionalism; EV:-4Ih Antisemitic statutes and deportations; PR:2.5Im Administration; MO:2.5Dm Favoured Catholic values; PE:0.5Il Corporatism; IC:4Dh Family and community; EH:4Dh Hierarchy; GD:-4.5Dh Republic abolished; HO:-3.5Dm Restoration; EN:-1Il Return to the land; CH:2.5Im Counter-revolution
+@china-wartime|Wartime Nationalist China|china|ww2|1937|1945|Party-state
+A: Nationalist government resisting Japanese invasion from Chongqing under severe strain.
+G: Kuomintang one-party rule with military leadership and an uneasy front with the Communists.
+E: Agrarian wartime economy with state enterprises, inflation and grain levies.
+P: National resistance, Three Principles and Confucian discipline.
+U: Recent scholarship gives the government more credit for resistance than older accounts.
+W: R. Mitter, China's War with Japan
+S: EC:-1.5Im State war enterprise; RM:-1.5Il Grain levies; CU:2Im Confucian discipline; AU:3.5Ih Party and military rule; NA:4.5Ih National survival; FP:1.5Im Defensive war and alliances; TE:1.5Il Limited means; SC:3.5Ih Censorship and secret police; TO:1Il Fragmented control; PV:0.5Il Mixed; EV:-1.5Il Coercive conscription and disasters; PR:2.5Im Government and army; MO:0.5Il Secular; PE:-0.5Il Mixed with bureaucratic capital; IC:3.5Im National duty; EH:2.5Im Hierarchy; GD:-3Ih No elections; HO:2Il National renewal; EN:0.5Il Survival economy; CH:0.5Il Defence of the state
+@spain-franco-early|Francoist Spain (early years)|spain|ww2|1939|1945|Military dictatorship
+A: Victorious military dictatorship joining national Catholicism and Falangism with severe repression.
+G: Franco as head of state, government and single party.
+E: Autarky, state industrial institute, private property and poverty.
+P: National unity, Catholicism, anti-communism and anti-liberalism.
+U: The regime's balance between fascist and conservative elements shifted as the war turned.
+W: P. Preston, Franco; S. Payne, The Franco Regime
+S: EC:-0.5Im Autarkic directed capitalism; RM:0Il State holding company with private land; CU:5Dh National Catholic tradition; AU:5Ih Dictatorship; NA:4.5Dh Unitary nationalism; FP:-0.5Im Non-belligerence with Axis sympathy; TE:0.5Il Limited; SC:5Ih Mass repression; TO:5Ih Regional autonomy abolished; PV:-3Dm Religious authority; EV:-3.5Ih Executions and camps; PR:2Im State and army; MO:4.5Dh Confessional state; PE:1Im Private property protected; IC:3.5Im Family and nation; EH:4Ih Hierarchy; GD:-5Dh Anti-democratic; HO:-3.5Dm Restoration of historic Spain; EN:0.5Il Recovery; CH:4Dh Counter-revolution
+@switzerland-wartime|Wartime Switzerland|switzerland|ww2|1939|1945|Federal republic
+A: Neutral federal democracy under emergency powers and armed defence, with restrictive refugee policy.
+G: Federal Council with full powers; cantons and parliament continued.
+E: Private economy with rationing and agricultural expansion; financial dealings with belligerents.
+P: Armed neutrality and "spiritual national defence" of plural Swiss identity.
+U: Refugee refusals and banking conduct have been the subject of major inquiry.
+W: Independent Commission of Experts (Bergier), Final Report
+S: EC:2Im Private with wartime controls; RM:0.5Il Rationing; CU:2Im Spiritual national defence; AU:-1Im Emergency powers in a federation; NA:2Im National cohesion; FP:-5Dh Armed neutrality; TE:2Il Industry; SC:2Im Press controls; TO:-2.5Ih Federalism; PV:1Il Pragmatic; EV:-0.5Im Humanitarian role and refugee refusals; PR:3.5Ih Constitutional institutions; MO:0.5Il Christian society, civic state; PE:3Ih Private capital and banking; IC:1.5Il Defence duty; EH:1Il Male citizen equality; GD:2.5Im Male suffrage under emergency; HO:0Il Preservation focus; EN:0.5Il Self-supply; CH:3Im Preservation
+@sweden-wartime|Wartime Sweden|sweden|ww2|1939|1945|Parliamentary monarchy
+A: Neutral democracy under a broad coalition that made concessions to stay out of the war.
+G: Parliamentary government of national unity.
+E: Regulated private economy, rationing and trade with both sides.
+P: Neutrality, social solidarity and pragmatic survival.
+U: Concessions to Germany early in the war remain controversial.
+W: J. Gilmour, Sweden, the Swastika and Stalin
+S: EC:-0.5Im Regulated mixed economy; RM:-0.5Il Rationing; CU:0Il Stable; AU:-1Im Coalition under parliament; NA:1.5Im National preparedness; FP:-4.5Dh Neutrality; TE:2.5Il Defence industry; SC:1Im Press restraint; TO:0.5Il Unitary with municipalities; PV:3Il Pragmatic planning; EV:1.5Im Later refugee rescue, early concessions; PR:4.5Ih Consensus institutions; MO:-1.5Il Secularising; PE:0Im Mixed; IC:2Im Solidarity; EH:-3Ih Egalitarian; GD:3.5Ih Democracy under coalition; HO:2.5Il Reform deferred; EN:1Il Supply; CH:1Il Preservation
+
+@usa-cold-war|United States (Cold War)|usa|coldwar|1947|1991|Federal republic
+A: Liberal capitalist superpower with expanding civil rights, global alliances and interventions.
+G: Federal presidential democracy with judicial review; full voting rights enforced from the 1960s.
+E: Market economy with regulation and welfare, later deregulation.
+P: Liberal democracy and anti-communism.
+U: Policy changed markedly between the 1950s, the 1960s and the 1980s.
+W: J. Patterson, Grand Expectations; O. A. Westad, The Global Cold War
+S: EC:2.5Ih Market economy with some welfare; RM:2.5Ih Private ownership; CU:0Il Conflict between change and tradition; AU:-2Dh Divided powers; NA:2Im National leadership; FP:4Ih Alliances and interventions; TE:4.5Ih Space and computing; SC:-1.5Dm Strong speech protection, security purges; TO:-2Dm Federalism; PV:2Im Enlightenment constitutionalism; EV:0.5Il Rights advances with harsh wars; PR:3.5Ih Elections, courts, parties; MO:1.5Im Religious public culture, secular constitution; PE:3.5Ih Private capital; IC:-3.5Ih Individualism; EH:0Il Legal equality with wide inequality; GD:3.5Ih Competitive democracy; HO:3Im Progress; EN:2Im Growth with environmental law; CH:1Il Reform within continuity
+@ussr-late|Soviet Union after Stalin|ussr|coldwar|1953|1985|One-party socialist state
+A: Bureaucratic one-party state with central planning, social guarantees and repression of dissent.
+G: Collective party leadership led by a general secretary; no competitive elections.
+E: State planning and ownership, full employment, shortages and large military spending.
+P: Marxism-Leninism, atheism and superpower rivalry.
+U: The Khrushchev thaw and Brezhnev years differ; reform after 1985 is excluded.
+W: S. Lovell, The Shadow of War; A. Brown, The Rise and Fall of Communism
+S: EC:-4.5Dh Planned economy; RM:-5Dh State ownership; CU:1Im Conservative public morals in a socialist order; AU:4.5Ih Party monopoly; NA:1.5Il Soviet patriotism and internationalism; FP:3.5Ih Superpower intervention; TE:4Dh Science and space; SC:4Ih Censorship and police; TO:4Ih Centralism behind federal form; PV:2.5Dm Scientific socialism; EV:-1Im Social care with repression; PR:3Im Party-state bureaucracy; MO:-4.5Dh Official atheism; PE:-5Dh No private capital; IC:3.5Ih Collective; EH:-1Il Compressed incomes, party privilege; GD:-4.5Ih No free choice; HO:3Dm Building communism; EN:3.5Ih Extraction and pollution; CH:3Im Preserving the system
+@china-mao|People's Republic of China under Mao|china|coldwar|1949|1976|One-party revolutionary state
+A: Revolutionary party-state with collectivisation and mass campaigns that caused enormous loss of life.
+G: Communist Party under Mao; campaigns repeatedly bypassed institutions.
+E: Land reform then communes and state industry.
+P: Mao Zedong Thought: continuing revolution, mass mobilisation, self-reliance.
+U: The 1950s planning years differ from the Great Leap and Cultural Revolution.
+W: M. Meisner, Mao's China and After; F. Dikötter, The Tragedy of Liberation
+S: EC:-5Ih Collectivised economy; RM:-5Ih State and collective; CU:-5Dh Attack on old culture; AU:4.5Ih Leader and party; NA:3Im Self-reliant revolution; FP:2Im Korea, border wars, support for revolutions; TE:2.5Il Uneven, mass mobilisation; SC:5Ih Total political control; TO:2.5Il Centre with campaign decentralisation; PV:0Il Voluntarist Marxism; EV:-4Ih Campaign violence and famine; PR:-0.5Im Mass movements against institutions; MO:-4.5Dh Atheism; PE:-5Dh Anti-capitalist; IC:5Ih Mass collective; EH:-3.5Dm Radical levelling; GD:-4.5Ih No free choice; HO:4Dh Revolutionary progress; EN:4Ih Conquest of nature; CH:-5Dh Permanent revolution
+@yugoslavia|Socialist Yugoslavia|yugoslavia|coldwar|1950|1990|Federal one-party state
+A: Non-aligned socialist federation with workers' self-management and a regulated market.
+G: League of Communists monopoly with increasingly decentralised republics.
+E: Social ownership, workers' councils and market allocation.
+P: Titoism: self-management, brotherhood and unity, non-alignment.
+U: Self-management's real power for workers is debated; the system weakened after Tito.
+W: D. Rusinow, The Yugoslav Experiment; Socialist self-management (retrieved) https://en.wikipedia.org/wiki/Socialist_self-management
+S: EC:-3Ih Social ownership with markets; RM:-3.5Ih Social ownership; CU:-2Im Secular modernisation; AU:2.5Im Party rule, dispersed administration; NA:-1Im Supranational brotherhood; FP:-2Dm Non-alignment; TE:2.5Il Industrialisation; SC:2Im Censorship, freer than bloc; TO:-3.5Dh Strong republics; PV:2.5Il Marxist humanism; EV:1Il Social care with repression; PR:2.5Im Councils and party; MO:-3.5Dh Secular atheism; PE:-3.5Dh Anti-private-capital; IC:2.5Im Self-managed collectives; EH:-2.5Im Egalitarian aims; GD:-2.5Im Workplace participation without party choice; HO:3Dm Progress to socialism; EN:2Il Development; CH:-1Il Ongoing experiment
+@west-germany|West Germany|germany|coldwar|1949|1990|Federal parliamentary republic
+A: Stable federal democracy with a social market economy, anchored in Western alliances and European integration.
+G: Basic Law with strong rights, constitutional court, federal states and chancellor government.
+E: Social market: private firms, welfare state and codetermination.
+P: Militant democracy, constitutional dignity, Christian and social democracy.
+U: Early decades were more conservative than the years after 1968.
+W: M. Fulbrook, A History of Germany 1918–2014
+S: EC:1Ih Social market; RM:1.5Im Private with regulation; CU:0Il From conservative to liberal; AU:-2.5Dh Strong constitutional limits; NA:-2Im European and restrained; FP:-1.5Im Alliance, defensive posture; TE:3Im Industrial excellence; SC:-1Im Liberties with bans on extremism; TO:-2.5Dh Federalism; PV:3Im Constitutional reason; EV:3Dm Human dignity; PR:4.5Ih Institutions and bargaining; MO:0Il Cooperation with churches; PE:1.5Ih Capitalism with codetermination; IC:0.5Im Social obligation of property; EH:-1.5Im Moderate equality; GD:4Ih Representative democracy; HO:2Im Cautious progress; EN:1Il Growth with green politics; CH:2Im Stability
+@france-fifth-republic|French Fifth Republic (Cold War)|france|coldwar|1958|1991|Semi-presidential republic
+A: Strong-executive republic with state-guided growth, a generous welfare state and an independent foreign policy.
+G: Directly elected president from 1962, government and parliament.
+E: Mixed economy with planning, nationalised sectors and private firms.
+P: Gaullism and republicanism, later alternation with socialism.
+U: The 1958 to 1969 and 1981 onwards governments differ considerably.
+W: M. Larkin, France since the Popular Front
+S: EC:-0.5Ih Mixed with planning; RM:-0.5Im Public utilities and energy; CU:-0.5Il Modernising; AU:1.5Im Strong presidency; NA:2.5Ih National independence; FP:2.5Ih Nuclear force and interventions; TE:4Ih Nuclear and high technology; SC:-0.5Il Liberties with state media early; TO:2.5Im Centralised, decentralised from 1982; PV:3Im Republican rationalism; EV:1.5Im Social rights, Algerian war abuses; PR:4Ih State institutions; MO:-2.5Dh Laïcité; PE:0.5Im Dirigiste capitalism; IC:0.5Il Citizen and state; EH:-1Il Equality with elites; GD:3Ih Competitive democracy; HO:2.5Im Modernisation; EN:2.5Im Growth and nuclear power; CH:1Il Stable reform
+@sweden-welfare|Sweden in the welfare-state decades|sweden|coldwar|1947|1990|Parliamentary monarchy
+A: Social democratic welfare state with strong unions, private industry and neutrality.
+G: Parliamentary democracy; monarchy ceremonial; strong local government.
+E: Privately owned export industry, high taxes, universal services and coordinated bargaining.
+P: Social democracy, equality and consensus.
+U: Policy moved toward markets in the late 1980s.
+W: F. Sejersted, The Age of Social Democracy
+S: EC:-1.5Ih High-tax welfare economy; RM:-0.5Im Private industry, public services; CU:-3Ih Gender equality and social liberalism; AU:-2.5Ih Parliamentary; NA:-1.5Im Internationalist aid; FP:-3.5Dh Neutrality; TE:3Im Advanced industry; SC:-0.5Im Liberties with regulation of alcohol and welfare; TO:-0.5Il Municipal autonomy in unitary state; PV:3.5Im Rational reform; EV:4Dm Solidarity; PR:4.5Ih Negotiation; MO:-3Im Secular society; PE:-0.5Ih Capitalism strongly taxed; IC:1.5Im Solidarity with individual autonomy; EH:-4Ih Egalitarian; GD:4.5Ih Participatory democracy; HO:3.5Im Progress; EN:0Im Early environmental law; CH:-1Im Reforming
+@india-nehru|India in the Nehru years|india|coldwar|1950|1964|Federal parliamentary republic
+A: New constitutional democracy pursuing planned development, secularism and non-alignment.
+G: Federal parliamentary republic with universal suffrage and a strong centre.
+E: Mixed economy with five-year plans and public heavy industry, private farming.
+P: Secular, democratic socialism and scientific temper.
+U: Caste and poverty persisted despite constitutional equality.
+W: R. Guha, India after Gandhi
+S: EC:-2Dh Planned mixed economy; RM:-2Im Public sector leadership; CU:-1.5Im Reforming secular state in traditional society; AU:-0.5Im Constitutional with strong centre; NA:0.5Im Civic pluralist nation; FP:-2.5Dm Non-alignment; TE:3.5Dh Scientific temper; SC:-0.5Il Rights with preventive detention; TO:0.5Im Federal with strong union; PV:3.5Dm Rationalism; EV:3Im Social uplift; PR:3.5Ih Institutions; MO:-2Dm Secularism among plural faiths; PE:-2Dm Socialist pattern; IC:1.5Il National development; EH:-2.5Dm Constitutional equality; GD:4Ih Universal suffrage; HO:3.5Dm Development; EN:2Il Dams and industry; CH:-1.5Im Reform
+@cuba-revolutionary|Revolutionary Cuba|cuba|coldwar|1959|1991|One-party socialist state
+A: One-party socialist state with universal health and schooling, repression of opposition and Soviet alliance.
+G: Communist Party rule under Fidel Castro.
+E: State ownership and planning, dependent on Soviet trade.
+P: Marxism-Leninism, anti-imperialism and Cuban nationalism.
+U: Social achievements and political repression are weighed very differently.
+W: L. Pérez, Cuba: Between Reform and Revolution
+S: EC:-4.5Ih State economy; RM:-4.5Ih State ownership; CU:-3Im Revolutionary social change; AU:4.5Ih Single party and leader; NA:3Dm National sovereignty with internationalism; FP:3Ih Deployments abroad; TE:2Il Medicine and science; SC:4Ih Censorship and detention; TO:4Ih Centralised; PV:2.5Il Marxist rationalism; EV:1Il Social care with repression; PR:1.5Il Party and mass organisations; MO:-3.5Dh Atheist state until 1992; PE:-5Dh Anti-capitalist; IC:4Ih Collective; EH:-3.5Im Egalitarian distribution; GD:-4Ih No competitive elections; HO:4Dm Revolutionary progress; EN:1.5Il Sugar economy; CH:-3.5Dm Revolution
+@chile-pinochet|Chile under military rule|chile|coldwar|1973|1990|Military dictatorship
+A: Military dictatorship with grave human rights abuses that imposed far-reaching market reforms.
+G: Junta headed by Pinochet; new constitution in 1980; return to elections after the 1988 plebiscite.
+E: Privatisation, free trade, private pensions; copper remained largely state-owned.
+P: Anti-Marxism, order, conservative Catholic values and neoliberal economics.
+U: Economic results and their costs remain contested.
+W: S. Collier and W. Sater, A History of Chile
+S: EC:4Dh Privatisation and markets; RM:2.5Im Markets, state copper; CU:3Im Conservative values; AU:4.5Ih Dictatorship; NA:3Im National security doctrine; FP:0Il Regional tension, no major war; TE:2Il Modernisation; SC:4.5Ih Torture, disappearances, censorship; TO:3Il Centralised with municipal transfers; PV:0Il Technocracy with traditionalism; EV:-4Ih State killings and torture; PR:2Il Military command and decree; MO:1.5Il Catholic conservative rhetoric; PE:4.5Dh Market-centred; IC:-1Im Market individualism with nationalism; EH:3Ih Hierarchy and inequality; GD:-4.5Ih Dictatorship; HO:0.5Il National restoration and modernisation; EN:3Il Resource exports; CH:0.5Il Radical economics, social conservatism
+@singapore-developmental|Singapore (developmental state)|singapore|coldwar|1965|1990|Dominant-party republic
+A: City-state combining open markets, state direction, mass public housing and tight political control.
+G: Parliamentary system dominated by the People's Action Party under Lee Kuan Yew.
+E: Open trade and foreign capital with state enterprises, compulsory savings and public housing.
+P: Pragmatism, meritocracy, multiracial national survival.
+U: How far consent or constraint sustained one-party dominance is debated.
+W: C. M. Turnbull, A History of Modern Singapore; Library of Congress, Singapore: A Country Study (retrieved) https://www.marines.mil/portals/1/Publications/Singapore%20Study_2.pdf
+S: EC:1.5Ih Open market with state enterprise; RM:-1Im State control of land; CU:1.5Im Asian values and modernisation; AU:3Ih Dominant party; NA:2.5Im Nation-building; FP:-1Il Defensive diplomacy; TE:4Ih Technology and upgrading; SC:4Ih Strict laws and press control; TO:4Ih City-state centralism; PV:3Dm Pragmatic rationalism; EV:0.5Il Meritocratic provision; PR:4Ih Administration; MO:-1Il Secular multiracial state; PE:3Ih Pro-capital; IC:3Dm Community before individual; EH:2.5Im Meritocratic elite; GD:-1.5Ih Elections with constraints; HO:3Im Development; EN:2.5Im Growth with managed greening; CH:1.5Il Managed modernisation
+@iran-early-republic|Islamic Republic of Iran (first decade)|iran|coldwar|1979|1991|Theocratic republic
+A: Revolutionary state combining elected bodies with supreme clerical authority.
+G: Guardianship of the jurist, president, parliament and Guardian Council; candidates vetted.
+E: Extensive nationalisation and state and foundation control alongside private bazaar trade.
+P: Revolutionary Shi'a Islamism, independence from East and West.
+U: War with Iraq shaped much of the decade and factions disagreed over economics.
+W: E. Abrahamian, A History of Modern Iran
+S: EC:-2Ih Nationalised and foundation economy; RM:-2.5Ih State ownership of oil and industry; CU:4.5Dh Religious tradition revived; AU:4Ih Supreme leader; NA:2Im Islamic and Iranian identity; FP:3Ih War and export of revolution; TE:1Il Selective; SC:5Ih Enforced religious law and repression; TO:3.5Ih Centralised; PV:-2.5Dm Revelation above autonomous reason; EV:-2.5Im Mass executions, aid to poor; PR:0.5Il Institutions and revolutionary organs; MO:5Dh Theocratic foundation; PE:-1.5Dm Critique of capital with private trade; IC:4Dm Community of believers; EH:2.5Im Clerical and gender hierarchy; GD:-2Im Vetted elections; HO:0Il Religious renewal; EN:1Il Limited priority; CH:-2.5Il Revolution restoring tradition
+
+@usa-contemporary|United States (since 1991)|usa|contemporary|1991|9999|Federal republic
+A: Federal presidential democracy with a large private economy, global military reach and intense polarisation.
+G: Separation of powers, judicial review, federalism and competitive elections, with disputes over executive power.
+E: Market capitalism with limited universal welfare and world-leading technology firms.
+P: Liberal constitutionalism with strong currents of individualism, religion and nationalism.
+U: Administrations differ sharply, especially on trade, alliances and executive power; the profile averages the period.
+W: J. Lepore, These Truths; Freedom House, Freedom in the World 2026 (retrieved) https://freedomhouse.org/article/new-report-global-freedom-declined-20th-consecutive-year-2025
+S: EC:3Ih Private economy; RM:2.5Ih Private ownership of resources; CU:-0.5Il Deeply divided; AU:-1.5Im Checks with rising executive power; NA:2Im National priority rising; FP:3Ih Wars and alliances; TE:5Ih Global technology lead; SC:-1.5Im Strong speech rights, high incarceration; TO:-2Dm Federalism; PV:1.5Il Contested; EV:0.5Il Mixed; PR:3Ih Elections and courts; MO:1Im Secular constitution, religious politics; PE:4Ih Private capital; IC:-3.5Ih Individualism; EH:1Im Wide inequality under legal equality; GD:2.5Im Competitive democracy under strain; HO:1.5Il Uncertain; EN:2.5Im High consumption, policy reversals; CH:1Il Contested continuity
+@china-contemporary|People's Republic of China (Xi era)|china|contemporary|2012|9999|One-party state
+A: Party-led state combining markets with state control, technological ambition and close political surveillance.
+G: Communist Party leadership centralised under Xi Jinping; no competitive national elections.
+E: Large private sector under state and party direction, state-owned strategic industry.
+P: Marxism-Leninism adapted to China, national rejuvenation and selective use of tradition.
+U: Independent research access is limited.
+W: E. Economy, The Third Revolution; Freedom House, Freedom in the World 2026
+S: EC:-1.5Ih State-led mixed economy; RM:-3Dm State ownership of land and resources; CU:2Im Revived traditional values; AU:5Ih Centralised party leadership; NA:4.5Dh National rejuvenation; FP:2.5Im Assertive regional posture; TE:5Dh Technology as priority; SC:5Ih Censorship, surveillance, mass detention in Xinjiang; TO:3.5Ih Centralisation; PV:2Il Official scientific socialism; EV:-2.5Im Repression with poverty reduction; PR:3Im Party-state institutions; MO:-3.5Dh Official atheism; PE:-1Im Capital permitted under party; IC:4Dh Collective; EH:2Im Party hierarchy; GD:-4.5Ih No free elections; HO:3.5Dm Historic rejuvenation; EN:1.5Im Growth with green investment; CH:2Il Preserve party rule
+@eu-contemporary|European Union|eu|contemporary|1993|9999|Supranational union
+A: Treaty-based union of democratic states pooling law, a single market and, for many, a currency.
+G: Commission, Council, elected Parliament and Court; member states keep major powers.
+E: Social market economy, competition law, cohesion spending and regulation.
+P: Liberal democracy, human rights, rule of law and integration to secure peace.
+U: It is not a state; defence, welfare and many matters rest with members, so some scores are interpretive.
+W: Consolidated Treaties of the European Union; D. Dinan, Ever Closer Union
+S: EC:1Ih Single market with social standards; RM:0.5Il Common policies with private ownership; CU:-2.5Im Equality and diversity principles; AU:-3Dh Dispersed powers; NA:-4Dh Supranational; FP:-1Im Diplomacy and limited defence; TE:2Im Innovation with precaution; SC:-1Im Rights protection with regulation; TO:-2.5Dh Subsidiarity; PV:3.5Dm Legal rationalism; EV:3Dm Rights-based; PR:5Ih Treaty institutions; MO:-2Im Secular institutions; PE:1.5Ih Regulated capitalism; IC:-0.5Il Rights with solidarity; EH:-2Dm Equality law; GD:2Im Representative with debated deficit; HO:2.5Dm Ever closer union; EN:-1.5Dm Climate and environmental limits; CH:0Il Incremental
+@india-contemporary|India (since 1991)|india|contemporary|1991|9999|Federal parliamentary republic
+A: Vast democracy that liberalised its economy and has seen Hindu nationalism rise to power.
+G: Federal parliamentary system with competitive elections; concerns over press and minority rights.
+E: Market reforms with large welfare schemes and a significant public sector.
+P: Constitutional secular democracy contested by Hindu nationalism.
+U: The years before and after 2014 differ substantially.
+W: R. Guha, India after Gandhi; Freedom House, Freedom in the World 2026
+S: EC:1.5Ih Liberalised mixed economy; RM:0.5Il Mixed ownership; CU:2.5Im Traditionalist politics rising; AU:1Il Strong centre within constitution; NA:3Im National assertion; FP:0Im Strategic autonomy; TE:4Im Digital and space ambitions; SC:1.5Im Restrictions on dissent and speech; TO:-0.5Il Federal with centralising pressure; PV:0Il Mixed; EV:0Il Welfare with communal tension; PR:3Ih Elections and courts; MO:2.5Im Religion in politics; PE:2Im Pro-business reform; IC:2.5Im Community identities; EH:1.5Il Persistent caste and class; GD:2.5Im Competitive elections with concerns; HO:2.5Il Rising nation; EN:2.5Im Growth priority; CH:0.5Il Contested
+@russia-putin|Russian Federation under Putin|russia|contemporary|2000|9999|Authoritarian presidential state
+A: Authoritarian presidential state with managed elections, state-aligned capitalism and war against Ukraine.
+G: Federal in form, centralised in practice; opposition suppressed.
+E: Market economy with state control of strategic sectors, especially energy, and politically dependent magnates.
+P: Great-power nationalism and "traditional values".
+U: Repression intensified greatly after 2022.
+W: T. Frye, Weak Strongman; Freedom House, Freedom in the World 2026
+S: EC:0Im State-capitalist mix; RM:-1.5Im State control of energy; CU:4Dh Traditional values; AU:5Ih Personalised power; NA:4.5Dh National sovereignty and greatness; FP:5Ih Invasion of neighbours; TE:2Il Military and digital; SC:4.5Ih Censorship and prosecution; TO:3.5Ih Power vertical; PV:-2Im Civilisational over universal; EV:-3.5Ih War and persecution; PR:2Im State apparatus; MO:2.5Im Alliance with Orthodox church; PE:1Il Private wealth dependent on state; IC:2.5Dm Collective and state; EH:3Im Elite hierarchy; GD:-4Ih Managed elections; HO:-1.5Im Restoration of status; EN:2.5Im Hydrocarbons; CH:3Im Preservation
+@norway-contemporary|Norway (since 1991)|norway|contemporary|1991|9999|Parliamentary monarchy
+A: High-trust parliamentary democracy with universal welfare and large state ownership in a market economy.
+G: Parliamentary government, ceremonial monarchy, strong local authorities.
+E: Private enterprise alongside state energy holdings and a sovereign wealth fund.
+P: Social democratic and liberal consensus, internationalism.
+U: Its climate commitments sit beside large petroleum production.
+W: OECD Economic Surveys: Norway; Freedom House, Freedom in the World 2026 (retrieved) https://freedomhouse.org/article/new-report-global-freedom-declined-20th-consecutive-year-2025
+S: EC:-1Ih Welfare state and state holdings; RM:-3Ih Public stewardship of petroleum; CU:-2.5Im Liberal and equal; AU:-3Ih Accountable government; NA:-0.5Il National welfare, internationalism; FP:-1Im Alliance, peace diplomacy; TE:3Im High technology; SC:-2Im Broad liberties; TO:-1Il Local government; PV:3.5Im Evidence-based policy; EV:4Dm Universal welfare and aid; PR:4.5Ih Consensus institutions; MO:-2.5Im Secularised society; PE:-0.5Ih Mixed capitalism; IC:1Il Solidarity; EH:-4Ih Egalitarian; GD:5Ih Very strong democracy; HO:2.5Il Gradual progress; EN:-0.5Im Sustainability with oil; CH:0.5Il Stable reform
+@switzerland-contemporary|Switzerland (since 1991)|switzerland|contemporary|1991|9999|Federal republic
+A: Decentralised federation with frequent referendums, a market economy and neutrality.
+G: Collegial Federal Council, strong cantons and communes, direct democracy.
+E: Open private economy, finance and high-technology industry, moderate taxes, compulsory insurance.
+P: Federalism, direct democracy, neutrality and consensus.
+U: Neutrality has been reinterpreted since 2022.
+W: C. Church and R. Head, A Concise History of Switzerland; W. Linder, Swiss Democracy
+S: EC:2.5Ih Liberal market with social insurance; RM:1.5Il Private with strong environmental rules; CU:0.5Il Liberalising yet locally conservative; AU:-4Dh Highly dispersed; NA:2Im Guarded sovereignty; FP:-4.5Dh Neutrality; TE:4Im Research intensive; SC:-2Im Personal liberty; TO:-4.5Dh Cantonal and communal power; PV:2Il Pragmatic; EV:1.5Il Humanitarian tradition, restrictive citizenship; PR:4Ih Referendum and institutions; MO:-0.5Il Cantonal church ties, secular society; PE:3.5Ih Private capital; IC:-1.5Im Self-reliance with communal duty; EH:0Il Mixed; GD:5Dh Direct democracy; HO:1Il Cautious; EN:-0.5Il Conservation and growth; CH:2.5Im Slow consensual change
+@singapore-contemporary|Singapore (since 1991)|singapore|contemporary|1991|9999|Dominant-party republic
+A: Prosperous city-state with open markets, strong state planning and a dominant governing party.
+G: Parliamentary elections contested but weighted toward the People's Action Party.
+E: Global finance and trade, low taxes, state investment firms, public housing for most.
+P: Meritocracy, pragmatism, social harmony.
+U: Political competition has grown since 2011.
+W: Freedom House, Freedom in the World 2026; C. M. Turnbull, A History of Modern Singapore
+S: EC:2Ih Open market with state holdings; RM:-1Im State land ownership; CU:1Im Family values with global openness; AU:2.5Ih Dominant party; NA:1.5Il Pragmatic nationhood; FP:-1.5Im Diplomacy and deterrence; TE:4.5Ih Technology hub; SC:3.5Ih Restrictions on speech and assembly; TO:4Ih City-state; PV:3.5Im Technocratic rationalism; EV:0.5Il Targeted support; PR:4.5Ih Administration; MO:-1Il Secular multiracial state; PE:3.5Ih Capital-friendly; IC:2.5Dm Community; EH:2.5Im Meritocratic elite; GD:-1Im Constrained competition; HO:2.5Il Development; EN:1.5Im Green planning with growth; CH:1.5Im Managed continuity
+@iran-contemporary|Islamic Republic of Iran (since 1991)|iran|contemporary|1991|9999|Theocratic republic
+A: Clerical authoritarian state with vetted elections, heavy state and military-linked economy and repeated popular protest.
+G: Supreme leader above elected institutions; Guardian Council vets candidates.
+E: State, foundation and Revolutionary Guard holdings with private trade, under sanctions.
+P: Shi'a Islamism, anti-Western independence.
+U: Conditions were changing sharply in 2025 and 2026; the profile describes the system over the period.
+W: E. Abrahamian, A History of Modern Iran; Freedom House, Freedom in the World 2026 (retrieved) https://freedomhouse.org/article/new-report-global-freedom-declined-20th-consecutive-year-2025
+S: EC:-1.5Ih State and foundation economy; RM:-3Ih State hydrocarbons; CU:4.5Dh Religious tradition; AU:4.5Ih Supreme leader; NA:2.5Im National and religious identity; FP:3Ih Regional military involvement; TE:2.5Il Nuclear and missile programmes; SC:5Ih Enforced religious law; TO:3.5Ih Centralised; PV:-2.5Dm Revelation above autonomous reason; EV:-3Im Executions and repression; PR:2Il State and security organs; MO:5Dh Theocratic; PE:-0.5Il Mixed; IC:3.5Dm Community of believers; EH:3Im Clerical and gender hierarchy; GD:-3Ih Vetted elections; HO:0Il Religious frame; EN:2Il Resource strain; CH:3.5Im Preserving the system
+@venezuela-bolivarian|Bolivarian Venezuela under Chávez|venezuela|contemporary|1999|2013|Presidential republic
+A: Elected left-populist government that expanded social programmes and nationalisations while concentrating executive power.
+G: 1999 constitution with participatory mechanisms; weakened checks over time.
+E: Oil-funded social missions, expropriations, price and currency controls.
+P: Bolivarianism, "socialism of the twenty-first century", anti-imperialism.
+U: Assessments of its democracy and social results are sharply divided.
+W: Venezuela country profile (retrieved) https://constitutionnet.org/country/venezuela; J. Corrales and M. Penfold, Dragon in the Tropics
+S: EC:-3Ih Nationalisation and controls; RM:-4Ih State control of oil; CU:-1Il Mixed; AU:3Ih Concentrated presidency; NA:3Dm Sovereignty and anti-imperialism; FP:1Im Alliance building; TE:1Il Limited priority; SC:2Im Pressure on media; TO:2Im Centralisation despite federal form; PV:0Il Mixed; EV:1.5Il Social aims with political discrimination; PR:0.5Il Elections and mobilisation; MO:0.5Il Secular with religious rhetoric; PE:-3.5Dh Anti-neoliberal socialism; IC:3Dm Popular collective; EH:-3Dm Egalitarian aims; GD:0.5Im Elections with uneven field; HO:3Dm Socialist future; EN:2Im Oil dependence; CH:-3Dm Structural change
+@new-zealand-contemporary|New Zealand (since 1991)|new-zealand|contemporary|1991|9999|Parliamentary democracy
+A: Open-market parliamentary democracy with proportional representation and a welfare state.
+G: Unicameral parliament, proportional voting from 1996, constitutional monarchy.
+E: Deregulated trading economy with public health and schooling.
+P: Liberal democracy, biculturalism and environmental concern.
+U: Treaty of Waitangi questions remain politically contested.
+W: Te Ara, the Encyclopedia of New Zealand; Freedom House, Freedom in the World 2026
+S: EC:1.5Ih Open market with welfare; RM:1Il Market allocation with resource law; CU:-2.5Im Liberal social reform; AU:-2.5Ih Parliamentary accountability; NA:0Il Civic bicultural; FP:-2.5Im Restraint, nuclear-free; TE:2.5Il Moderate; SC:-2Im Liberties; TO:2Il Unitary; PV:3Il Evidence-based; EV:3Dm Rights and welfare; PR:4.5Ih Parliament; MO:-2.5Im Secular; PE:2Ih Capitalist; IC:-0.5Il Individual and community; EH:-2.5Im Broadly egalitarian; GD:5Ih Full democracy; HO:2Il Gradual; EN:-1Im Conservation; CH:-0.5Il Incremental
+

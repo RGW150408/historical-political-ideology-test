@@ -1,3 +1,4 @@
+import { closestCountries, countriesByEra } from './countries.js';
 import { periods } from '../data/domains.js';
 import { ideologies } from '../data/ideologies.js';
 import { computeDomainScores, findClosest, canMatch } from './matching.js';
@@ -142,7 +143,7 @@ export function showResults() {
     top: enough ? findClosest(scores, candidates, 5) : [],
     eras: enough ? eraMatches(scores, candidates, periods, method) : [],
     people: closestPeople(scores, 5),
-    thinkers: enough ? eraThinkers(scores, periods) : []
+    countries: closestCountries(scores, 5), countryEras: enough ? countriesByEra(scores, periods) : [], thinkers: enough ? eraThinkers(scores, periods) : []
   });
   window.scrollTo({top:0, behavior:'smooth'});
 }

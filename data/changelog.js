@@ -3,6 +3,8 @@
 export const CHANGELOG = [
   { version: 'v0.5.1', status: 'In development, not yet released', sections: {
     'Age of Empires (1871–1914)': ['A new era between the Age of Revolutions and the First World War, in both Explore pages, the “Your values” card and Historical Placement.', '14 ideologies and 34 people added, and existing entries linked to the era where there is a specific reason.', 'Timeline names open the ideology or person’s profile.'],
+    'Historical countries': ['New “Closest Historical Countries” results on the “Your values” card and in their own section: the five closest states, and the closest in each era.', '86 state-and-period profiles, at least ten in every era, each with all 20 domains, reasons and sources. Most were not checked against their sources while being drafted.'],
+    'Downloadable images': ['Separate PNG images for ideologies, historical placement, philosophers and politicians, and historical countries, as well as the whole card.'],
     'Results page': ['Now in five parts: Your Values, How Your Values Were Formed, Overall Closest Ideologies, Historical Placement, and Closest Philosophers and Politicians.', 'The “Domain Tendencies” section is removed. The same 20 results appear, with their labels, under How Your Values Were Formed. Numbers can still be seen in Compare with Your Results.'],
     'Questions': ['All 160 original questions now count towards a score. 26 were rewritten.', 'You can answer “Don’t know”. It counts towards progress and is left out of your scores.'],
     'Scoring': ['A domain needs at least half of its questions answered to be scored.', 'Answer and question weights remain equal.'],

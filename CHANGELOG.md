@@ -4,6 +4,11 @@
 
 In short: a restructured results page, a "Your values" card, 39 new ideologies, 124 philosophers and politicians with biographies, an eighth era (Age of Empires), a thinker for every era, "Don't know", and all original questions scored. Sections below follow the order of development, so later ones supersede earlier ones.
 
+### Historical countries and images
+- "Closest Historical Countries": 86 state-and-period profiles (at least ten per era) with their own data and matching, a card block, a results section and a profile page for each.
+- PNG images for ideologies, historical placement, philosophers and politicians, and historical countries. The card image now includes countries.
+- Ideology, era and philosopher matching are unchanged.
+
 ### Added
 - A permanent id for each of the 180 ideologies, kept separate from its name.
 - A version stamp on saved sessions. Sessions saved by v0.5.0, which have no stamp, still load.

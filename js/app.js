@@ -6,6 +6,7 @@ import {
   openCompare, closeCompare, addCompare, removeCompare, setCompare, ideologyDetailHTML
 } from './explore.js';
 import { openPeople, closePeople, renderPeople, closePerson, personDetailHTML } from './peopleView.js';
+import { countryDetailHTML } from './countriesView.js';
 import { openValues, closeValues, showValue } from './valuesView.js';
 import { openChangelog, closeChangelog } from './changelogView.js';
 
@@ -38,15 +39,17 @@ on('changelogBtn', 'click', () => openChangelog());
 on('closeChangelogBtn', 'click', () => closeChangelog());
 /* A click on the dimmed backdrop (the dialog element itself) closes it. */
 on('changelog', 'click', e => { if (e.target.id === 'changelog') closeChangelog(); });
-/* Profiles opened from the results timeline appear over it, so results are not lost. */
-on('periodResults', 'click', e => {
+/* Profiles opened from the results timeline or country list appear over them, so results are not lost. */
+const openProfile = e => {
   const link = e.target.closest('button.era-link');
   if (!link) return;
   const dialog = document.getElementById('profile');
-  dialog.innerHTML = (link.dataset.kind === 'person' ? personDetailHTML : ideologyDetailHTML)(link.dataset.id);
+  dialog.innerHTML = ({ person: personDetailHTML, ideology: ideologyDetailHTML, country: countryDetailHTML })[link.dataset.kind](link.dataset.id);
   dialog.showModal();
   dialog.scrollTop = 0;
-});
+};
+on('periodResults', 'click', openProfile);
+on('countryMatches', 'click', openProfile);
 on('profile', 'click', e => {
   if (e.target.id === 'profile' || e.target.closest('[data-action="close-detail"]')) e.currentTarget.close();
 });

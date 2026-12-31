@@ -131,6 +131,7 @@
       <button type="button" data-target="topTitle">Ideologies</button>
       <button type="button" data-target="eraTitle">History</button>
       <button type="button" data-target="peopleTitle">People</button>
+      <button type="button" data-target="countryTitle">Countries</button>
     </nav>
     <section id="valuesCard" class="values-card" aria-label="Your values"></section>
     <div class="results-actions">
@@ -142,11 +143,19 @@
     <section id="valueBreakdown" class="value-breakdown" aria-label="How your values were formed"></section>
     <h3 class="section-title" id="topTitle">Overall Closest Ideologies</h3>
     <div class="top-matches" id="topMatches"></div>
+    <div class="section-download"><button type="button" class="btn-secondary" id="downloadIdeologiesBtn">Download ideologies image</button></div>
     <h3 class="section-title" id="eraTitle">Historical Placement</h3>
     <p class="subtle-note">The closest ideology and the closest philosopher or political thinker in each historical period, based on your full answer pattern. Each can appear at most twice. Select a name to read its profile.</p>
     <div id="periodResults" class="timeline"></div>
+    <div class="section-download"><button type="button" class="btn-secondary" id="downloadPlacementBtn">Download historical placement image</button></div>
     <h3 class="section-title" id="peopleTitle">Closest Philosophers and Politicians</h3>
     <div id="peopleMatches"></div>
+    <div class="section-download"><button type="button" class="btn-secondary" id="downloadPeopleBtn">Download philosophers and politicians image</button></div>
+    <h3 class="section-title" id="countryTitle">Closest Historical Countries</h3>
+    <p class="subtle-note">States whose institutions and policies in one period sit closest to your 20 results. Each has its own profile.</p>
+    <div id="countryMatches"></div>
+    <div class="section-download"><button type="button" class="btn-secondary" id="downloadCountriesBtn">Download historical countries image</button></div>
+    <p class="subtle-note" id="sectionStatus" role="status"></p>
     <p class="subtle-note" id="resultsLength"></p>
     <button class="restart" id="compareResultsBtn">Compare with your results</button>
     <button class="restart" id="restartBtn">Take Test Again</button>
