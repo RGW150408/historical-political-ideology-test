@@ -10,12 +10,12 @@
 <div class="container">
   <header>
     <h1>Historical Political Ideology Test</h1>
-    <p>40 to 320 questions · 20 domains · 205 ideologies · 7 historical eras</p>
+    <p>40 to 320 questions · 20 domains · 219 ideologies · 8 historical eras</p>
     <button type="button" class="btn-secondary changelog-button" id="changelogBtn" aria-haspopup="dialog">View Changelog</button>
   </header>
 
   <div id="intro" class="card intro-card">
-    <p>This test maps your political instincts across twenty domains of theory and practice. After you finish, your answers are compared against 205 ideologies and against historical and political figures, and placed in the context of seven historical periods from the Enlightenment to the present.</p>
+    <p>This test maps your political instincts across twenty domains of theory and practice. After you finish, your answers are compared against 219 ideologies and against historical and political figures, and placed in the context of eight historical periods from the Enlightenment to the present.</p>
     <p style="font-size:0.85rem; margin-bottom:1.75rem;">There are no right or wrong answers. Answer according to your actual beliefs.</p>
     <fieldset class="length-options">
       <legend>Choose a test length</legend>
@@ -143,7 +143,7 @@
     <h3 class="section-title" id="topTitle">Overall Closest Ideologies</h3>
     <div class="top-matches" id="topMatches"></div>
     <h3 class="section-title" id="eraTitle">Historical Placement</h3>
-    <p class="subtle-note">Closest matches in each major historical period, based on your full answer pattern.</p>
+    <p class="subtle-note">The closest ideology and the closest philosopher or political thinker in each historical period, based on your full answer pattern. Each can appear at most twice. Select a name to read its profile.</p>
     <div id="periodResults" class="timeline"></div>
     <h3 class="section-title" id="peopleTitle">Closest Philosophers and Politicians</h3>
     <div id="peopleMatches"></div>
@@ -160,6 +160,8 @@
   </div>
   <div id="changelogBody"></div>
 </dialog>
+
+<dialog id="profile" aria-label="Profile"></dialog>
 
 <script type="module" src="js/app.js"></script>
 </body>

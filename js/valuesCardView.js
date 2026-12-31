@@ -11,6 +11,7 @@ export function splitEra(label) {
 
 /* Short era names for the card's timeline. */
 const SHORT = { 'The Enlightenment': 'Enlightenment', 'Industrial Revolution': 'Industry', 'Age of Revolutions': 'Revolutions',
+  'Age of Empires': 'Empires',
   'World War I & Interwar Period': 'Interwar', 'World War II': 'WWII', 'Cold War': 'Cold War', 'Contemporary Age': 'Today' };
 
 /* A small track showing where one domain score sits, low to high. */
@@ -25,7 +26,9 @@ export function valuesCardHTML({ values, eras }, scores, people) {
     <div class="marks">${VALUES.find(c => c.id === v.categoryId).domains.map(d => marker(d, scores[d])).join('')}</div></div>`;
   const era = e => {
     const { name, years } = splitEra(e.era);
-    return `<li><span class="era-when">${escapeHTML(years)}</span><span class="era-what"><strong>${escapeHTML(e.ideology)}</strong> <small>${escapeHTML(SHORT[name] ?? name)}</small></span></li>`;
+    const line = (label, value) => `<span class="era-line"><em>${label}</em><span>${value}</span></span>`;
+    return `<li><span class="era-when">${escapeHTML(years)}<small>${escapeHTML(SHORT[name] ?? name)}</small></span><span class="era-what">${
+      line('Ideology', `<strong>${escapeHTML(e.ideology)}</strong>`)}${line('Thinker', escapeHTML(e.thinker ?? 'No eligible match'))}</span></li>`;
   };
   const person = p => `<li><div class="vp-line"><span class="vp-name">${escapeHTML(p.name)}</span><span class="vp-score">${p.similarity}%</span></div>
     <span class="sim-bar" aria-hidden="true"><i style="width:${p.similarity}%"></i></span><span class="vp-why">${escapeHTML(p.short)}</span></li>`;

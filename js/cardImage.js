@@ -56,15 +56,15 @@ function layout(ctx, { card, scores, matches }, paint) {
     heading('Across history');
     card.eras.forEach((e, i) => {
       const { name, years } = splitEra(e.era);
-      if (paint) {
-        ctx.fillStyle = LINE; if (i < card.eras.length - 1) ctx.fillRect(PAD + 7, y + 18, 3, 72);
-        ctx.fillStyle = ACCENT; ctx.beginPath(); ctx.arc(PAD + 8.5, y + 18, 8, 0, 2 * Math.PI); ctx.fill();
-      }
       const top = y;
       text(`${years} · ${name}`, PAD + 36, 21, MUTED);
       y += 28;
-      const height = text(e.ideology, PAD + 36, 28, INK, 600);
-      y = Math.max(top + 72, y + height + 8);
+      y += text(e.ideology, PAD + 36, 28, INK, 600);
+      y += text(`Thinker: ${e.thinker ?? 'No eligible match'}`, PAD + 36, 24, INK) + 14;
+      if (paint) {
+        ctx.fillStyle = LINE; if (i < card.eras.length - 1) ctx.fillRect(PAD + 7, top + 18, 3, y - top);
+        ctx.fillStyle = ACCENT; ctx.beginPath(); ctx.arc(PAD + 8.5, top + 18, 8, 0, 2 * Math.PI); ctx.fill();
+      }
     });
     y += 8;
   }

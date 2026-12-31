@@ -3,7 +3,7 @@
 import { DOMAINS } from '../data/domains.js';
 import { escapeHTML } from './app.js';
 import { MIN_DOMAINS } from './matching.js';
-import { eraNote } from './eras.js';
+import { eraNote, thinkerNote } from './eras.js';
 import { estimatedCount } from './people.js';
 import { eraNames } from './peopleView.js';
 import { resolveValuesCard } from './valuesCard.js';
@@ -17,8 +17,8 @@ let shown = null;   // what is on screen, for copy and download
 
 export const meterHTML = percent => `<span class="sim-bar" aria-hidden="true"><i style="width:${percent}%"></i></span>`;
 
-export function renderResults({ scores, versionLine, enough, top, eras, people }) {
-  const card = resolveValuesCard(scores, eras);
+export function renderResults({ scores, versionLine, enough, top, eras, people, thinkers }) {
+  const card = resolveValuesCard(scores, eras, thinkers);
   const matches = people.map(p => {
     const comparison = compareProfile(scores, p);
     return { ...p, similarity: similarity(p.dist), comparison, short: shortReason(comparison) };
@@ -34,14 +34,23 @@ export function renderResults({ scores, versionLine, enough, top, eras, people }
     ? top.map((m, i) => `<div class="match-row"><span class="name">${i + 1}. ${escapeHTML(m.name)}</span>${meterHTML(similarity(m.dist))}<span class="dist">distance ${m.dist.toFixed(2)}</span></div>`).join('')
     : `<p class="subtle-note">No matches are shown: only ${Object.keys(scores).length} of ${DOMAINS.length} domains had enough answers, and matching needs at least ${MIN_DOMAINS}.</p>`;
 
+  const thinkerFor = new Map(thinkers.map(t => [t.period.key, t]));
+  const half = (label, kind, match, body, note) => `<div class="era-half">
+      <span class="era-label">${label}</span>
+      ${match ? `<button type="button" class="era-link" data-kind="${kind}" data-id="${escapeHTML(match.id)}" aria-haspopup="dialog">${escapeHTML(match.name)}</button>` : '<div class="ideology-name">No eligible match</div>'}
+      ${body}
+      ${note ? `<p class="era-note">${escapeHTML(note)}</p>` : ''}
+    </div>`;
   byId('periodResults').innerHTML = eras.filter(r => r.match).map(result => {
     const { period, match } = result;
-    const note = eraNote(result);
-    return `<div class="period-card">
+    const thinker = thinkerFor.get(period.key);
+    const person = thinker?.match;
+    return `<div class="period-card" data-era="${period.key}">
         <h3>${escapeHTML(period.name)}</h3>
-        <div class="ideology-name">${escapeHTML(match.name)}</div>
-        <div class="justification">${escapeHTML(match.desc)}</div>
-        ${note ? `<p class="era-note">${escapeHTML(note)}</p>` : ''}
+        <div class="era-pair">
+          ${half('Closest ideology', 'ideology', match, `<div class="justification">${escapeHTML(match.desc)}</div>`, eraNote(result))}
+          ${half('Closest thinker', 'person', person, person ? `<div class="justification"><strong>${similarity(person.dist)}% similar.</strong> ${escapeHTML(person.desc)}</div>` : '', thinker ? thinkerNote(thinker) : '')}
+        </div>
       </div>`;
   }).join('');
 

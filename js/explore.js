@@ -4,6 +4,7 @@ import { HISTORY } from '../data/history.js';
 import { escapeHTML } from './app.js';
 import { IDEOLOGY_NOTES } from '../data/profile-notes.js';
 import { noteHTML, sourceList } from './profileView.js';
+import { EMPIRES_NOTES } from '../data/era-notes.js';
 
 /* ============================================================
    EXPLORE IDEOLOGIES
@@ -11,12 +12,8 @@ import { noteHTML, sourceList } from './profileView.js';
    Missing profile values remain unscored; this feature does not infer them.
    ============================================================ */
 
-/* No period assigned, or emerged in the 1871–1914 gap between periods. */
-export function isOther(ideo){
-  if (ideo.reference) return false;
-  const y = HISTORY[ideo.id].emergenceYear;
-  return !ideo.eras.length || (y > 1871 && y < 1914);
-}
+/* No period assigned. */
+export const isOther = ideo => !ideo.reference && !ideo.eras.length;
 
 export function precursorPeriods(ideo){
   const x = HISTORY[ideo.id];
@@ -67,7 +64,7 @@ export function renderIdeologyBrowser() {
     other.className = "era-tab" + (selectedEra === "other" ? " active" : "");
     other.textContent = OTHER_LABEL;
     other.addEventListener("click", () => { selectedEra = "other"; renderIdeologyBrowser(); });
-    tabs.appendChild(other);
+    if (ideologies.some(isOther)) tabs.appendChild(other);
   } else {
     tabs.innerHTML = '<span class="subtle-note">Alphabetical listing · A–Z</span>';
   }
@@ -79,10 +76,6 @@ export function renderIdeologyBrowser() {
   });
   items.sort((a,b) => a.name.localeCompare(b.name));
   document.getElementById("exploreCount").textContent = `${items.length} of ${ideologies.length} ideologies shown`;
-
-  if (mode === "era" && selectedEra === "other") {
-    document.getElementById("exploreCount").textContent += " · Mostly movements that emerged between 1871 and 1914, a span the seven periods do not cover. Many also belong to later periods.";
-  }
 
   const list = document.getElementById("ideologyList");
   list.innerHTML = "";
@@ -111,10 +104,19 @@ export function renderIdeologyBrowser() {
 }
 
 export function showIdeologyDetail(id) {
-  const ideo = ideologies.find(item => item.id === id);
-  if (!ideo) return;
+  const html = ideologyDetailHTML(id);
+  if (!html) return;
   selectedIdeologyId = id;
   const panel = document.getElementById("ideologyDetail");
+  panel.innerHTML = html;
+  panel.classList.remove("hidden");
+  panel.scrollIntoView({behavior:"smooth", block:"start"});
+}
+
+/* One ideology's page, used in Explore and from the results timeline. */
+export function ideologyDetailHTML(id) {
+  const ideo = ideologies.find(item => item.id === id);
+  if (!ideo) return "";
   const eraNames = (ideo.eras || []).map(key => periods.find(p => p.key === key)?.name || key);
   const profile = ideo.profile || {};
   let domainHTML = "";
@@ -135,7 +137,7 @@ export function showIdeologyDetail(id) {
     </div>`;
   });
   const research = IDEOLOGY_NOTES[ideo.id];
-  panel.innerHTML = `
+  return `
     <div class="detail-head">
       <h3>${escapeHTML(ideo.name)}</h3>
       <button class="btn-secondary detail-close" data-action="close-detail">Close</button>
@@ -145,6 +147,7 @@ export function showIdeologyDetail(id) {
       ${historyHTML(ideo)}
       <h5>Relevant historical periods</h5>
       <ul class="period-list">${[...eraNames, ...(isOther(ideo) ? [OTHER_LABEL] : [])].map(n => `<li>${escapeHTML(n)}</li>`).join("")}</ul>
+      ${EMPIRES_NOTES.ideologies[id] ? `<p class="subtle-note"><strong>Why the Age of Empires:</strong> ${escapeHTML(EMPIRES_NOTES.ideologies[id])}</p>` : ""}
     </section>
     <section class="info-card">
       <h4>Ideology Description</h4>
@@ -156,8 +159,6 @@ export function showIdeologyDetail(id) {
       <div class="domain-profile-list">${domainHTML}</div>
       ${research ? `<h5>Sources</h5>${sourceList(research.sources)}` : ""}
     </section>`;
-  panel.classList.remove("hidden");
-  panel.scrollIntoView({behavior:"smooth", block:"start"});
 }
 
 export function closeIdeologyDetail() {
@@ -174,7 +175,6 @@ export function historyHTML(ideo) {
   return stage("Intellectual origins", x.origins) + stage("↓ Formal emergence", x.emergence) +
     stage("↓ Development and popularisation", x.development) +
     (early.length ? `<p class="subtle-note">Roots only, not yet an established ideology: ${early.map(escapeHTML).join(" · ")}</p>` : "") +
-    (x.emergenceYear > 1871 && x.emergenceYear < 1914 ? `<p class="subtle-note">It emerged between 1871 and 1914, which none of the seven periods covers, so it is also listed under ${OTHER_LABEL}.</p>` : "") +
     (x.note ? `<p class="subtle-note"><strong>Uncertainty:</strong> ${escapeHTML(x.note)}</p>` : "") +
     (x.source ? `<p class="subtle-note">Further reading: <a style="color:var(--accent)" href="${x.source[1]}" target="_blank" rel="noopener">${escapeHTML(x.source[0])}</a></p>`
               : '<p class="subtle-note">Approximate summary; not individually source-checked.</p>');

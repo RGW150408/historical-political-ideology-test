@@ -4,6 +4,7 @@ import { people, isMatchable, estimatedCount, MIN_PERSON_DOMAINS } from './peopl
 import { escapeHTML } from './app.js';
 import { domainRows, sourceList } from './profileView.js';
 import { BIOGRAPHIES } from '../data/biographies.js';
+import { EMPIRES_NOTES } from '../data/era-notes.js';
 
 const BIO_HEADINGS = ['Background', 'Main ideas', 'Works and contributions', 'Political life and influence', 'How their views developed', 'Behind the scores'];
 
@@ -53,10 +54,17 @@ export function renderPeople() {
 }
 
 export function showPerson(id) {
-  const p = people.find(x => x.id === id);
   const panel = byId('personDetail');
+  panel.innerHTML = personDetailHTML(id);
+  panel.classList.remove('hidden');
+  panel.scrollIntoView({ block: 'start' });
+}
+
+/* One person's page, used in Explore and from the results timeline. */
+export function personDetailHTML(id) {
+  const p = people.find(x => x.id === id);
   const count = Object.keys(p.profile).length;
-  panel.innerHTML = `
+  return `
     <div class="detail-head">
       <h3>${escapeHTML(p.name)}</h3>
       <button class="btn-secondary detail-close" data-action="close-detail">Close</button>
@@ -64,9 +72,10 @@ export function showPerson(id) {
     <section class="info-card">
       <p class="detail-desc">${escapeHTML(p.desc)}</p>
       ${(BIOGRAPHIES[p.id] ?? []).map((text, i) => `<h5>${BIO_HEADINGS[i]}</h5><p class="bio-text">${escapeHTML(text)}</p>`).join('')}
-      <p class="subtle-note">${escapeHTML(p.roles.join(', '))} · Period assessed: ${escapeHTML(p.period)}</p>
+      <p class="subtle-note">${escapeHTML(p.roles.join(', '))}${p.lived ? ` · Lived: ${escapeHTML(p.lived)} · Main period of influence: ${escapeHTML(p.influence)}` : ''} · Period assessed: ${escapeHTML(p.period)}</p>
       <h5>Historical periods</h5>
       <ul class="period-list">${eraNames(p).map(n => `<li>${escapeHTML(n)}</li>`).join('')}</ul>
+      ${EMPIRES_NOTES.people[id] ? `<p class="subtle-note"><strong>Why the Age of Empires:</strong> ${escapeHTML(EMPIRES_NOTES.people[id])}</p>` : ''}
       <h5>Sources</h5>
       ${sourceList(p.sources)}
     </section>
@@ -76,8 +85,6 @@ export function showPerson(id) {
       Every number is a judgement, and these profiles are awaiting review.</p>
       <div class="domain-profile-list">${domainRows(DOMAINS, p.profile, p.notes, { DOMAIN_SCALE_LABELS, scaleLabel, formatScore })}</div>
     </section>`;
-  panel.classList.remove('hidden');
-  panel.scrollIntoView({ block: 'start' });
 }
 
 export function closePerson() {

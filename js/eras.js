@@ -1,6 +1,7 @@
 /* Which ideology each historical era shows. No page code, so that the
    validation script can use it too. */
 import { findClosest } from './matching.js';
+import { people, isMatchable, closestPeople } from './people.js';
 
 export const ERA_CAP = 2;
 
@@ -82,4 +83,37 @@ export function eraNote({ replaced, overCap }) {
   const list = names.length === 1 ? names[0] : `${names.slice(0, -1).join(', ')} and ${names.at(-1)}`;
   const verb = names.length === 1 ? 'is at least as close a match here but already appears' : 'are at least as close matches here but already appear';
   return `Shown instead of ${list}, which ${verb} twice in other eras. Each ideology is shown at most twice, in the combination that stays closest to your answers overall.`;
+}
+
+/* Only people classed as philosophers or political thinkers ("proposed") with
+   enough of their own domain scores take part. A person's profile is never
+   filled in from an ideology's. */
+export const isEraThinker = p => p.philosopher === 'proposed' && isMatchable(p);
+
+/* One thinker per period, chosen by the same whole-timeline rule as ideologies
+   and counted separately from them. The cap here is absolute: where an era has
+   no one left, it shows no thinker rather than someone a third time.
+     match     the thinker shown, or null;
+     closest   the closest eligible thinker, ignoring the cap;
+     replaced  closer thinkers passed over because of the cap. */
+export function eraThinkers(scores, periods, list = people) {
+  const ranked = periods.map(period =>
+    closestPeople(scores, list.length, list.filter(p => isEraThinker(p) && p.eras.includes(period.key))));
+  const empty = { dist: 1e6 };   // far beyond any real distance, so used only when forced
+  const { picks } = selectWithCap(ranked.map((r, i) => [...r, { ...empty, id: `~none-${i}` }]), ERA_CAP);
+  return periods.map((period, i) => {
+    const match = picks[i].id.startsWith('~none-') ? null : picks[i];
+    const at = match ? ranked[i].findIndex(p => p.id === match.id) : ranked[i].length;
+    return { period, match, closest: ranked[i][0] ?? null, replaced: ranked[i].slice(0, at) };
+  });
+}
+
+/* The sentence shown under a thinker that the cap affected, or "". */
+export function thinkerNote({ match, replaced }) {
+  if (!replaced.length) return '';
+  if (!match) return 'No thinker is shown: everyone eligible for this era already appears twice elsewhere.';
+  const names = replaced.map(p => p.name);
+  const list = names.length === 1 ? names[0] : `${names.slice(0, -1).join(', ')} and ${names.at(-1)}`;
+  const verb = names.length === 1 ? 'is at least as close a match here but already appears' : 'are at least as close matches here but already appear';
+  return `Shown instead of ${list}, who ${verb} twice in other eras. Each thinker is shown at most twice.`;
 }
