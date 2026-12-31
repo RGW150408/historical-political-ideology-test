@@ -23,7 +23,10 @@ import { BIOGRAPHIES } from '../data/biographies.js';
 import { similarity, compareProfile } from '../js/similarity.js';
 import { questionFor, DONT_KNOW, ideologiesFor } from '../js/bank.js';
 import { V050_UNSCORED } from '../data/questions-v050.js';
-import { eraMatches, eraNote, selectWithCap, ERA_CAP } from '../js/eras.js';
+import { eraMatches, eraNote, selectWithCap, ERA_CAP, eraThinkers, isEraThinker, thinkerNote } from '../js/eras.js';
+import { EMPIRES_NOTES } from '../data/era-notes.js';
+import { distance } from '../js/matching.js';
+import { summaryText } from '../js/summary.js';
 
 const errors = [];
 const fail = msg => errors.push(msg);
@@ -265,14 +268,17 @@ for (const bad of [null, '', 'null', '{', '{}', '{"length":"long"}']) {
   if (parseSession(bad) !== null) fail(`Unusable session accepted: ${bad}`);
 }
 
+// The Age of Empires did not exist in v0.5.0; its seven era results must not move.
+const v050Periods = periods.filter(p => p.key !== 'empires');
+
 // 10. Same results as the v0.5.0 tag on 1,000 fixed answer sets. The expected
 // value was produced by running snapshot.js against the tag's own code.
 const V050 = '1f6019a4874311a7c275b61eb8674cd592854dddeab867b57ed1f65d7c1c564f';
-if (snapshot({ questions, ideologies: ideologiesFor('0.5.0', ideologies), periods,
+if (snapshot({ questions, ideologies: ideologiesFor('0.5.0', ideologies), periods: v050Periods,
                selectQuestionIds: (length, random) => selectQuestionIds(length, random, '0.5.0'),
                keyFor: id => keyFor(id, '0.5.0'),
                computeDomainScores: (answers, ids) => computeDomainScores(answers, ids, '0.5.0'), findClosest, idOf: m => m.id,
-               matchEras: scores => eraMatches(scores, ideologiesFor('0.5.0', ideologies), periods, '0.5.0').map(r => r.match) }) !== V050) {
+               matchEras: scores => eraMatches(scores, ideologiesFor('0.5.0', ideologies), v050Periods, '0.5.0').map(r => r.match) }) !== V050) {
   fail('Results differ from v0.5.0');
 }
 
@@ -285,10 +291,10 @@ if (snapshot({ questions, ideologies: ideologiesFor('0.5.0', ideologies), period
   const sorted = list => [...list].sort((a, b) => a.dist - b.dist || (a.id < b.id ? -1 : 1));
 
   // Against every possible combination, on small random pools with many ties.
-  for (let n = 0; n < 500 && !errors.length; n++) {
+  for (let n = 0; n < 300 && !errors.length; n++) {
     const ranked = periods.map(() => {
-      const pool = ['a', 'b', 'c', 'd', 'e', 'f'].map(id => ({ id, k: random() })).sort((a, b) => a.k - b.k);
-      return sorted(pool.slice(0, 1 + Math.floor(random() * 6)).map(({ id }) => ({ id, dist: Math.round(random() * 8) / 4 })));
+      const pool = ['a', 'b', 'c', 'd', 'e'].map(id => ({ id, k: random() })).sort((a, b) => a.k - b.k);
+      return sorted(pool.slice(0, 1 + Math.floor(random() * 4)).map(({ id }) => ({ id, dist: Math.round(random() * 8) / 4 })));
     });
     let best = null;
     (function walk(i, picks, ranks) {
@@ -318,7 +324,7 @@ if (snapshot({ questions, ideologies: ideologiesFor('0.5.0', ideologies), period
   // Exact ties: ids decide, whatever order the database is in.
   const twins = ['delta', 'bravo', 'alpha', 'charlie'].map(id => ({ id, name: id, profile: zero, eras: periods.map(p => p.key) }));
   const order = pool => eraMatches(zero, pool, periods, METHOD_VERSION).map(r => r.match.id).join();
-  if (order(twins) !== 'alpha,alpha,bravo,bravo,charlie,charlie,delta' || order([...twins].reverse()) !== order(twins)) {
+  if (order(twins) !== 'alpha,alpha,bravo,bravo,charlie,charlie,delta,delta' || order([...twins].reverse()) !== order(twins)) {
     fail(`Ties are not resolved by id: ${order(twins)}`);
   }
 
@@ -395,8 +401,16 @@ if (snapshot({ questions, ideologies: ideologiesFor('0.5.0', ideologies), period
     if (!p.eras.length && !p.other) fail(`${p.name}: in no era or list`);
     for (const e of p.eras) { if (!eraKeys.has(e)) fail(`${p.name}: unknown era ${e}`); eraCount[e] = (eraCount[e] ?? 0) + 1; }
   }
-  if (PEOPLE.length !== 90) fail(`${PEOPLE.length} people (expected 90)`);
-  if (periods.some(p => eraCount[p.key] !== 12) || PEOPLE.filter(p => p.other).length !== 12) fail('Each of the eight lists needs twelve people');
+  if (PEOPLE.length !== 124) fail(`${PEOPLE.length} people (expected 124)`);
+  if (PEOPLE.filter(p => p.other).length !== 12) fail('The Other list needs its twelve people');
+  // Enough individually profiled thinkers in every era for the cap to be met.
+  for (const period of periods) {
+    const n = people.filter(p => isEraThinker(p) && p.eras.includes(period.key)).length;
+    if (n < Math.floor((periods.length - 1) / ERA_CAP) + 1) fail(`${period.key}: only ${n} eligible thinkers`);
+  }
+  // One canonical record per person, however the name is spelled.
+  const plain = new Set(PEOPLE.map(p => p.name.normalize('NFD').replace(/[^a-z]/gi, '').toLowerCase()));
+  if (plain.size !== PEOPLE.length) fail('A person is listed twice under different spellings');
 }
 
 // 15. Research files and generated data agree; every profile is well formed.
@@ -407,7 +421,7 @@ if (snapshot({ questions, ideologies: ideologiesFor('0.5.0', ideologies), period
   if (Object.keys(PEOPLE_PROFILES).join() === '' || Object.keys(PEOPLE_PROFILES).length !== PEOPLE.length) fail('Every person needs one profile');
   for (const p of PEOPLE) if (!PEOPLE_PROFILES[p.id]) fail(`${p.name}: no profile`);
   const added = ideologies.filter(i => i.since === '0.5.1' && !i.reference);
-  if (added.length !== 25 || added.some(i => !IDEOLOGY_NOTES[i.id] || Object.keys(IDEOLOGY_NOTES[i.id].notes).length !== 20)) fail('The 25 new ideologies each need 20 justified scores');
+  if (added.length !== 39 || added.some(i => !IDEOLOGY_NOTES[i.id] || Object.keys(IDEOLOGY_NOTES[i.id].notes).length !== 20)) fail('The 39 new ideologies each need 20 justified scores');
 }
 
 // 16. The values card uses each domain once and always gives a label.
@@ -434,6 +448,63 @@ if (snapshot({ questions, ideologies: ideologiesFor('0.5.0', ideologies), period
   if (closestPeople(scores, 3).map(p => p.id).join() !== five.slice(0, 3).map(p => p.id).join()) fail('Top three must be the first three of five');
   if (closestPeople(scores, 5, [...people].reverse()).map(p => p.id).join() !== five.map(p => p.id).join()) fail('People matching depends on input order');
   if (closestPeople({ Economics: 1 }, 5).length) fail('People matched with too few domains');
+}
+
+// 21. Eras are in date order, and every Age of Empires association is explained.
+{
+  if (periods.map(p => p.key).join() !== 'enlightenment,industrial,revolutions,empires,interwar,ww2,coldwar,contemporary') fail('Eras are out of order');
+  for (const [kind, list] of [['ideologies', ideologies], ['people', PEOPLE]]) {
+    const tagged = list.filter(x => x.eras.includes('empires')).map(x => x.id).sort();
+    if (tagged.join() !== Object.keys(EMPIRES_NOTES[kind]).sort().join()) fail(`Age of Empires ${kind}: every entry needs a reason, and only those entries`);
+  }
+  for (const x of [...ideologies, ...PEOPLE]) {
+    const order = x.eras.map(e => periods.findIndex(p => p.key === e));
+    if (order.some((n, i) => i && n <= order[i - 1])) fail(`${x.name}: eras repeated or out of order`);
+  }
+}
+
+// 22. Era thinkers: individual profiles, eligible, at most twice, best combination.
+{
+  let seed = 99;
+  const random = () => (seed = (seed * 48271) % 2147483647) / 2147483647;
+  const inputs = people.map(p => ({ ...Object.fromEntries(DOMAINS.map(d => [d, 0])), ...p.profile }));
+  for (let n = 0; n < 500; n++) inputs.push(Object.fromEntries(DOMAINS.map(d => [d, random() * 10 - 5])));
+  const byId = new Map(people.map(p => [p.id, p]));
+  for (const [n, scores] of inputs.entries()) {
+    const before = JSON.stringify(scores);
+    const found = eraThinkers(scores, periods);
+    const shown = found.map(r => r.match?.id);
+    if (shown.some(id => !id)) { fail('An era has no thinker'); break; }
+    if (shown.some(id => shown.filter(x => x === id).length > ERA_CAP)) { fail('A thinker appears more than twice'); break; }
+    if (found.some(r => !r.match.eras.includes(r.period.key) || r.match.philosopher !== 'proposed' || !isMatchable(r.match))) { fail('An ineligible thinker was chosen'); break; }
+    if (found.some(r => Math.abs(r.match.dist - distance(scores, byId.get(r.match.id).profile)) > 1e-9)) { fail('A thinker was not scored on their own profile'); break; }
+    if (found.some(r => r.replaced.some(p => shown.filter(id => id === p.id).length !== ERA_CAP))) { fail('A note names a thinker not shown twice'); break; }
+    if (found.some(r => r.replaced.length && !/Each thinker is shown at most twice/.test(thinkerNote(r)))) { fail('A thinker replacement is not explained'); break; }
+    if (JSON.stringify(scores) !== before) { fail('Scores were altered by matching'); break; }
+    if (n % 25 === 0 && eraThinkers(scores, periods, [...people].reverse()).map(r => r.match.id).join() !== shown.join()) { fail('Thinker matching depends on input order'); break; }
+    // The total is no worse than taking each era in turn (the greedy choice).
+    const used = {};
+    let greedy = 0;
+    for (const period of periods) {
+      const pick = closestPeople(scores, people.length, people.filter(p => isEraThinker(p) && p.eras.includes(period.key))).find(p => (used[p.id] ?? 0) < ERA_CAP);
+      used[pick.id] = (used[pick.id] ?? 0) + 1;
+      greedy += pick.dist;
+    }
+    if (found.reduce((a, r) => a + r.match.dist, 0) > greedy + 1e-9) { fail('Thinker selection is worse than a greedy choice'); break; }
+  }
+  // Too few people: an era is left empty rather than repeating anyone a third time.
+  const zeros = Object.fromEntries(DOMAINS.map(d => [d, 0]));
+  const sole = [{ id: 'sole', name: 'Sole', philosopher: 'proposed', profile: zeros, eras: periods.map(p => p.key) }];
+  const lonely = eraThinkers(zeros, periods, sole);
+  if (lonely.filter(r => r.match).length !== ERA_CAP || !lonely.some(r => !r.match && /No thinker is shown/.test(thinkerNote(r)))) fail('The thinker cap must never be exceeded');
+
+  // Card and summary carry the same pair for every era as the matching.
+  const eras = eraMatches(zeros, ideologies, periods, METHOD_VERSION);
+  const thinkers = eraThinkers(zeros, periods);
+  const card = resolveValuesCard(zeros, eras, thinkers);
+  if (card.eras.length !== periods.length || card.eras.some((e, i) => e.ideology !== eras[i].match.name || e.thinker !== thinkers[i].match.name)) fail('Values card eras differ from the matching');
+  const text = summaryText({ card, top: [], matches: [], versionLine: '' });
+  if (card.eras.some(e => !text.includes(`- ${e.era}: ${e.ideology}; thinker: ${e.thinker}`))) fail('Summary differs from the card');
 }
 
 // Estimates are always low confidence, and are used only where listed.

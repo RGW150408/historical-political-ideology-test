@@ -149,8 +149,8 @@
   .detail-head > button { flex-shrink: 0; }
 
   .changelog-button { margin-top: 0.8rem; font-size: 0.85rem; padding: 0.45rem 0.9rem; }
-  dialog#changelog { width: min(680px, calc(100vw - 1.5rem)); max-height: 85vh; margin: auto; padding: 1.25rem; overflow-y: auto; background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 12px; }
-  dialog#changelog::backdrop { background: rgba(0,0,0,0.65); }
+  dialog#changelog, dialog#profile { width: min(680px, calc(100vw - 1.5rem)); max-height: 85vh; margin: auto; padding: 1.25rem; overflow-y: auto; background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 12px; }
+  dialog#changelog::backdrop, dialog#profile::backdrop { background: rgba(0,0,0,0.65); }
   #changelog details { border-top: 1px solid var(--border); padding: 0.7rem 0; }
   #changelog h3 { font-size: 0.9rem; margin: 0.8rem 0 0.25rem; }
   #changelog ul { padding-left: 1.2rem; font-size: 0.88rem; }
@@ -306,3 +306,14 @@ kbd { font-family: inherit; border: 0; }
 .person-card .sim-bar { margin-bottom: .7rem; height: 6px; }
 .why { font-size: .9rem; margin-bottom: .6rem; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+
+/* Historical timeline: ideology and thinker side by side, stacked on phones. */
+.era-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1.25rem; margin-top: .4rem; }
+.era-half { min-width: 0; overflow-wrap: break-word; }
+.era-label { display: block; color: var(--muted); font-size: .66rem; text-transform: uppercase; letter-spacing: .05em; }
+.era-link { background: none; border: 0; padding: .15rem 0; margin-bottom: .25rem; color: var(--text); font: inherit; font-size: 1.08rem; font-weight: 700; text-align: left; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: .2em; cursor: pointer; }
+@media (max-width: 560px) { .era-pair { grid-template-columns: 1fr; gap: .8rem 0; } }
+.era-when small { display: block; font-size: .6rem; }
+.value-eras .era-what { padding-bottom: .35rem; }
+.era-line { display: grid; grid-template-columns: 3.3rem 1fr; column-gap: .4rem; align-items: baseline; }
+.era-line em { color: var(--muted); font-style: normal; font-size: .58rem; text-transform: uppercase; letter-spacing: .04em; }

@@ -91,7 +91,7 @@ export function formatScore(score) {
   return score > 0 && text !== "0.00" ? `+${text}` : text;
 }
 
-export const PERIOD_YEARS = {enlightenment:[1680,1789],industrial:[1760,1840],revolutions:[1789,1871],interwar:[1914,1939],ww2:[1939,1945],coldwar:[1947,1991],contemporary:[1991,9999]};
+export const PERIOD_YEARS = {enlightenment:[1680,1789],industrial:[1760,1840],revolutions:[1789,1871],empires:[1871,1914],interwar:[1914,1939],ww2:[1939,1945],coldwar:[1947,1991],contemporary:[1991,9999]};
 
 export const OTHER_LABEL = "Other Ideologies and Political Movements";
 
@@ -100,6 +100,7 @@ export const periods = [
   {key:"enlightenment", name:"The Enlightenment (≈ 1680–1789)"},
   {key:"industrial", name:"Industrial Revolution (≈ 1760–1840)"},
   {key:"revolutions", name:"Age of Revolutions (≈ 1789–1871)"},
+  {key:"empires", name:"Age of Empires (1871–1914)"},
   {key:"interwar", name:"World War I & Interwar Period (1914–1939)"},
   {key:"ww2", name:"World War II (1939–1945)"},
   {key:"coldwar", name:"Cold War (1947–1991)"},

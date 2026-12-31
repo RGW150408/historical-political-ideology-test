@@ -3,9 +3,9 @@ import { initQuestionControls } from './questionView.js';
 import { initResultsControls } from './resultsView.js';
 import {
   openExplore, closeExplore, renderIdeologyBrowser, closeIdeologyDetail,
-  openCompare, closeCompare, addCompare, removeCompare, setCompare
+  openCompare, closeCompare, addCompare, removeCompare, setCompare, ideologyDetailHTML
 } from './explore.js';
-import { openPeople, closePeople, renderPeople, closePerson } from './peopleView.js';
+import { openPeople, closePeople, renderPeople, closePerson, personDetailHTML } from './peopleView.js';
 import { openValues, closeValues, showValue } from './valuesView.js';
 import { openChangelog, closeChangelog } from './changelogView.js';
 
@@ -38,6 +38,18 @@ on('changelogBtn', 'click', () => openChangelog());
 on('closeChangelogBtn', 'click', () => closeChangelog());
 /* A click on the dimmed backdrop (the dialog element itself) closes it. */
 on('changelog', 'click', e => { if (e.target.id === 'changelog') closeChangelog(); });
+/* Profiles opened from the results timeline appear over it, so results are not lost. */
+on('periodResults', 'click', e => {
+  const link = e.target.closest('button.era-link');
+  if (!link) return;
+  const dialog = document.getElementById('profile');
+  dialog.innerHTML = (link.dataset.kind === 'person' ? personDetailHTML : ideologyDetailHTML)(link.dataset.id);
+  dialog.showModal();
+  dialog.scrollTop = 0;
+});
+on('profile', 'click', e => {
+  if (e.target.id === 'profile' || e.target.closest('[data-action="close-detail"]')) e.currentTarget.close();
+});
 on('ideologySearch', 'input', () => renderIdeologyBrowser());
 on('browseMode', 'change', () => renderIdeologyBrowser());
 

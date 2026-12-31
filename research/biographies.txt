@@ -723,3 +723,275 @@ W: The Prison Notebooks; prison letters.
 P: He organised factory councils and led the party until imprisoned by Mussolini in 1926. He died in 1937.
 D: Defeat of the council movement led him to a longer, cultural view of change.
 S: Social ownership and secularism score high, with more weight on consent than in Leninist rule.
+
+@peter-kropotkin
+B: Born into the Russian high nobility, he served as an officer and geographer in Siberia, joined revolutionary circles, was imprisoned and escaped in 1876, and lived mainly in western Europe until 1917.
+I: Cooperation is a factor in evolution as real as competition. A free society would hold property in common and organise through voluntary federations without a state.
+W: Words of a Rebel; The Conquest of Bread; Fields, Factories and Workshops; Mutual Aid.
+P: He was the best-known anarchist writer of his generation and shaped movements in Europe, Asia and the Americas.
+D: From early support for insurrectionary deeds he moved toward patient propaganda, and in 1914 split with many anarchists by supporting the war against Germany.
+S: Rejection of state and capital with strong solidarity drives the scores; his faith in science keeps Technology positive.
+
+@eduard-bernstein
+B: The son of a Berlin railway engine driver, he worked in banking, joined the Social Democrats in 1872 and spent years exiled in Switzerland and London, where he worked with Engels.
+I: Capitalism was not heading for imminent collapse; socialists should win steady democratic and social reforms and drop revolutionary phrasing that did not match their practice.
+W: The Preconditions of Socialism, published in English as Evolutionary Socialism; co-drafting of the 1891 Erfurt Programme.
+P: He sat in the Reichstag and became the emblem of reformism; his party formally rejected revisionism in 1903 while often practising it.
+D: An orthodox Marxist in the 1880s, he revised his views in London. In the war he joined the anti-war Independent Social Democrats before returning to the SPD.
+S: Commitment to democracy and gradual change dominates; moderate economic scores reflect acceptance of markets along the way.
+
+@karl-kautsky
+B: Born in Prague and raised in Vienna, he founded the theoretical journal Die Neue Zeit in 1883 and became the chief exponent of Marxism in the German party.
+I: Capitalist development makes socialism necessary; the working class should organise, win democratic power and not force events prematurely.
+W: The Class Struggle; The Agrarian Question; The Road to Power; The Dictatorship of the Proletariat.
+P: He helped draft the Erfurt Programme and defended orthodoxy against Bernstein. Lenin later denounced him as a renegade.
+D: His emphasis on democracy became sharper after the Bolshevik seizure of power, which he opposed.
+S: Firm anti-capitalism and materialism sit with a clear preference for democratic and patient methods.
+
+@jean-jaures
+B: A philosophy teacher from southern France, he entered the Chamber of Deputies in the 1880s and turned to socialism in the 1890s.
+I: Socialism completes the French Republic and the rights of man; reforms and international arbitration can prepare a just society peacefully.
+W: Socialist History of the French Revolution; The New Army; the newspaper L'Humanité, which he founded in 1904.
+P: He defended Dreyfus and unified much of French socialism in 1905.
+D: Moving from moderate republicanism to socialism, he kept his democratic commitments throughout.
+S: Democracy, rights and peace give high scores on equality and restraint; his idealism softens the materialism usual in socialism.
+
+@leo-tolstoy
+B: A Russian count, army veteran and landowner, he became world-famous for War and Peace and Anna Karenina before a religious crisis.
+I: The teaching of Jesus requires non-resistance to evil by force, which rules out armies, courts and the state.
+W: A Confession; What I Believe; The Kingdom of God Is Within You.
+P: He was excommunicated by the Orthodox Church in 1901; his followers formed communities, and Gandhi corresponded with him.
+D: He moved from aristocratic life and literature to radical religious ethics.
+S: Non-violence, anti-statism and faith give extreme scores on authority, foreign policy and metaphysics.
+
+@emma-goldman
+B: Born in Kaunas in the Russian Empire, she emigrated to the United States in 1885 and became an anarchist after the Haymarket executions.
+I: Liberation must cover the state, capital, religion and sexual convention; no freedom is secured by the ballot alone.
+W: Anarchism and Other Essays; Living My Life; My Disillusionment in Russia.
+P: She was repeatedly jailed and was deported to Russia in 1919, where she broke with the Bolsheviks.
+D: Early approval of attentats gave way to greater doubts about violence, while her libertarianism stayed constant.
+S: Personal and social freedom give very low Authority, Social Control and Culture scores.
+
+@friedrich-nietzsche
+B: A classical philologist who became a professor at Basel at twenty-four, he resigned through ill health and wrote as an independent scholar until his collapse in 1889.
+I: Inherited morality expresses the interests of the weak; culture depends on rank, self-overcoming and the creation of values.
+W: The Birth of Tragedy; Thus Spoke Zarathustra; Beyond Good and Evil; On the Genealogy of Morality.
+P: He held no office and joined no movement. His sister's editing helped later nationalists claim him, although he criticised antisemitism and German nationalism.
+D: An early admirer of Wagner, he broke with him and moved to a sharper critique of modern values.
+S: Hierarchy, individualism and scepticism of universal reason drive the scores; on economics and policy he offers little, so several values stay near zero.
+
+@t-h-green
+B: An Oxford don, he became Whyte's Professor of Moral Philosophy in 1877 and was active in Liberal politics and local government.
+I: Freedom is the positive power to realise one's good with others, so the state may remove obstacles such as ignorance, drink and unfair contracts.
+W: Prolegomena to Ethics; Lectures on the Principles of Political Obligation; Lecture on Liberal Legislation and Freedom of Contract.
+P: His students carried idealism into social reform and the New Liberalism.
+D: His work draws Kant and Hegel into the English liberal tradition.
+S: Moderate interventionism and a strong common-good ethic put him between classical and social liberalism.
+
+@herbert-spencer
+B: Born in Derby, he trained as a railway engineer, wrote for The Economist and became one of the most widely read thinkers of the century.
+I: Each person may do as he wills provided he does not infringe the equal freedom of others; societies evolve from militant to industrial forms.
+W: Social Statics; First Principles; The Principles of Sociology; The Man Versus the State.
+P: His ideas were used by free-market advocates and, under the label social Darwinism, in arguments he did not always share, including imperial ones he opposed.
+D: Early radicalism, including support for land nationalisation, gave way to a more conservative individualism.
+S: Minimal government and free contract dominate, with a notably anti-militarist foreign outlook.
+
+@l-t-hobhouse
+B: A philosopher and journalist on the Manchester Guardian, he became Britain's first professor of sociology at the London School of Economics in 1907.
+I: Liberty depends on social conditions, so progressive taxation, pensions and labour rights can extend rather than restrict it.
+W: The Labour Movement; Democracy and Reaction; Liberalism.
+P: His writing gave intellectual support to the Liberal governments' social reforms.
+D: After the First World War he grew more doubtful about state power and idealist metaphysics.
+S: Balanced scores on ownership with strong support for democracy, peace and redistribution.
+
+@beatrice-webb
+B: Born to a wealthy business family, she became a social investigator, married Sidney Webb in 1892 and co-founded the London School of Economics.
+I: Careful research and capable administration can replace destitution and waste with collective provision, step by step.
+W: The Co-operative Movement in Great Britain; Industrial Democracy; the Minority Report on the Poor Law.
+P: She shaped Fabian influence on British policy and, later, Labour thinking.
+D: In the 1930s she and her husband praised the Soviet Union, a judgement widely criticised.
+S: The scores reflect her Fabian period: gradual collectivism with confidence in experts.
+
+@henry-george
+B: A largely self-taught printer and journalist in California, he became one of the most read economic writers in the world.
+I: Rising land values enrich owners at society's expense; taxing them fully would allow other taxes to be abolished.
+W: Progress and Poverty; Social Problems; Protection or Free Trade.
+P: He stood for mayor of New York in 1886 and inspired reformers in Britain, Ireland, Australia and China.
+D: He consistently applied one remedy to a widening range of social questions.
+S: Support for markets and free trade sits with strong egalitarian claims on land.
+
+@charles-maurras
+B: A writer from Provence, deaf from adolescence, he became the dominant figure of the French monarchist right.
+I: France needs a hereditary king to end party rule; national interest comes first, supported by classical culture and Catholic order.
+W: Enquiry into Monarchy; The Future of the Intelligence; decades of journalism in L'Action Française.
+P: His league influenced intellectuals in several countries. He supported Vichy and was convicted in 1945.
+D: His core doctrine changed little after 1900.
+S: Nationalism, hierarchy and restoration give high scores; advocacy of provincial autonomy lowers centralisation.
+
+@georges-sorel
+B: A retired state engineer, he turned to social theory in middle age.
+I: Movements are moved by myths such as the general strike; struggle can regenerate morals that parliamentary politics corrupts.
+W: Reflections on Violence; The Illusions of Progress; Matériaux d'une théorie du prolétariat.
+P: He never led an organisation. Some followers linked with Action Française, and Italian syndicalists drew on him on the path to fascism.
+D: He passed from orthodox Marxism through syndicalism, a brief closeness to the nationalist right around 1910, and late sympathy for the Bolsheviks.
+S: Anti-parliamentary direct action and distrust of rationalism drive the scores.
+
+@theodor-herzl
+B: A Budapest-born Viennese lawyer and journalist, he reported from Paris during the Dreyfus Affair.
+I: Antisemitism made assimilation insecure; Jews should secure a state through organisation and international agreement.
+W: The Jewish State; Altneuland; his diaries.
+P: He convened the First Zionist Congress in Basel in 1897 and led the Zionist Organization until his death.
+D: He considered more than one territory, including an East Africa proposal in 1903.
+S: National self-determination and organised, modernising methods dominate; most social positions are liberal.
+
+@jamal-al-din-al-afghani
+B: Born in Persia, he studied there and in India and lived in Afghanistan, Istanbul, Egypt, Paris, Russia and Iran, often being expelled.
+I: Muslims could resist European rule by uniting and by recovering a rational, scientifically confident Islam.
+W: The Refutation of the Materialists; the journal al-Urwa al-Wuthqa, with Muhammad Abduh.
+P: He influenced reformers and nationalists in Egypt and Iran and the movement against the 1890–92 tobacco concession.
+D: His appeals varied with audience, from local nationalism to support for a strong caliph.
+S: Faith and anti-imperial activism score clearly; economics is little documented and stays near zero.
+
+@dadabhai-naoroji
+B: A Parsi scholar and merchant from Bombay, he was among the first Indian professors at Elphinstone College and moved between India and Britain.
+I: India's poverty was caused largely by the transfer of wealth under colonial rule; Britain's own liberal principles required Indian representation and self-government.
+W: Poverty and Un-British Rule in India and many papers on national income.
+P: He sat as a Liberal MP from 1892 to 1895 and three times presided over the Indian National Congress, endorsing swaraj in 1906.
+D: His language moved from loyal reform to sharper criticism and self-government.
+S: Constitutional method, representation and equality give high scores; economics stays moderate.
+
+@w-e-b-du-bois
+B: Born in Massachusetts, he was the first African American to earn a Harvard doctorate and taught at Atlanta University.
+I: The colour line was the central problem of the century; full civil and political rights and African freedom were inseparable.
+W: The Philadelphia Negro; The Souls of Black Folk; Black Reconstruction in America.
+P: He drafted the 1900 conference address, co-founded the NAACP, edited The Crisis and organised Pan-African Congresses.
+D: He moved toward socialism and, late in life, joined the Communist Party and settled in Ghana.
+S: The profile is a lifetime summary weighted to his rights and Pan-African work, so economic scores are moderately left.
+
+@liang-qichao
+B: A student of Kang Youwei, he joined the 1898 reform movement and fled to Japan when it was crushed.
+I: China could survive only if subjects became citizens with public spirit, under constitutional government.
+W: On the New Citizen; A History of Chinese Scholarship in the Qing Period; extensive journalism.
+P: He debated revolutionaries and later served as a minister in the early Republic.
+D: After a visit to the United States in 1903 he became more cautious about democracy; after 1918 he reassessed Western civilisation.
+S: National survival, reform and development drive the scores.
+
+@heinrich-von-treitschke
+B: A Saxon-born historian, he abandoned early liberalism for ardent support of Prussian-led unification.
+I: The state is power; war is a legitimate and even educative instrument; small states and parliamentary rule are weaknesses.
+W: History of Germany in the Nineteenth Century; Politics.
+P: He sat in the Reichstag from 1871 to 1884. His 1879 articles helped make antisemitism acceptable among the educated.
+D: He moved from national liberalism to a conservative cult of state power.
+S: Authority, nationalism and assertive foreign policy are very high.
+
+@joseph-chamberlain
+B: A Birmingham screw manufacturer, he made his name as a reforming mayor in the 1870s.
+I: Active government could improve cities at home, and a closer, protected empire would secure British power and pay for reform.
+W: Municipal improvement schemes, imperial speeches and the tariff reform campaign of 1903.
+P: He broke with Gladstone over Home Rule in 1886 and served as Colonial Secretary from 1895 to 1903.
+D: From radical Liberal he became the leading voice of Unionist imperialism.
+S: Empire and nation score very high; economics mixes civic enterprise with protection.
+
+@jules-ferry
+B: A lawyer and journalist who opposed the Second Empire, he became a leading moderate republican.
+I: A secular education would secure the Republic, and colonies were necessary for France's economy and standing.
+W: The laws on free, compulsory and secular primary education.
+P: Twice premier, he fell in 1885 after a military setback in Tonkin.
+D: His opposition liberalism became a governing programme joining reform and empire.
+S: Secular republicanism and colonial assertiveness appear side by side.
+
+@benjamin-disraeli
+B: A novelist of Jewish birth, baptised as a child, he rose to lead the Conservative Party.
+I: National institutions and an alliance of the aristocracy with working people could heal the divide between rich and poor.
+W: Coningsby; Sybil; the public health and labour measures of his second ministry.
+P: He served as prime minister in 1868 and 1874–80 and made Victoria Empress of India.
+D: From Young England romanticism he moved to practical popular Conservatism.
+S: Continuity, hierarchy and national prestige, moderated by social reform.
+
+@emmeline-pankhurst
+B: Born in Manchester into a politically active family, she worked in local poor-law administration before founding the WSPU.
+I: Women would not win the vote by persuasion alone; deeds were needed to force the question.
+W: My Own Story and many speeches.
+P: She endured repeated imprisonment and hunger strikes and suspended militancy in 1914.
+D: She began close to the Independent Labour Party and ended as a Conservative candidate.
+S: Equality and democracy are high; economic views shifted, so they sit at zero.
+
+@george-orwell
+B: Born in India to a British family, he served in the Burma police before turning to writing, and was wounded fighting in Spain.
+I: Socialism without liberty betrays itself; political language can be used to destroy truth.
+W: The Road to Wigan Pier; Homage to Catalonia; Animal Farm; Nineteen Eighty-Four.
+P: He worked at the BBC in wartime and wrote widely for the left press.
+D: Spain confirmed both his socialism and his opposition to Stalinism.
+S: Egalitarian economics with strong civil liberties.
+
+@simone-weil
+B: A brilliant philosophy graduate, she taught, worked in factories, briefly joined the Spanish war and later joined the Free French in London.
+I: Obligations come before rights; modern industry and collective power uproot people and crush attention.
+W: Reflections on the Causes of Liberty and Social Oppression; The Need for Roots; Gravity and Grace.
+P: She was active in trade union circles and wrote plans for postwar France.
+D: From revolutionary syndicalism she moved toward religious thought.
+S: Very high moral concern and spiritual foundations with decentralist, anti-capitalist leanings.
+
+@karl-popper
+B: Born in Vienna to a family of Jewish origin, he left before the Anschluss, taught in New Zealand and moved to the London School of Economics.
+I: Knowledge grows through criticism; politics should allow errors to be found and rulers removed without violence.
+W: The Logic of Scientific Discovery; The Poverty of Historicism; The Open Society and Its Enemies.
+P: He held no office; his ideas influenced liberals across several parties.
+D: A youthful brush with Marxism gave way to lifelong liberalism.
+S: Rationalism, anti-collectivism and reform give the clearest scores.
+
+@john-rawls
+B: He served in the Pacific in the Second World War and spent most of his career at Harvard.
+I: Principles of justice are those people would choose not knowing their place in society: equal liberties, and inequalities only if they benefit the worst off.
+W: A Theory of Justice; Political Liberalism; The Law of Peoples; Justice as Fairness.
+P: He avoided public office and party politics; his influence is academic and wide.
+D: Later work presented his theory as political, suitable for citizens with differing beliefs.
+S: Liberty, equality and public reason give strong scores.
+
+@jurgen-habermas
+B: Born in Düsseldorf, he came of age at the end of the Nazi era and became the leading figure of the second generation of the Frankfurt School.
+I: Legitimate law arises from free public reasoning among equals; markets and bureaucracy must not colonise everyday life.
+W: The Structural Transformation of the Public Sphere; The Theory of Communicative Action; Between Facts and Norms.
+P: A prominent public intellectual, he intervened on German memory, European union and war.
+D: His early Marxian critical theory became a theory of deliberative constitutional democracy. He died on 14 March 2026.
+S: Reason, democracy and post-nationalism dominate.
+
+@noam-chomsky
+B: Born in Philadelphia, he transformed linguistics at MIT while becoming a prominent political critic.
+I: Hierarchies bear the burden of proof; media and elites help manufacture consent for concentrated power.
+W: American Power and the New Mandarins; Manufacturing Consent; Understanding Power.
+P: He campaigned against the Vietnam War and many later interventions.
+D: His anarcho-syndicalist sympathies date from youth and have stayed largely constant.
+S: Anti-authoritarian socialism with strong rationalism.
+
+@martha-nussbaum
+B: A classicist by training, she has taught at Harvard, Brown and the University of Chicago.
+I: A just society secures for each person a threshold of real capabilities to live with dignity.
+W: The Fragility of Goodness; Women and Human Development; Frontiers of Justice; Creating Capabilities.
+P: She has worked with development researchers and written widely for a public audience.
+D: Her interest moved from Greek ethics to contemporary justice, development and animals.
+S: Liberal equality with strong protection of choice.
+
+@francis-fukuyama
+B: Trained in political science at Harvard, he worked at RAND and the US State Department before academic posts.
+I: Liberal democracy best answers the demand for recognition, but it needs a capable state, rule of law and accountability.
+W: The End of History and the Last Man; Trust; The Origins of Political Order; Liberalism and Its Discontents.
+P: He was associated with neoconservatives and publicly broke with them after the Iraq war.
+D: His emphasis moved from the triumph of liberal democracy to the conditions of its decay.
+S: Moderate, institution-centred liberal positions.
+
+@michael-sandel
+B: Born in Minneapolis, he studied at Oxford and has taught at Harvard since 1980.
+I: A politics that avoids moral questions leaves citizens disempowered; some goods should not be bought and sold.
+W: Liberalism and the Limits of Justice; Democracy's Discontent; What Money Can't Buy; The Tyranny of Merit.
+P: His public lectures on justice have reached large international audiences.
+D: His critique of individualist liberalism grew into a critique of market and meritocratic society.
+S: Communitarian and democratic scores are the clearest.
+
+@roger-scruton
+B: Born in Lincolnshire, he was drawn to conservatism after witnessing the Paris disturbances of 1968, and taught at Birkbeck.
+I: People inherit institutions, places and loyalties that reason cannot redesign; politics should conserve them.
+W: The Meaning of Conservatism; The Aesthetics of Music; Green Philosophy; How to Be a Conservative.
+P: He edited The Salisbury Review and helped dissident scholars in communist Europe.
+D: His early emphasis on authority was joined by ecological and aesthetic themes.
+S: Tradition, nation and membership give high scores.

@@ -4,7 +4,7 @@ import { computeDomainScores, findClosest, canMatch } from './matching.js';
 import { selectQuestionIds, TEST_LENGTHS, DEFAULT_LENGTH } from './selection.js';
 import { parseSession } from './session.js';
 import { METHOD_VERSION } from './version.js';
-import { eraMatches } from './eras.js';
+import { eraMatches, eraThinkers } from './eras.js';
 import { questionFor, DONT_KNOW, offersDontKnow, ideologiesFor } from './bank.js';
 import { openCompareWithResults } from './explore.js';
 import { closestPeople } from './people.js';
@@ -141,7 +141,8 @@ export function showResults() {
     scores, versionLine, enough,
     top: enough ? findClosest(scores, candidates, 5) : [],
     eras: enough ? eraMatches(scores, candidates, periods, method) : [],
-    people: closestPeople(scores, 5)
+    people: closestPeople(scores, 5),
+    thinkers: enough ? eraThinkers(scores, periods) : []
   });
   window.scrollTo({top:0, behavior:'smooth'});
 }

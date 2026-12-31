@@ -2,7 +2,7 @@
 
 ## v0.5.1 (in development)
 
-In short: a restructured results page, a "Your values" card, 25 new ideologies, 90 philosophers and politicians with biographies, "Don't know", and all original questions scored. Sections below follow the order of development, so later ones supersede earlier ones.
+In short: a restructured results page, a "Your values" card, 39 new ideologies, 124 philosophers and politicians with biographies, an eighth era (Age of Empires), a thinker for every era, "Don't know", and all original questions scored. Sections below follow the order of development, so later ones supersede earlier ones.
 
 ### Added
 - A permanent id for each of the 180 ideologies, kept separate from its name.
@@ -120,6 +120,23 @@ No scoring, matching or question results change in this stage.
 
 #### Validation
 - Checks that every person has a full biography and that profile pages show no basis or confidence labels. Browser tests check the section order and compare v0.5.0 domain labels with the new breakdown.
+
+### Age of Empires (1871–1914) and era thinkers
+
+#### Added
+- An eighth era, between the Age of Revolutions and the First World War.
+- 14 ideologies and 34 people; 60 ideology and 9 person associations with the new era among existing entries. Each association has a written reason.
+- A closest philosopher or political thinker for every era, at most twice each, chosen by the same whole-timeline rule as ideologies and counted separately.
+- Era associations for the 12 people previously listed only under Other. They stay on that list too.
+- Profile pages open over the results from the timeline.
+
+#### Changed
+- "Other Ideologies" no longer holds movements that emerged between 1871 and 1914.
+- Sessions saved by v0.5.0 also see the new era; their other seven era results are unchanged.
+
+#### Validation
+- Era order, a reason for every Age of Empires entry, thinker eligibility, the two-appearance limit, determinism, and card and summary agreement.
+- The exhaustive era-selection check now uses 300 small pools across eight eras.
 
 ## v0.5.0: four test lengths and a -5 to +5 scale (30 December 2026)
 
