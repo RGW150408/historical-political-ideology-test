@@ -18,7 +18,7 @@ export const currentResults = () => current;
 
 /* ---- Codes: "method~score_score_…" in DOMAINS order, "x" = not scored --- */
 export const encodeResults = ({ scores, method }) =>
-  `${method}~${DOMAINS.map(d => scores[d] === undefined ? 'x' : Number(scores[d].toFixed(6))).join('_')}`;
+  `${method}~${DOMAINS.map(d => scores[d] === undefined ? 'x' : scores[d]).join('_')}`;
 
 export function decodeResults(text) {
   const match = /(?:^|#r=)([\d.]+)~([-\d._x]+)\s*$/.exec(String(text ?? '').trim());
