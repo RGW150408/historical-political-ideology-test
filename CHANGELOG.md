@@ -13,6 +13,7 @@ Public release, still in development, so changes can occur.
 - Sources and uncertainty notes for 15 Marxist ideologies. De Leonism Praxis and Luxemburgism Governance and Democracy revised.
 - Sources and uncertainty notes for 15 socialist and related ideologies. Eurocommunism Praxis revised.
 - Sources and uncertainty notes for 15 religious socialist, feminist, ecological and related ideologies. No score changes.
+- Sources and uncertainty notes for 15 social democratic, liberal and related ideologies. No score changes.
 - Sessions saved by v0.5.0 or v0.5.1 keep their original wording and scoring.
 
 ## v0.5.1 (31 December 2026)

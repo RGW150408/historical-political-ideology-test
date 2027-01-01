@@ -492,91 +492,104 @@ export const HISTORY = {
 "emergenceYear": 1869,
 "origins": "1848 democratic socialism",
 "emergence": "German Social Democratic workers' party (1869)",
-"development": "Reformist turn after 1917; postwar welfare states"
+"development": "Reformist turn after 1917; postwar welfare states",
+"note": "The name once covered revolutionary Marxist parties and later came to mean reform within capitalism and liberal democracy, so its positions depend heavily on the period."
 },
 "nordic-model": {
 "originYear": 1899,
 "emergenceYear": 1938,
 "origins": "Scandinavian labour movements",
 "emergence": "Nordic class compromises, 1930s",
-"development": "Postwar welfare states"
+"development": "Postwar welfare states",
+"note": "It is a description of five countries’ institutions more than a doctrine. Their arrangements differ and have been reformed, notably after the crises of the 1980s and 1990s."
 },
 "democratic-confederalism": {
 "originYear": 1970,
 "emergenceYear": 2005,
 "origins": "Bookchin's municipalism",
 "emergence": "Öcalan's declaration (2005)",
-"development": "Rojava from 2012"
+"development": "Rojava from 2012",
+"note": "The main record is recent and from wartime northern Syria, where practice is hard to observe independently and differs from the theory in places."
 },
 "libertarian-municipalism": {
 "originYear": 1871,
 "emergenceYear": 1972,
 "origins": "Paris Commune; New England town meetings",
 "emergence": "Bookchin, 1970s",
-"development": "1980s–90s"
+"development": "1980s–90s",
+"note": "It is mainly the theory of Bookchin and a few associates, with little sustained practice to compare it against."
 },
 "welfare-liberalism": {
 "originYear": 1848,
 "emergenceYear": 1880,
 "origins": "J. S. Mill's later liberalism",
 "emergence": "British New Liberalism, 1880s–1900s",
-"development": "Beveridge and postwar welfare states"
+"development": "Beveridge and postwar welfare states",
+"note": "The label overlaps with social liberalism, new liberalism and social democracy, and writers do not draw the lines in the same way."
 },
 "social-liberalism": {
 "originYear": 1848,
 "emergenceYear": 1880,
 "origins": "Mill; T. H. Green",
 "emergence": "New Liberalism, late 19th century",
-"development": "20th-century mainstream liberalism"
+"development": "20th-century mainstream liberalism",
+"note": "It developed differently from country to country and its name is used loosely, so it is hard to separate from neighbouring kinds of liberalism."
 },
 "new-deal-liberalism": {
 "originYear": 1890,
 "emergenceYear": 1933,
 "origins": "US Progressivism",
 "emergence": "Roosevelt's New Deal (1933)",
-"development": "To the 1960s–70s"
+"development": "To the 1960s–70s",
+"note": "It changed markedly between the early New Deal and the end of the Second World War, and historians dispute how coherent it was."
 },
 "green-liberalism": {
 "originYear": 1970,
 "emergenceYear": 1980,
 "origins": "Liberal and environmental thought",
 "emergence": "1980s–90s",
-"development": "Green-liberal parties"
+"development": "Green-liberal parties",
+"note": "It is largely a recent field of political theory, also used as a party label, and theorists disagree on whether liberalism and ecology can be reconciled."
 },
 "bright-green-environmentalism": {
 "originYear": 1970,
 "emergenceYear": 2003,
 "origins": "Ecological modernisation",
 "emergence": "Term coined by Alex Steffen (2003)",
-"development": "2000s"
+"development": "2000s",
+"note": "The term dates from 2003 and is a loose outlook set out mainly in online and popular writing, with little scholarship on it under that name."
 },
 "georgism": {
 "originYear": 1776,
 "emergenceYear": 1879,
 "origins": "Physiocrats; Paine; Smith on land rent",
 "emergence": "George, Progress and Poverty (1879)",
-"development": "Mass influence 1880s–1910s"
+"development": "Mass influence 1880s–1910s",
+"note": "Its core is a proposal on land and tax. George and later followers say less about culture, foreign affairs and other areas, and differ on how far the single tax should go."
 },
 "geolibertarianism": {
 "originYear": 1879,
 "emergenceYear": 1980,
 "origins": "Locke; Henry George",
 "emergence": "Term from the early 1980s",
-"development": "Small modern current"
+"development": "Small modern current",
+"note": "It is a small school with few dedicated writers, no record of government and disagreement between minimal-state and anarchist versions."
 },
 "left-wing-market-anarchism": {
 "originYear": 1827,
 "emergenceYear": 1990,
 "origins": "Warren, Proudhon, Tucker",
 "emergence": "Modern revival, 1990s–2000s",
-"development": "Carson and others"
+"development": "Carson and others",
+"note": "It is a small, recent current whose writing is mostly essays, with no large-scale practice, and its own writers find the label unsatisfactory."
 },
 "pirate-politics": {
 "originYear": 1980,
 "emergenceYear": 2006,
 "origins": "Hacker ethic; free software",
 "emergence": "Swedish Pirate Party (2006)",
-"development": "2009–2012 electoral successes"
+"development": "2009–2012 electoral successes",
+"note": "It is young, national parties differ, and they have moved from digital rights toward broader platforms, leaving many areas thinly covered."
 },
 "civic-nationalism": {
 "originYear": 1750,
@@ -584,14 +597,15 @@ export const HISTORY = {
 "origins": "Rousseau; republicanism",
 "emergence": "French and American revolutionary nationhood",
 "development": "19th century onwards",
-"note": "The civic/ethnic distinction is a later, debated analytical category."
+"note": "The civic and ethnic distinction is a later analytical category that many scholars dispute, and real national movements usually mix both."
 },
 "liberal-feminism": {
 "originYear": 1673,
 "emergenceYear": 1792,
 "origins": "Wollstonecraft and earlier advocates",
 "emergence": "Organised suffrage movement from 1848",
-"development": "20th-century rights legislation"
+"development": "20th-century rights legislation",
+"note": "It covers classical-liberal and egalitarian versions that disagree on freedom and the role of the state."
 },
 "secular-humanism": {
 "originYear": 1680,
