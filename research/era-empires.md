@@ -5,6 +5,7 @@ An entry is linked to the era only for a specific activity, publication, movemen
 
 ## New ideologies
 - `new-imperialism`: The partition of Africa and much of Asia, and its political justification, are defining developments of 1871–1914.
+- `impossibilism-spgb`: The impossibilist split in British socialism and the founding of the SPGB in 1904 fall within the period.
 - `social-darwinism`: Its vocabulary spread through late nineteenth-century arguments about markets, welfare, race and empire.
 - `militarism`: Arms races, navalism and army prestige shaped great-power politics before 1914.
 - `political-antisemitism`: Organised antisemitic parties and campaigns first appeared in this period, including the Dreyfus era in France.

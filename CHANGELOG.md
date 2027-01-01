@@ -21,6 +21,7 @@ Public release, still in development, so changes can occur.
 - Sources and uncertainty notes for 15 populist, conservative and libertarian ideologies. No score changes.
 - Sources and uncertainty notes for 15 monarchist, religious and reactionary ideologies. No score changes.
 - Sources and uncertainty notes for the final 15 nationalist and far-right ideologies, completing all 180. No score changes.
+- Added Spartacism, Impossibilism (SPGB), Italian Left Communism, the Johnson-Forest Tendency and Cliffite State Capitalism (225 ideologies).
 - Sessions saved by v0.5.0 or v0.5.1 keep their original wording and scoring.
 
 ## v0.5.1 (31 December 2026)
