@@ -26,7 +26,7 @@ def check(ok, what):
 
 def session(seed, answered=True):
     r = random.Random(seed)
-    return json.dumps({'method': '0.5.1', 'length': 'long', 'ids': list(range(1, 161)), 'current': 159,
+    return json.dumps({'method': '0.5.2', 'length': 'long', 'ids': list(range(1, 161)), 'current': 159,
                        'answers': [r.randint(-3, 3) if answered else None for _ in range(160)], 'finished': True})
 
 def open_results(page, data):

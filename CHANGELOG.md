@@ -1,6 +1,16 @@
 # Changelog
 
-## v0.5.1 (in development)
+## v0.5.2 (1 January 2027)
+
+Public release, still in development, so changes can occur.
+
+- 25 questions reworded; scoring directions and calculations unchanged. Draft explanations for 54 more questions.
+- Mixed question order, bold question text, labelled coloured answers on phones, "Somewhat" labels, auto-advance on by default.
+- Match reasons, furthest matches, chart, motto, profile links, sharing, friend comparison, saving on the device and 9:16 images.
+- Trial name EpochAxis, Inclusive Sans, "How it works", feedback and support links.
+- Sessions saved by v0.5.0 or v0.5.1 keep their original wording and scoring.
+
+## v0.5.1 (31 December 2026)
 
 In short: a restructured results page, a "Your values" card, 39 new ideologies, 124 philosophers and politicians with biographies, an eighth era (Age of Empires), a thinker for every era, "Don't know", and all original questions scored. Sections below follow the order of development, so later ones supersede earlier ones.
 

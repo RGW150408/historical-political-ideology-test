@@ -24,7 +24,7 @@ def check(ok, what):
     checks += 1
     if not ok: raise AssertionError(what)
 
-def session(seed, method='0.5.1'):
+def session(seed, method='0.5.2'):
     r = random.Random(seed)
     return json.dumps({'method': method, 'length': 'long', 'ids': list(range(1, 161)), 'current': 159,
                        'answers': [r.randint(-3, 3) for _ in range(160)], 'finished': True})
@@ -32,7 +32,7 @@ def session(seed, method='0.5.1'):
 def shot(target, name, **kw):
     if SHOTS: target.screenshot(path=str(SHOTS / name), **kw)
 
-def open_results(page, seed, method='0.5.1'):
+def open_results(page, seed, method='0.5.2'):
     page.goto(URL)
     page.evaluate('s => sessionStorage.setItem("ideologyTestSession", s)', session(seed, method))
     page.reload()

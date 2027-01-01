@@ -1,7 +1,15 @@
 /* The changelog shown on the website, newest first. Add an entry for every
    version; scripts/validate.js checks it against CHANGELOG.md. */
 export const CHANGELOG = [
-  { version: 'v0.5.1', status: 'In development, not yet released', sections: {
+  { version: 'v0.5.2', status: '1 January 2027 · Public release, still in development, so changes can occur', sections: {
+    'In development': ['This version is public but is still being developed. Questions, features and results may change.'],
+    'Questions': ['25 questions reworded to be clearer and more neutral. Scoring directions and calculations are unchanged.', 'Draft explanations for 54 more questions, marked “Draft explanation”.', 'Questions now appear in a mixed order and in bold.'],
+    'Answering': ['Labelled, coloured answers on phones, with agreement first.', '“Slightly” is now “Somewhat”.', 'Auto-advance is on unless you turn it off.'],
+    'Results': ['Why each match fits, your furthest matches, a chart and a motto.', 'Open profiles from matches, and jump to each section.', 'Share a link, compare with a friend, and results saved on your device.', 'Downloadable images are now 9:16, with an EpochAxis watermark.'],
+    'Design and support': ['New trial name, EpochAxis.', 'Inclusive Sans font.', 'A “How it works” page.', 'Links for feedback, bug reports and voluntary support.'],
+    'Saved tests': ['A test saved in v0.5.0 or v0.5.1 keeps its original wording and scoring.']
+  } },
+  { version: 'v0.5.1', status: '31 December 2026', sections: {
     'Age of Empires (1871–1914)': ['A new era between the Age of Revolutions and the First World War, in both Explore pages, the “Your values” card and Historical Placement.', '14 ideologies and 34 people added, and existing entries linked to the era where there is a specific reason.', 'Timeline names open the ideology or person’s profile.'],
     'Historical countries': ['New “Closest Historical Countries” results on the “Your values” card and in their own section: the five closest states, and the closest in each era.', '86 state-and-period profiles, at least ten in every era, each with all 20 domains, reasons and sources. Most were not checked against their sources while being drafted.'],
     'Explore': ['The main page has one Explore button, with tabs for Ideologies, Countries, Philosophers and Politicians, and Values.', 'New Explore Countries page with every profile, by era or name.'],

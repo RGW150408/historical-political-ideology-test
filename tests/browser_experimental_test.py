@@ -32,7 +32,7 @@ def session(page, seed):
     r = random.Random(seed)
     length = list(SIZES)[seed % 4]
     ids = page.evaluate('async l => (await import("./js/selection.js")).selectQuestionIds(l)', length)
-    return {'method': '0.5.1', 'length': length, 'ids': ids, 'current': len(ids) - 1,
+    return {'method': '0.5.2', 'length': length, 'ids': ids, 'current': len(ids) - 1,
             'answers': [r.choice([-3, -2, -1, 0, 1, 2, 3]) for _ in ids], 'finished': True}
 
 def results(page, url, data):
@@ -61,7 +61,7 @@ with sync_playwright() as p:
         if seed % 2:  # mixed order, as the new version now serves questions
             pairs = list(zip(data['ids'], data['answers'])); random.Random(seed).shuffle(pairs)
             data['ids'], data['answers'] = map(list, zip(*pairs))
-        results(a, OLD, data); results(b, NEW, data)
+        results(a, OLD, {**data, 'method': '0.5.1'}); results(b, NEW, data)
         check(fingerprint(a) == fingerprint(b), f'results differ for seed {seed}')
     a.close(); b.close()
 

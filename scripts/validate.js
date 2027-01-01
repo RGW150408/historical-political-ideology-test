@@ -69,12 +69,17 @@ const originalHash = createHash('sha256').update(JSON.stringify([
 ])).digest('hex');
 if (originalHash !== '12c9015393b9e01114a8d8a80a07e0ae344053d6606ea5b8eb40213b2c366b51') fail('The v0.5.0 questions or keys are no longer reproduced');
 // The questions added for Extended are the same in both versions.
-// Hash updated for the rewording approved on 1 January 2027; keys did not change.
+// Hash is of the v0.5.2 wording; keys did not change.
 const addedHash = createHash('sha256').update(JSON.stringify([
   questions.slice(ORIGINAL_BANK_SIZE).map(q => [q.id, q.domain, q.text, q.help ?? '']),
   Object.entries(QUESTION_KEYS).map(([d, k]) => [d, k.slice(8)])
 ])).digest('hex');
 if (addedHash !== 'daeecebbc0bb3adf1a8089298761b25eaacdf358dfb1c4fb109f95e8274745ab') fail('Questions 161-320 or their keys have changed');
+
+// v0.5.1 sessions keep the wording they started with.
+const v051Hash = createHash('sha256').update(JSON.stringify(
+  questions.map(q => questionFor(q.id, '0.5.1')).map(q => [q.id, q.domain, q.text, q.help ?? '']))).digest('hex');
+if (v051Hash !== '827d408e0ba46c703ddef5c2a5aaa30b5f60621a3dafd9385cea698e22277226') fail('The v0.5.1 questions are no longer reproduced');
 
 // The approved directions of the 30 questions that were unscored in v0.5.0.
 const PLUS = [47, 68, 76, 84, 95, 105, 110, 111, 131, 144, 150, 158, 159];
