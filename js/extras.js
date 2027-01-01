@@ -51,8 +51,20 @@ export function saveResults() {
     return true;
   } catch { return false; }
 }
+/* Removing also stops this same result being saved again on a reload. */
+const REMOVED_KEY = 'epochaxisRemovedResults';
 export function forgetSaved() {
-  try { localStorage.removeItem(SAVED_KEY); } catch { /* nothing stored */ }
+  try {
+    const saved = JSON.parse(localStorage.getItem(SAVED_KEY));
+    const code = saved?.code ?? (current && encodeResults(current));
+    if (code) sessionStorage.setItem(REMOVED_KEY, code);
+    localStorage.removeItem(SAVED_KEY);
+  } catch { /* nothing stored */ }
+}
+/* Called when you finish your own test. False if nothing was saved. */
+export function autoSave() {
+  try { if (sessionStorage.getItem(REMOVED_KEY) === encodeResults(current)) return false; } catch { /* carry on */ }
+  return saveResults();
 }
 
 /* ---- Results extras -------------------------------------------------- */

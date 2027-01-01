@@ -183,9 +183,9 @@
       <button type="button" class="btn-secondary" id="compareTopBtn">Compare with your results</button>
       <button type="button" class="btn-secondary" id="downloadBtn">Download card image</button>
       <button type="button" class="btn-secondary own-only" id="shareBtn">Copy share link</button>
-      <button type="button" class="btn-secondary own-only" id="saveBtn">Save on this device</button>
       <button type="button" class="btn-secondary own-only" id="retakeTopBtn">Retake test</button>
       <input type="text" id="shareField" class="share-field hidden" readonly aria-label="Your share link">
+      <p class="saved-note own-only hidden" id="savedNote">Saved on this device · <button type="button" class="help-toggle inline-link" id="removeSavedBtn">Remove</button></p>
       <p class="subtle-note" id="actionStatus" role="status"></p>
     </div>
     <details class="chart-box" open><summary>Your scores at a glance</summary><div id="chartBody"></div></details>
@@ -262,7 +262,7 @@
   </ul>
 
   <h3>Sharing and saving (experimental)</h3>
-  <p>A share link carries your 20 scores in the part of the address that is not sent to the server. Anyone you give it to can read them. “Save on this device” keeps them in this browser until you press Forget.</p>
+  <p>A share link carries your 20 scores in the part of the address that is not sent to the server. Anyone you give it to can read them. When you finish a test, your results are saved in this browser automatically, until you press Remove or Forget. Anyone else using this browser can see them.</p>
   <p>Some explanations under “What does this mean?” are marked as drafts. They have not been reviewed.</p>
 
   <h3>How to read your results</h3>

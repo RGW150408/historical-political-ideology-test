@@ -124,7 +124,7 @@ with sync_playwright() as p:
             data = path.read_bytes()
             check(data[:8] == b'\x89PNG\r\n\x1a\n', f'{what}: not a PNG')
             width, height = struct.unpack('>II', data[16:24])
-            check(width == 1080 and 600 < height < 6000, f'{what}: {width}x{height}')
+            check(width == 1080 and height == 1920, f'{what}: {width}x{height}')
         no_overflow(page, 'after downloads')
         shot(page, f'{label}-results-full.png', full_page=True)
 
@@ -134,7 +134,9 @@ with sync_playwright() as p:
             const seen = [];
             const real = CanvasRenderingContext2D.prototype.fillText;
             CanvasRenderingContext2D.prototype.fillText = function (t, x, y) {
-                if (x < 0 || x + this.measureText(t).width > 1080 - 40 || y > this.canvas.height) seen.push(t);
+                // cards are scaled to fit 9:16, so check where the text really lands
+                const m = this.getTransform(), left = m.a * x + m.e, right = left + m.a * this.measureText(t).width;
+                if (left < 0 || right > 1080 - 20 || m.d * y + m.f > this.canvas.height) seen.push(t);
                 return real.call(this, t, x, y);
             };
             const long = 'An exceptionally long name of a federated commonwealth and empire ' + 'Unbrokenword'.repeat(12);

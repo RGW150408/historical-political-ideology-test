@@ -473,3 +473,32 @@ body.shared-view .own-only, body.shared-view #compareTopBtn, body.shared-view #c
 .match-why summary { cursor: pointer; color: #93c5fd; padding: .6rem 0; }
 .you-mark { position: absolute; top: -3px; width: 5px; height: 15px; margin-left: -2.5px; background: #fff; border: 1px solid #0f1419; border-radius: 3px; }
 .you-label { font-size: .76rem; color: #93c5fd; margin-bottom: .3rem; }
+
+/* ---- Tighter results, automatic saving, watermark ---------------------- */
+.card-mark { text-align: center; margin-top: .7rem; font-size: .68rem; font-weight: 700; letter-spacing: .06em; color: var(--muted); }
+.saved-note { width: 100%; text-align: center; font-size: .8rem; color: var(--muted); min-height: 0; }
+.saved-note.hidden { display: none; }
+.results-actions p.saved-note { min-height: 0; }
+.results-actions p#actionStatus:empty { display: none; }
+#results .results-header { margin-bottom: .6rem; }
+#results .results-nav { margin-bottom: .25rem; }
+#results .motto { margin-bottom: .5rem; }
+#results .results-actions { gap: .4rem; margin-bottom: .75rem; }
+#results .chart-box { padding: .75rem .9rem; margin-bottom: .75rem; }
+#results .chart-row { margin-top: .5rem; }
+#results .chart-track { margin-top: .2rem; margin-bottom: .2rem; }
+#results .value-breakdown { padding: .8rem .9rem; margin-bottom: 0; }
+#results .section-title { margin: 1rem 0 .35rem; }
+#results .subtle-note { margin-top: .2rem; margin-bottom: .4rem; }
+#results .subtle-note:empty { display: none; }
+#results .match-row { margin-bottom: .3rem; }
+#results .match-why summary { padding: .35rem 0; }
+#results .timeline .period-card, #results .person-card, #results .country-card { padding: .7rem .85rem; margin-bottom: .5rem; }
+#results .section-download { margin-top: .4rem; }
+#results .section-download:has(> .hidden:only-child) { display: none; }
+#results .restart { margin-top: .6rem; }
+#results .results-actions { display: grid; grid-template-columns: 1fr 1fr; max-width: 620px; margin-left: auto; margin-right: auto; }
+#results .results-actions > p, #results .results-actions > .share-field { grid-column: 1 / -1; }
+#results .results-actions button:not(.inline-link) { padding: .55rem .5rem; font-size: .85rem; min-height: 2.75rem; }
+#results .results-actions > #copyBtn { grid-column: 1 / -1; }
+body.shared-view #results .results-actions > button:not(.own-only) { grid-column: 1 / -1; }

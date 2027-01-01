@@ -3,6 +3,7 @@
 Run: python3 tests/browser_experimental_test.py <path-to-original-project> [screenshot-dir]"""
 import functools, http.server, json, random, sys, threading
 from pathlib import Path
+import pathlib
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -177,7 +178,14 @@ with sync_playwright() as p:
     for sel in ['#peopleMatches button.era-link >> nth=0', '#countryMatches button.era-link >> nth=0']:
         page.click(sel)
         check(page.locator('#profile .you-mark').count() > 0, f'your score on {sel}'); page.keyboard.press('Escape')
-    page.click('#saveBtn'); page.click('#shareBtn'); link = page.input_value('#shareField')
+    check(page.locator('#saveBtn').count() == 0, 'no save button')
+    check(visible(page, '#savedNote'), 'saved automatically')
+    check('EpochAxis' in page.inner_text('#valuesCard .card-mark'), 'watermark on card')
+    for button in ['downloadBtn', 'downloadIdeologiesBtn', 'downloadPlacementBtn', 'downloadPeopleBtn', 'downloadCountriesBtn']:
+        with page.expect_download() as info: page.click('#' + button)
+        png = pathlib.Path(info.value.path()).read_bytes()
+        check((int.from_bytes(png[16:20], 'big'), int.from_bytes(png[20:24], 'big')) == (1080, 1920), f'{button} is 9:16')
+    page.click('#shareBtn'); link = page.input_value('#shareField')
     page.fill('#friendInput', link); page.click('#friendBtn')
     check('100% similar' in page.inner_text('#friendResult'), 'own link compares as identical')
     for bad in ['', 'nonsense', '#r=0.5.1~<img src=x onerror=alert(1)>', '#r=9.9~' + '_'.join('1' * 20), '#r=0.5.1~' + '_'.join(['9'] * 20)]:
@@ -194,6 +202,11 @@ with sync_playwright() as p:
     check(strip(page) == strip(other), 'saved results match')
     other.goto(NEW); other.click('#forgetSavedBtn'); check(not visible(other, '#savedBox'), 'forgotten')
     check(other.evaluate('localStorage.getItem("epochaxisSavedResults")') is None, 'removed from storage')
+    page.click('#removeSavedBtn'); page.reload(); page.wait_for_selector('#topMatches .match-row')
+    check(page.evaluate('localStorage.getItem("epochaxisSavedResults")') is None and not visible(page, '#savedNote'), 'removed results stay removed')
+    fresh = browser.new_context(); guest = fresh.new_page(); guest.goto(link); guest.wait_for_selector('#topMatches .match-row')
+    check(guest.evaluate('localStorage.getItem("epochaxisSavedResults")') is None and not visible(guest, '#savedNote'), 'shared results are never saved')
+    fresh.close()
     check(not errors, f'errors in new features: {errors}')
     ctx.close()
 

@@ -1,4 +1,4 @@
-import { startTest, resumeTest, showScores, compareResults, clearSession, toggleHelp, selectAnswer, nextQuestion, prevQuestion, isLastQuestion } from './quiz.js';
+import { startTest, resumeTest, showScores, showSavedNote, compareResults, clearSession, toggleHelp, selectAnswer, nextQuestion, prevQuestion, isLastQuestion } from './quiz.js';
 import { initQuestionControls, cancelAutoAdvance } from './questionView.js';
 import { initResultsControls } from './resultsView.js';
 import {
@@ -10,7 +10,7 @@ import { countryDetailHTML, renderCountries, closeCountry, closeCountries } from
 import { openTab, showExploreTabs } from './exploreTabs.js';
 import { closeValues, showValue } from './valuesView.js';
 import { openChangelog, closeChangelog } from './changelogView.js';
-import { decodeResults, shareLink, saveResults, loadSaved, forgetSaved, compareFriend, markProfile } from './extras.js';
+import { decodeResults, shareLink, loadSaved, forgetSaved, compareFriend, markProfile } from './extras.js';
 
 /* Shared helpers */
 export function escapeHTML(value) {
@@ -132,7 +132,7 @@ const showSavedBox = () => {
   document.getElementById('savedBox').classList.toggle('hidden', !saved);
   if (saved) document.getElementById('savedDate').textContent = saved.date;
 };
-on('saveBtn', 'click', () => { say(saveResults() ? 'Saved on this device. Others using this browser can see them.' : 'This browser would not save them.'); showSavedBox(); });
+on('removeSavedBtn', 'click', () => { forgetSaved(); showSavedNote(false); showSavedBox(); say('Removed from this device.'); });
 on('viewSavedBtn', 'click', () => {
   const saved = loadSaved();
   if (saved) showScores(saved.scores, saved.method, `Saved results · ${saved.date}`);

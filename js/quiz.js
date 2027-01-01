@@ -12,7 +12,7 @@ import { closestPeople } from './people.js';
 import { renderResults } from './resultsView.js';
 import { renderScale, renderProgress, showReadout, cancelAutoAdvance } from './questionView.js';
 import { HELP_DRAFTS } from '../data/help-drafts.js';
-import { renderExtras, currentResults } from './extras.js';
+import { renderExtras, currentResults, autoSave } from './extras.js';
 
 const STORAGE_KEY = 'ideologyTestSession';
 
@@ -151,6 +151,12 @@ export function showResults() {
   const versionLine = `${TEST_LENGTHS[length].name} version · ${ids.length} questions` +
     (unknown ? ` · ${unknown} answered “Don’t know”` : '');
   showScores(computeDomainScores(answers, ids, method), method, versionLine);
+  showSavedNote(autoSave());
+}
+
+/* The one line that says your results are kept on this device. */
+export function showSavedNote(saved) {
+  document.getElementById('savedNote').classList.toggle('hidden', !saved);
 }
 
 /* Draws the results for a set of domain scores: yours, saved or shared. */
@@ -170,5 +176,6 @@ export function showScores(scores, method, versionLine) {
     countries: closestCountries(scores, 5), countryEras: enough ? countriesByEra(scores, periods) : [], thinkers: enough ? eraThinkers(scores, periods) : []
   });
   renderExtras({ scores, method, enough, candidates, top });
+  showSavedNote(false);
   window.scrollTo({top:0, behavior:'smooth'});
 }
