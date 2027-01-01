@@ -1,6 +1,6 @@
-/* EXPERIMENTAL DRAFTS, not yet reviewed. Short explanations of terms, shown only
-   where a question has no help of its own. Kept apart from questions.js so they
-   can be edited or removed without touching the question bank. */
+/* Short explanations of terms, shown only where a question has no help of its
+   own. Approved by the creator on 1 January 2027. Kept apart from questions.js
+   so they can be edited without touching the question bank. */
 export const HELP_DRAFTS = {
   1: '“Private ownership” means a business belongs to private individuals or investors, such as its founders or shareholders, rather than to the government, the public or its workers. “The exception rather than the rule” means most large businesses would be owned in some other way, with private ownership allowed only in some cases.',
   2: 'This is about who should own the things used to make goods and services, such as factories, machinery and farmland, not personal belongings or your home. “Private owners” are individuals or companies. Running something “efficiently” means getting more out of the same money, time and materials.',

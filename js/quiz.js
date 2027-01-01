@@ -90,7 +90,7 @@ export function renderQuestion() {
   renderProgress(current, ids.length, answeredCount());
 
   const draft = !q.help && method === METHOD_VERSION ? HELP_DRAFTS[ids[current]] : '';
-  const help = q.help || (draft ? `${draft} (Draft explanation.)` : '');
+  const help = q.help || (draft || '');
   document.getElementById('helpText').textContent = help;
   document.getElementById('helpText').classList.add('hidden');
   document.getElementById('helpToggle').setAttribute('aria-expanded', 'false');

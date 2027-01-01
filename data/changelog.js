@@ -3,7 +3,7 @@
 export const CHANGELOG = [
   { version: 'v0.5.2', status: '1 January 2027 · Public release, still in development, so changes can occur', sections: {
     'In development': ['This version is public but is still being developed. Questions, features and results may change.'],
-    'Questions': ['25 questions reworded to be clearer and more neutral. Scoring directions and calculations are unchanged.', 'Draft explanations for 54 more questions, marked “Draft explanation”.', 'Questions now appear in a mixed order and in bold.'],
+    'Questions': ['25 questions reworded to be clearer and more neutral. Scoring directions and calculations are unchanged.', 'Explanations for 54 more questions.', 'Questions now appear in a mixed order and in bold.'],
     'Answering': ['Labelled, coloured answers on phones, with agreement first.', '“Slightly” is now “Somewhat”.', 'Auto-advance is on unless you turn it off.'],
     'Results': ['Why each match fits, your furthest matches, a chart and a motto.', 'Open profiles from matches, and jump to each section.', 'Share a link, compare with a friend, and results saved on your device.', 'Downloadable images are now 9:16, with an EpochAxis watermark.'],
     'Design and support': ['New trial name, EpochAxis.', 'Inclusive Sans font.', 'A “How it works” page.', 'Links for feedback, bug reports and voluntary support.'],
