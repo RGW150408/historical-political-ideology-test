@@ -372,7 +372,8 @@ export const HISTORY = {
 "emergenceYear": 1958,
 "origins": "Pan-Africanism; communal traditions",
 "emergence": "Independence-era leaders (Senghor, Nkrumah, Nyerere)",
-"development": "1960s"
+"development": "1960s",
+"note": "It names different programmes under leaders such as Nyerere, Nkrumah and Senghor, who disagreed on class and Marxism. Much of the record is state and party writing, and practice often differed from it."
 },
 "islamic-socialism": {
 "originYear": 1870,
@@ -380,49 +381,55 @@ export const HISTORY = {
 "origins": "Islamic reformism and social justice teaching",
 "emergence": "Currents in Russia and South Asia after 1917",
 "development": "Pakistan, Libya, Iran, 1960s–70s",
-"note": "Early history is fragmented."
+"note": "Its early history is fragmented, and the label covers thinkers and governments from South Asia to North Africa and Iran with different views on religion and the state."
 },
 "christian-socialism": {
 "originYear": 1650,
 "emergenceYear": 1848,
 "origins": "Early Christian communalism; radical sects",
 "emergence": "Maurice and Kingsley in England (1848)",
-"development": "Spread across Europe and North America"
+"development": "Spread across Europe and North America",
+"note": "It spans churches and countries from the 1840s onwards, from Maurice’s cooperative reformism to far more radical versions, so there is no single programme."
 },
 "liberation-theology": {
 "originYear": 1891,
 "emergenceYear": 1968,
 "origins": "Catholic social teaching",
 "emergence": "Medellín conference (1968); Gutiérrez (1971)",
-"development": "Latin America, 1970s–80s"
+"development": "Latin America, 1970s–80s",
+"note": "It is first a way of doing theology, not a party programme. Its authors differ, the Vatican disputed parts of it, and it says little about some areas such as technology or foreign policy."
 },
 "socialist-feminism": {
 "originYear": 1825,
 "emergenceYear": 1970,
 "origins": "Owenite feminism; Engels; Zetkin",
 "emergence": "Second-wave theory, c.1970",
-"development": "1970s–80s"
+"development": "1970s–80s",
+"note": "Socialist and Marxist feminists have disagreed on whether patriarchy and capitalism are one system or two, and no government has applied the theory as a whole."
 },
 "radical-feminism": {
 "originYear": 1949,
 "emergenceYear": 1968,
 "origins": "Beauvoir and earlier feminism",
 "emergence": "US groups, late 1960s",
-"development": "1970s"
+"development": "1970s",
+"note": "It grew from many small groups from the late 1960s that split over sexuality, separatism and work with the left, and it says much more about gender than about economics or foreign affairs."
 },
 "intersectional-feminism": {
 "originYear": 1851,
 "emergenceYear": 1989,
 "origins": "Black feminist thought; Combahee River Collective (1977)",
 "emergence": "Crenshaw coins 'intersectionality' (1989)",
-"development": "2000s onwards"
+"development": "2000s onwards",
+"note": "Intersectionality began as a way of analysing overlapping discrimination, not a political programme, so economic and state positions are inferred and vary among those who use it."
 },
 "eco-feminism": {
 "originYear": 1960,
 "emergenceYear": 1974,
 "origins": "Environmental and feminist movements",
 "emergence": "d'Eaubonne coins the term (1974)",
-"development": "1980s onwards"
+"development": "1980s onwards",
+"note": "It is an umbrella for different and sometimes incompatible positions, including debates over essentialism and spirituality."
 },
 "left-wing-populism": {
 "originYear": 1870,
@@ -430,42 +437,47 @@ export const HISTORY = {
 "origins": "Narodniks; US agrarian radicalism",
 "emergence": "US People's Party (1892)",
 "development": "Latin America; revival after 2008",
-"note": "'Populism' is a contested category."
+"note": "Scholars disagree on what populism is and whether it is an ideology or a style, and left-populist parties range from social democracy to socialism."
 },
 "progressivism": {
 "originYear": 1750,
 "emergenceYear": 1890,
 "origins": "Enlightenment idea of progress",
 "emergence": "US and European reform era, c.1890–1920",
-"development": "New Deal and later"
+"development": "New Deal and later",
+"note": "Many historians reject the idea of one Progressive movement. The term also means something different today than in the United States of 1890 to 1920."
 },
 "deep-ecology": {
 "originYear": 1850,
 "emergenceYear": 1973,
 "origins": "Romanticism; Thoreau; Leopold",
 "emergence": "Næss (1973)",
-"development": "1980s environmental movement"
+"development": "1980s environmental movement",
+"note": "Its supporters share a short platform but rest it on very different philosophies and religions, and the platform leaves most economic and government questions open."
 },
 "degrowth": {
 "originYear": 1972,
 "emergenceYear": 2002,
 "origins": "Limits to Growth; Gorz; Georgescu-Roegen",
 "emergence": "French décroissance, early 2000s",
-"development": "Academic field since 2008"
+"development": "Academic field since 2008",
+"note": "It is a young research field and movement, with debate over policy and how a transition would happen. No country has adopted it, so there is no practical record."
 },
 "solarpunk": {
 "originYear": 1970,
 "emergenceYear": 2008,
 "origins": "Ecotopian fiction; appropriate technology",
 "emergence": "Online essays from 2008",
-"development": "2014 onwards"
+"development": "2014 onwards",
+"note": "It began around 2008 as fiction, art and online writing. It has no organisation, founder or record of government, so most political scores are interpretation."
 },
 "anti-globalization": {
 "originYear": 1970,
 "emergenceYear": 1994,
 "origins": "Dependency theory; anti-IMF protest",
 "emergence": "Zapatista rising (1994)",
-"development": "Seattle (1999) and social forums"
+"development": "Seattle (1999) and social forums",
+"note": "It was a loose coalition with members from reformist to revolutionary, many of whom rejected the “anti-globalisation” label, and it had no single programme."
 },
 "left-libertarianism": {
 "originYear": 1850,
@@ -473,7 +485,7 @@ export const HISTORY = {
 "origins": "Déjacque; Georgist and individualist thought",
 "emergence": "Current English-language usage from the 1970s",
 "development": "Steiner, Vallentyne from the 1990s",
-"note": "The term has several distinct meanings."
+"note": "The term has at least two main meanings, anti-authoritarian left currents and a philosophical theory of shared natural resources, which differ on markets and the state."
 },
 "social-democracy": {
 "originYear": 1848,
