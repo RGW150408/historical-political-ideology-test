@@ -1219,3 +1219,107 @@ W: The Limits of State Action; writings on language and education.
 P: He reorganised Prussian schooling and founded the University of Berlin. John Stuart Mill drew on him.
 D: As an official he accepted a larger state role in education than his early treatise allowed.
 S: Liberty and individuality drive his scores.
+
+@richard-cobden
+B: Born in Sussex in 1804 into a farming family, Cobden made money in the Manchester calico trade.
+I: Free trade raises living standards and binds nations in peace. Britain should stay out of foreign quarrels and cut military spending.
+W: England, Ireland and America; Russia; political speeches.
+P: He led the Anti-Corn Law League and negotiated the 1860 trade treaty with France.
+D: His views stayed consistent, even when opposing war made him unpopular.
+S: Free trade and peace drive his scores.
+
+@friedrich-list
+B: Born in Reutlingen in 1789, List taught briefly at Tübingen, was jailed for his reform activity and spent years in the United States.
+I: Nations develop in stages. Protection builds productive powers that free trade alone would not.
+W: Outlines of American Political Economy; The National System of Political Economy.
+P: He promoted a German customs union and railways. Developmental economists drew on him.
+D: American experience sharpened his case for protection.
+S: National development drives his scores.
+
+@carl-menger
+B: Born in Galicia in 1840, Menger studied law, worked as a journalist and civil servant and became a professor in Vienna.
+I: Value comes from the importance people give to goods, not the labour in them. Institutions such as money can arise without design.
+W: Principles of Economics; Investigations into Method.
+P: He tutored Crown Prince Rudolf and founded a school that later included Mises and Hayek.
+D: His interest moved from price theory to method.
+S: He wrote little on politics, so many scores are low confidence.
+
+@robert-nozick
+B: Born in Brooklyn in 1938, Nozick held socialist views as a student before turning libertarian, and taught mainly at Harvard.
+I: People have rights that the state may not override. Holdings are just if acquired and transferred justly.
+W: Anarchy, State, and Utopia; Philosophical Explanations; The Examined Life.
+P: He shaped libertarian thought and the debate with John Rawls.
+D: He later voiced reservations about parts of his earlier libertarianism.
+S: Scores reflect his 1974 book.
+
+@jose-marti
+B: Born in Havana in 1853, Martí was imprisoned as a youth for independence sympathies and spent much of his life in exile.
+I: Cuba should be free of both Spain and the United States, in a republic with all and for the good of all.
+W: Our America; Simple Verses; the Manifesto of Montecristi.
+P: He founded the Cuban Revolutionary Party and died in battle in 1895.
+D: Long residence in the United States deepened his fear of its expansion.
+S: Anti-colonialism and equality drive his scores. Rival Cuban traditions both claim him.
+
+@augusto-pinochet
+B: Born in Valparaíso in 1915, Pinochet made a career in the army and led the 1973 coup against Allende.
+I: His government joined anti-communism and military order with economics drawn from Chicago-trained advisers.
+W: Memoirs and speeches rather than theory.
+P: He ruled until 1990, stayed army chief until 1998 and was later arrested in London.
+D: Economic policy moved quickly towards free markets after 1975.
+S: Repression and market reform drive his scores.
+
+@muammar-gaddafi
+B: Born near Sirte around 1942 to a Bedouin family, Gaddafi seized power as a young officer in 1969.
+I: Parliaments and parties falsify democracy. People should rule through congresses and committees in a socialism rooted in religion and custom.
+W: The Green Book.
+P: He ruled until the 2011 uprising, in which he was killed.
+D: He began as an Arab nationalist, announced his own theory and later turned towards Africa.
+S: Scores weigh practice over the Green Book's claims.
+
+@tony-blair
+B: Born in Edinburgh in 1953 and raised mainly in Durham, Blair was a barrister before entering Parliament in 1983.
+I: Social justice can be pursued through markets, public service reform, rights and responsibilities.
+W: Speeches, The Third Way pamphlet and A Journey.
+P: He won three general elections. The Iraq War remains the most disputed decision.
+D: He moved Labour towards the centre, and foreign policy became more interventionist in office.
+S: Scores describe the record in government.
+
+@salvador-allende
+B: Born in Valparaíso in 1908, Allende trained as a doctor and helped found the Chilean Socialist Party.
+I: Chile could move to socialism peacefully, keeping elections and legality.
+W: Speeches and health policy writing.
+P: He was deputy, minister and senator before winning the presidency. He died during the coup.
+D: His commitment to an electoral road stayed constant.
+S: Socialism and democracy drive his scores.
+
+@hugo-chavez
+B: Born in Sabaneta in 1954 to schoolteachers, Chávez became an army officer and led a failed coup in 1992.
+I: Bolivarian patriotism, popular participation and a socialism of the twenty-first century.
+W: Speeches and broadcasts.
+P: He was president from 1999 until his death, briefly ousted in 2002.
+D: He moved from a broad reform platform to declared socialism.
+S: Redistribution and presidential power drive his scores.
+
+@william-beveridge
+B: Born in Bengal in 1879, Beveridge was a civil servant, director of the London School of Economics and briefly a Liberal MP.
+I: Want, disease, ignorance, squalor and idleness can be attacked through social insurance and full employment.
+W: Unemployment; Social Insurance and Allied Services; Full Employment in a Free Society.
+P: His report guided the post-war Labour government.
+D: He moved towards a larger state role in the 1940s.
+S: Welfare planning drives his scores.
+
+@suharto
+B: Born in Java in 1921, Suharto served in colonial and Japanese-era forces before rising in the Indonesian army.
+I: The New Order put stability and development first, under the state ideology of Pancasila.
+W: Speeches and an authorised autobiography.
+P: He ruled for over three decades and resigned during the 1998 financial crisis.
+D: Rule became more personal and corrupt over time.
+S: Authoritarian rule and development drive his scores.
+
+@george-w-bush
+B: Born in Connecticut in 1946 and raised in Texas, Bush worked in oil and baseball before becoming governor of Texas.
+I: Compassionate conservatism joined lower taxes and social conservatism with education reform, and security was pursued assertively after 2001.
+W: A Charge to Keep; Decision Points.
+P: He was president from 2001 to 2009.
+D: The September 2001 attacks shifted his focus to war and security.
+S: Scores describe the record in office.
