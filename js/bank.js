@@ -1,6 +1,7 @@
 /* The questions and scoring directions of each method version. */
 import { questions, QUESTION_KEYS } from '../data/questions.js';
 import { V050_UNSCORED, V050_WORDING } from '../data/questions-v050.js';
+import { EARLIER_WORDING } from '../data/questions-before-rewording.js';
 import { METHOD_VERSION } from './version.js';
 
 /* Scoring direction by question id, taken from the question's position within
@@ -14,6 +15,10 @@ for (const q of questions) {
 }
 
 const v050 = new Map(current);
+for (const [id, wording] of Object.entries(EARLIER_WORDING)) {
+  const { question, key } = current.get(Number(id));
+  v050.set(Number(id), { question: { id: question.id, domain: question.domain, ...wording }, key });
+}
 for (const id of V050_UNSCORED) {
   const { question } = current.get(id);
   const { text, help } = V050_WORDING[id] ?? question;

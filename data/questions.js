@@ -7,13 +7,13 @@
 export const questions = [
   // 1. Economics (1-8)
   {id:1, domain:"Economics", text:"Private ownership of large businesses should be the exception rather than the rule."},
-  {id:2, domain:"Economics", text:"Businesses, factories and land used for production are usually run more fairly and efficiently by private owners than by the government or the public."},
-  {id:3, domain:"Economics", text:"Markets with few or no government rules usually produce results that work well and are morally acceptable.", help:"A \"market\" here means people and businesses freely buying, selling and setting prices."},
-  {id:4, domain:"Economics", text:"Big gaps in wealth and income are a natural, and often good, part of a free society."},
+  {id:2, domain:"Economics", text:"Businesses, factories and land used for production are usually run more efficiently by private owners than by the government or the public."},
+  {id:3, domain:"Economics", text:"Markets with few or no government rules usually produce good results.", help:"A \"market\" here means people and businesses freely buying, selling and setting prices."},
+  {id:4, domain:"Economics", text:"Big gaps in wealth and income are a natural part of a free society."},
   {id:5, domain:"Economics", text:"Workers should have a formal right to share in major decisions at the companies where they work.", help:"For example, employees voting for some members of the company's board."},
   {id:6, domain:"Economics", text:"It is fair for the government to take a large share of some people's private income and use it for social goals.", help:"This is often called \"redistribution\", for example using taxes to pay for benefits or public services."},
   {id:7, domain:"Economics", text:"In a complex modern economy, skilled government planning can work better than leaving things to the market.", help:"\"Government planning\" means officials deciding what is produced and where resources go, instead of this being settled by buying and selling."},
-  {id:8, domain:"Economics", text:"Being able to pass large fortunes to your children with very little tax is an important part of a free society."},
+  {id:8, domain:"Economics", text:"A free society should let people pass large fortunes to their children while paying little or no tax."},
 
   // 2. Resource Management (9-16)
   {id:9, domain:"Resource Management", text:"The use of natural resources, such as water, timber and oil, should mainly be decided by market prices.", help:"When something becomes scarce its price rises, which affects who uses it and how much."},
@@ -69,7 +69,7 @@ export const questions = [
   {id:49, domain:"Technology", text:"Technology is the main source of human progress, and its development should be sped up, not slowed down."},
   {id:50, domain:"Technology", text:"New technologies should be introduced only after carefully checking their effects on society and ethics.", help:"\"Ethics\" means questions about what is right and wrong."},
   {id:51, domain:"Technology", text:"Experts or democratic debate, not just the market, should guide how technology develops.", help:"For example, a public body or a citizens' vote helping decide which research gets priority."},
-  {id:52, domain:"Technology", text:"People who resist major new technology are usually driven by fear or self-interest rather than good sense."},
+  {id:52, domain:"Technology", text:"Resistance to major new technology is usually unjustified."},
   {id:53, domain:"Technology", text:"Some powerful technologies, such as advanced AI, genetic engineering and mass surveillance, need strict public control or a ban.", help:"\"Genetic engineering\" means changing the genes of living things. \"Mass surveillance\" means monitoring large numbers of people."},
   {id:54, domain:"Technology", text:"People should stay in charge of history, and technology should serve human nature, not fundamentally change it.", help:"An example of changing human nature would be altering genes to change human abilities."},
   {id:55, domain:"Technology", text:"A society that falls behind in technology will eventually lose its political and economic independence."},
@@ -78,7 +78,7 @@ export const questions = [
   // 8. Social Control (57-64)
   {id:57, domain:"Social Control", text:"Keeping order and preventing crime can justify major limits on personal freedom."},
   {id:58, domain:"Social Control", text:"The government can rightly monitor people and collect data about them to protect the public."},
-  {id:59, domain:"Social Control", text:"Employers and public bodies should not penalise lawful things people do in their own time."},
+  {id:59, domain:"Social Control", text:"People should be free to do lawful things in their own time without penalty from employers or public bodies."},
   {id:60, domain:"Social Control", text:"The government should discourage or punish lifestyles and behaviour that it believes damage social unity."},
   {id:61, domain:"Social Control", text:"Free speech should protect even views that most people find deeply offensive or dangerous."},
   {id:62, domain:"Social Control", text:"The justice system should clearly put helping offenders change and rejoin society ahead of punishing them."},
@@ -98,7 +98,7 @@ export const questions = [
   // 10. Philosophical Values (73-80)
   {id:73, domain:"Philosophical Values", text:"People mainly act on reason and interests that can be worked out, and better institutions can improve how they behave.", help:"\"Institutions\" are lasting organisations and systems, such as schools, courts and laws."},
   {id:74, domain:"Philosophical Values", text:"Human nature mostly cannot be changed, so political plans that ignore its limits will fail."},
-  {id:75, domain:"Philosophical Values", text:"History is generally moving towards improvement, and political action should help it get there faster."},
+  {id:75, domain:"Philosophical Values", text:"History is generally moving towards improvement."},
   {id:76, domain:"Philosophical Values", text:"Thinking things through is a better guide to how to live than following custom."},
   {id:77, domain:"Philosophical Values", text:"Keeping order, continuity and past achievements matters more than making radical changes.", help:"\"Radical\" means very large and fundamental."},
   {id:78, domain:"Philosophical Values", text:"Conflict and struggle will always be part of human life, and trying to end them completely is unrealistic."},
@@ -119,7 +119,7 @@ export const questions = [
   {id:89, domain:"Praxis", text:"Gradual change through existing institutions is almost always better than a sudden revolution."},
   {id:90, domain:"Praxis", text:"When existing institutions are deeply unjust, breaking the law or starting a revolution can be justified."},
   {id:91, domain:"Praxis", text:"The best way to bring political change is to win control of the government and use its powers."},
-  {id:92, domain:"Praxis", text:"Creating new organisations and ways of life outside the mainstream matters more than gaining government power.", help:"For example, setting up community-run schools or cooperatives."},
+  {id:92, domain:"Praxis", text:"Building alternatives outside the mainstream matters more than gaining government power.", help:"For example, setting up community-run schools or cooperatives."},
   {id:93, domain:"Praxis", text:"Sticking to clear and consistent political ideas is more important than making practical compromises."},
   {id:94, domain:"Praxis", text:"Success in politics requires being willing to team up with people who do not share all your principles."},
   {id:95, domain:"Praxis", text:"Organised parties or movements with clear leaders and discipline are the most effective way to achieve political change."},
@@ -140,7 +140,7 @@ export const questions = [
   {id:106, domain:"Political Economy", text:"A competitive market economy with a suitable legal framework is the most reliable source of prosperity and freedom.", help:"This means businesses compete freely while laws set ground rules, for example against fraud."},
   {id:107, domain:"Political Economy", text:"The government should actively shape how the economy is built, not just make minor rules.", help:"For example, choosing industries to develop and investing in them."},
   {id:108, domain:"Political Economy", text:"Large private companies have too much power over how people live and work."},
-  {id:109, domain:"Political Economy", text:"All economic value comes from work, so people who do not work should not control what workers produce.", help:"This idea concerns, for example, whether owners who do not do the work should control its results and profits."},
+  {id:109, domain:"Political Economy", text:"People who do no work in a business should not control what its workers produce.", help:"This idea concerns, for example, whether owners who do not do the work should control its results and profits."},
   {id:110, domain:"Political Economy", text:"Investors should be free to move money wherever it earns the best return, at home or abroad."},
   {id:111, domain:"Political Economy", text:"Making money by trading shares and other assets is as worthwhile as making goods."},
   {id:112, domain:"Political Economy", text:"Those who work in a business should have a right to a share of its profits."},
@@ -157,7 +157,7 @@ export const questions = [
 
   // 16. Equality and Hierarchy (121-128)
   {id:121, domain:"Equality and Hierarchy", text:"All adult citizens should have equal political rights and be treated equally by the law."},
-  {id:122, domain:"Equality and Hierarchy", text:"Natural differences in talent, character and ambition make major social ranking unavoidable and often good."},
+  {id:122, domain:"Equality and Hierarchy", text:"Natural differences in talent, character and ambition make major social ranks unavoidable."},
   {id:123, domain:"Equality and Hierarchy", text:"Making different groups end up with equal results is a proper and important political goal.", help:"This is often called \"equality of outcome\", for example groups having similar average incomes."},
   {id:124, domain:"Equality and Hierarchy", text:"Society should publicly recognise and reward excellence, even if this leads to visible inequality."},
   {id:125, domain:"Equality and Hierarchy", text:"Inherited status and unearned advantages are among the biggest barriers to a fair society.", help:"For example, advantages that come from the family you are born into."},
@@ -173,12 +173,12 @@ export const questions = [
   {id:133, domain:"Governance and Democracy", text:"Complex technical issues are better decided by experts than by public votes or elected politicians."},
   {id:134, domain:"Governance and Democracy", text:"Leaders should be chosen for proven ability, even by methods other than elections."},
   {id:135, domain:"Governance and Democracy", text:"Given real power and good information, the people as a whole can govern themselves wisely."},
-  {id:136, domain:"Governance and Democracy", text:"Most people lack the knowledge, time or interest to take a meaningful part in complex government."},
+  {id:136, domain:"Governance and Democracy", text:"Taking a real part in complex government needs more knowledge and time than most people have."},
 
   // 18. Historical Outlook (137-144)
-  {id:137, domain:"Historical Outlook", text:"History has an overall direction of improvement that we can understand and speed up."},
+  {id:137, domain:"Historical Outlook", text:"Political action can speed up society’s progress."},
   {id:138, domain:"Historical Outlook", text:"The past had examples of order and excellence that we have largely lost and should try to bring back."},
-  {id:139, domain:"Historical Outlook", text:"Today's values are not clearly better than those of earlier ages."},
+  {id:139, domain:"Historical Outlook", text:"The values of earlier ages were at least as good as today’s."},
   {id:140, domain:"Historical Outlook", text:"Struggle between social classes is the main force behind historical change.", help:"\"Social classes\" are groups with different economic positions, such as landowners, business owners and workers."},
   {id:141, domain:"Historical Outlook", text:"Reviving what earlier generations did well is more promising than inventing something new."},
   {id:142, domain:"Historical Outlook", text:"The modern age is a major, and mostly positive, break from earlier ways of life."},
@@ -206,13 +206,13 @@ export const questions = [
   {id:160, domain:"Political Change", text:"Politics should aim to create a new kind of person and way of life, not just run things better."},
 
   // 1. Economics (161-168), Extended only
-  {id:161, domain:"Economics", text:"Electricity, water and railways would generally serve people better if run by competing private firms."},
+  {id:161, domain:"Economics", text:"Competing private firms generally provide electricity, water and railways better than a public provider."},
   {id:162, domain:"Economics", text:"Large industries that whole communities depend on should be publicly owned."},
   {id:163, domain:"Economics", text:"People who start and risk their own money in businesses should keep most of the rewards, however large."},
   {id:164, domain:"Economics", text:"The government should be able to limit the prices of basic goods when they become unaffordable.", help:"For example, capping the price of bread, fuel or rent."},
   {id:165, domain:"Economics", text:"Essential services such as healthcare and basic housing should be provided outside the profit system."},
   {id:166, domain:"Economics", text:"Lowering taxes on business usually leaves ordinary people better off over time."},
-  {id:167, domain:"Economics", text:"Competition between private providers would improve schools and hospitals more than public management would."},
+  {id:167, domain:"Economics", text:"Competing private providers generally run schools and hospitals better than public bodies do."},
   {id:168, domain:"Economics", text:"Businesses owned and run jointly by their workers should become the normal form of enterprise."},
 
   // 2. Resource Management (169-176), Extended only
@@ -231,23 +231,23 @@ export const questions = [
   {id:179, domain:"Culture", text:"A society gains more than it loses when many different ways of life exist side by side."},
   {id:180, domain:"Culture", text:"Schools should give pride of place to the classic works and inherited values of their own civilisation."},
   {id:181, domain:"Culture", text:"Traditional ideas about family life have lasted because they generally work well."},
-  {id:182, domain:"Culture", text:"Many recent cultural changes have lowered standards."},
-  {id:183, domain:"Culture", text:"Official institutions should give no special place to a country's traditional religion."},
-  {id:184, domain:"Culture", text:"Children should not be raised to expect different roles because of their sex."},
+  {id:182, domain:"Culture", text:"Many recent cultural changes have lowered standards of behaviour and taste."},
+  {id:183, domain:"Culture", text:"Official institutions should treat all religions, and having none, equally."},
+  {id:184, domain:"Culture", text:"Boys and girls should be raised to expect the same roles."},
 
   // 4. Authority (185-192), Extended only
   {id:185, domain:"Authority", text:"Positions of power should rotate or have strict time limits so that no one holds them for long."},
   {id:186, domain:"Authority", text:"In an emergency, leaders should be able to act first and seek approval afterwards."},
   {id:187, domain:"Authority", text:"Every person in power should face courts or assemblies that can block their decisions."},
   {id:188, domain:"Authority", text:"A single clear source of final authority is better than power divided among competing bodies."},
-  {id:189, domain:"Authority", text:"Too much questioning of those in charge makes it hard for a society to get anything done."},
+  {id:189, domain:"Authority", text:"Too much questioning of leaders makes it hard for a society to carry out important tasks."},
   {id:190, domain:"Authority", text:"People are right to refuse an order they believe is seriously wrong, even from a lawful superior."},
   {id:191, domain:"Authority", text:"Workplaces and organisations would be better if managers were chosen by those they manage."},
   {id:192, domain:"Authority", text:"Respect for people in positions of authority should be shown even when you doubt their judgement."},
 
   // 5. Nation (193-200), Extended only
   {id:193, domain:"Nation", text:"Humanity would be better governed by shared global institutions than by separate nations."},
-  {id:194, domain:"Nation", text:"National symbols, such as the flag and anthem, deserve respect and protection."},
+  {id:194, domain:"Nation", text:"A country’s national symbols deserve respect and protection."},
   {id:195, domain:"Nation", text:"National boundaries are largely accidents of history and deserve little moral weight."},
   {id:196, domain:"Nation", text:"People who settle in a country should not have to give up other loyalties to become citizens."},
   {id:197, domain:"Nation", text:"Citizens should come before foreigners when jobs, housing and public support are shared out."},
@@ -288,10 +288,10 @@ export const questions = [
   // 9. Territorial Organization (225-232), Extended only
   {id:225, domain:"Territorial Organization", text:"Merging small local governments into larger ones usually leads to better administration."},
   {id:226, domain:"Territorial Organization", text:"Higher levels of government should hold only the powers that lower levels have agreed to give them."},
-  {id:227, domain:"Territorial Organization", text:"Important services such as schools and policing should be run to a single national standard."},
+  {id:227, domain:"Territorial Organization", text:"Every part of a country should run schools and policing to the same standard."},
   {id:228, domain:"Territorial Organization", text:"A region with a distinct identity should be able to gain powers that other regions do not have."},
   {id:229, domain:"Territorial Organization", text:"The national government should be able to overrule local councils whenever it sees good reason."},
-  {id:230, domain:"Territorial Organization", text:"Regions should not be able to opt out of national laws they disagree with."},
+  {id:230, domain:"Territorial Organization", text:"National laws should apply in every region, including regions that disagree with them."},
   {id:231, domain:"Territorial Organization", text:"Neighbourhood or village assemblies should be able to decide most matters that affect daily life."},
   {id:232, domain:"Territorial Organization", text:"Each region should be able to raise its own taxes and decide how to spend them."},
 
@@ -313,10 +313,10 @@ export const questions = [
   {id:245, domain:"Ethical Values", text:"An important enough political goal can justify seriously harming those who stand in its way."},
   {id:246, domain:"Ethical Values", text:"A person's need gives others a duty to help, whether or not that person has earned it."},
   {id:247, domain:"Ethical Values", text:"Enemies and wrongdoers are still owed humane treatment."},
-  {id:248, domain:"Ethical Values", text:"Compassion shown to people who contribute nothing is usually misplaced."},
+  {id:248, domain:"Ethical Values", text:"Help is usually wasted on people who give nothing back."},
 
   // 12. Praxis (249-256), Extended only
-  {id:249, domain:"Praxis", text:"Working inside established bodies, such as unions, parties or the civil service, is a good way to change them."},
+  {id:249, domain:"Praxis", text:"Working inside established organisations, such as unions or political parties, is a good way to change them."},
   {id:250, domain:"Praxis", text:"People should start living by their ideals now, in their own groups, without waiting for any law."},
   {id:251, domain:"Praxis", text:"Standing candidates in elections is worth the effort, even for movements that want very large changes."},
   {id:252, domain:"Praxis", text:"Members of a political organisation should back its agreed decisions, even ones they argued against."},
@@ -398,7 +398,7 @@ export const questions = [
   // 20. Political Change (313-320), Extended only
   {id:313, domain:"Political Change", text:"Writing a new constitution is often better than amending a deeply flawed one."},
   {id:314, domain:"Political Change", text:"Political movements should aim to overturn the existing order, not to win concessions from it."},
-  {id:315, domain:"Political Change", text:"Many recent reforms should be undone and earlier arrangements restored."},
+  {id:315, domain:"Political Change", text:"Many changes made in recent decades should be reversed."},
   {id:316, domain:"Political Change", text:"Institutions that have lasted for generations should be changed only with great caution."},
   {id:317, domain:"Political Change", text:"A period of serious upheaval is a price worth paying for fundamental change."},
   {id:318, domain:"Political Change", text:"Small changes that can be tested and undone are better than sweeping redesigns."},
