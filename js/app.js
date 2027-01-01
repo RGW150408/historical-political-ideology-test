@@ -10,6 +10,7 @@ import { countryDetailHTML, renderCountries, closeCountry, closeCountries } from
 import { openTab, showExploreTabs } from './exploreTabs.js';
 import { closeValues, showValue } from './valuesView.js';
 import { openChangelog, closeChangelog } from './changelogView.js';
+import { showSupportLinks } from './support.js';
 import { decodeResults, shareLink, loadSaved, forgetSaved, compareFriend, markProfile } from './extras.js';
 
 /* Shared helpers */
@@ -142,6 +143,7 @@ on('friendBtn', 'click', () => compareFriend(document.getElementById('friendInpu
 on('ownTestBtn', 'click', () => { history.replaceState(null, '', location.pathname + location.search); location.reload(); });
 window.addEventListener('hashchange', () => { if (location.hash.startsWith('#r=')) location.reload(); });
 
+showSupportLinks();
 showSavedBox();
 const shared = location.hash.startsWith('#r=') ? decodeResults(location.hash) : null;
 if (shared) {
