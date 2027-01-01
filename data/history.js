@@ -1349,28 +1349,31 @@ export const HISTORY = {
 "origins": "Bonapartism",
 "emergence": "Not clearly established",
 "development": "East Asian and Latin American regimes",
-"note": "An analytical category, not a self-declared ideology."
+"note": "An analytical category, not a self-declared ideology. Scholars disagree on which states belong in it."
 },
 "pinochetism": {
 "originYear": 1955,
 "emergenceYear": 1973,
 "origins": "Chilean conservatism; Chicago economics",
 "emergence": "1973 coup",
-"development": "1975 onwards"
+"development": "1975 onwards",
+"note": "Supporters and critics disagree about what the dictatorship stood for, and censorship and secrecy under it limited the record."
 },
 "illiberal-democracy": {
 "originYear": 1950,
 "emergenceYear": 1997,
 "origins": "Plebiscitary rule",
 "emergence": "Zakaria's term (1997)",
-"development": "Orbán's usage from 2014"
+"development": "Orbán's usage from 2014",
+"note": "Scholars dispute whether it is a coherent regime type, and it is used both as a criticism and by some leaders to describe themselves."
 },
 "identitarianism": {
 "originYear": 1960,
 "emergenceYear": 2002,
 "origins": "French Nouvelle Droite",
 "emergence": "Bloc Identitaire, early 2000s",
-"development": "2010s"
+"development": "2010s",
+"note": "It is a recent movement with loosely linked groups, so its positions differ by country and are still changing."
 },
 "ethnonationalism": {
 "originYear": 1770,
@@ -1378,21 +1381,23 @@ export const HISTORY = {
 "origins": "Herder; Romantic nationalism",
 "emergence": "19th-century ethnic national movements",
 "development": "20th century",
-"note": "The term is modern."
+"note": "The term is modern, and scholars disagree on how far ethnic and other forms of nationalism can be separated."
 },
 "ultranationalism": {
 "originYear": 1800,
 "emergenceYear": 1870,
 "origins": "Romantic nationalism",
 "emergence": "Radical nationalist leagues, late 19th century",
-"development": "Interwar movements"
+"development": "Interwar movements",
+"note": "It is a matter of degree more than a programme, and the line between strong and extreme nationalism is disputed."
 },
 "irredentism": {
 "originYear": 1848,
 "emergenceYear": 1866,
 "origins": "National unification movements",
 "emergence": "Italian 'irredenta' politics, 1870s",
-"development": "Recurring"
+"development": "Recurring",
+"note": "It is a territorial aim rather than a full ideology, so it says little about economic or social questions."
 },
 "clerical-fascism": {
 "originYear": 1900,
@@ -1400,7 +1405,7 @@ export const HISTORY = {
 "origins": "Catholic reaction and nationalism",
 "emergence": "Term used in 1920s Italy",
 "development": "Interwar regimes and movements",
-"note": "Which regimes qualify is disputed."
+"note": "Which regimes qualify is disputed, and the term began partly as a political insult."
 },
 "classical-fascism": {
 "originYear": 1890,
@@ -1408,7 +1413,7 @@ export const HISTORY = {
 "origins": "Integral nationalism; revolutionary syndicalism",
 "emergence": "Fasci di combattimento (1919)",
 "development": "Regime from 1922",
-"note": "Sternhell traces the ideology to before 1914; others stress the First World War.",
+"note": "Sternhell traces the ideology to before 1914; others stress the First World War. Fascist statements often differed from what regimes did.",
 "source": [
 "New York Review of Books on Sternhell and fascism",
 "https://www.nybooks.com/articles/1994/06/23/radicals/"
@@ -1419,42 +1424,48 @@ export const HISTORY = {
 "emergenceYear": 1946,
 "origins": "Interwar fascism",
 "emergence": "Italian Social Movement (1946)",
-"development": "Postwar parties and groups"
+"development": "Postwar parties and groups",
+"note": "Legal bans and stigma lead many groups to disguise their views, so public programmes may not show what members believe."
 },
 "national-socialism-nazism": {
 "originYear": 1870,
 "emergenceYear": 1920,
 "origins": "Völkisch nationalism and racial antisemitism",
 "emergence": "NSDAP programme (1920)",
-"development": "Regime 1933–45"
+"development": "Regime 1933–45",
+"note": "The record is very large, but historians still debate how far policy followed a fixed ideology, and the regime destroyed some records."
 },
 "neo-nazism": {
 "originYear": 1945,
 "emergenceYear": 1950,
 "origins": "Nazism",
 "emergence": "Postwar successor groups",
-"development": "1960s onwards"
+"development": "1960s onwards",
+"note": "Groups are small, often banned or secretive and short-lived, so evidence about their views is uneven."
 },
 "esoteric-hitlerism": {
 "originYear": 1900,
 "emergenceYear": 1958,
 "origins": "Ariosophy",
 "emergence": "Savitri Devi; Serrano",
-"development": "1970s onwards"
+"development": "1970s onwards",
+"note": "It rests on a few writers and very small circles, with no government record and little evidence of how many follow it."
 },
 "racial-supremacism": {
 "originYear": 1500,
 "emergenceYear": 1800,
 "origins": "Colonial slavery and caste hierarchies",
 "emergence": "Pseudo-scientific racial theory",
-"development": "19th–20th centuries"
+"development": "19th–20th centuries",
+"note": "It is a belief found across many movements rather than one programme, so positions on other questions vary."
 },
 "accelerationism-far-right": {
 "originYear": 1980,
 "emergenceYear": 2015,
 "origins": "Siege (collected 1992)",
 "emergence": "Online neo-Nazi networks, mid-2010s",
-"development": "Late 2010s"
+"development": "Late 2010s",
+"note": "It is a recent, clandestine network that is more a strategy than a programme, and it says little about how society should be run."
 },
 "true-centrism": {"originYear":2026,"emergenceYear":2026,"origins":"Not a historical movement","emergence":"Defined by this project","development":"None"},
 "new-labour": {"originYear": 1983, "emergenceYear": 1994, "origins": "Labour modernisation after 1983", "emergence": "Blair becomes leader and rewrites Clause IV, 1994–95", "development": "In government 1997–2010", "note": "Differs between 1997 and after 2001. Overlaps the existing Third Way entry, which describes the wider international current.", "source": ["Manwaring, Corbyn's Labour agenda (LSE)", "https://blogs.lse.ac.uk/politicsandpolicy/corbyns-labour-agenda"]},
