@@ -26,6 +26,7 @@ export const EMPIRES_NOTES = {
     "de-leonism": "Daniel De Leon led the American Socialist Labor Party from the 1890s and set out socialist industrial unionism.",
     "classical-marxism": "Marx and Engels were still writing, and their work spread through new socialist parties.",
     "impossibilism-spgb": "The impossibilist split in British socialism and the founding of the SPGB in 1904 fall within the period.",
+    "russian-cosmism": "Fedorov’s Common Task and its first publication fall within the period.",
     "orthodox-marxism": "It was the official theory of much of the Second International, founded in 1889.",
     "leninism": "Lenin's What Is to Be Done? (1902) and the 1903 party split began the current.",
     "democratic-socialism": "Parliamentary socialist parties grew rapidly in Europe and beyond.",
