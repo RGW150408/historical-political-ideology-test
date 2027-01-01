@@ -1228,14 +1228,16 @@ export const HISTORY = {
 "emergenceYear": 1814,
 "origins": "Enlightened absolutism and mixed government",
 "emergence": "Post-Napoleonic charters",
-"development": "German Empire; some modern monarchies"
+"development": "German Empire; some modern monarchies",
+"note": "Monarchies that kept real royal power under a constitution differed widely, and historians debate how far parliaments limited rulers in practice."
 },
 "absolute-monarchism": {
 "originYear": 1576,
 "emergenceYear": 1660,
 "origins": "Bodin",
 "emergence": "Practised and theorised in 17th-century Europe",
-"development": "Surviving monarchies"
+"development": "Surviving monarchies",
+"note": "Many historians question how absolute these monarchies really were, since rulers depended on elites, and surviving records mostly reflect rulers and elites."
 },
 "feudalism-neo-feudalism": {
 "originYear": 800,
@@ -1243,28 +1245,31 @@ export const HISTORY = {
 "origins": "Late Roman and Frankish institutions",
 "emergence": "Medieval Europe; 'feudalism' is a later construct",
 "development": "Neo-feudalism as a modern critique and proposal",
-"note": "Historians dispute whether 'feudalism' is a coherent system; it was not a self-declared ideology."
+"note": "Historians dispute whether ‘feudalism’ is a coherent system, and it was not a self-declared ideology. ‘Neo-feudalism’ is a modern analogy rather than a programme."
 },
 "reactionaryism": {
 "originYear": 1750,
 "emergenceYear": 1794,
 "origins": "Counter-Enlightenment",
 "emergence": "Opposition to the French Revolution (Maistre)",
-"development": "Restoration and later movements"
+"development": "Restoration and later movements",
+"note": "The word is often a hostile label, and what reactionaries wish to restore differs by country and period."
 },
 "ultra-conservatism": {
 "originYear": 1790,
 "emergenceYear": 1815,
 "origins": "Counter-revolution",
 "emergence": "French Ultra-royalists",
-"development": "Recurring label"
+"development": "Recurring label",
+"note": "The term is relative to what counts as mainstream conservatism at a given time, so it has no fixed programme."
 },
 "theocracy": {
 "originYear": -1000,
 "emergenceYear": 100,
 "origins": "Ancient priestly rule",
 "emergence": "Josephus coins the term, 1st century",
-"development": "Various religious states"
+"development": "Various religious states",
+"note": "It is a form of government found across very different religions, and scholars use the word loosely."
 },
 "christian-nationalism": {
 "originYear": 1600,
@@ -1272,7 +1277,7 @@ export const HISTORY = {
 "origins": "Established churches and providential nationhood",
 "emergence": "Not clearly established",
 "development": "Prominent in the US since the late 20th century",
-"note": "Historians disagree on when it becomes distinct."
+"note": "Definitions and survey measures are disputed, and historians disagree on when it becomes distinct."
 },
 "dominionism": {
 "originYear": 1960,
@@ -1280,49 +1285,55 @@ export const HISTORY = {
 "origins": "Reformed theology; Christian Reconstructionism",
 "emergence": "Rushdoony (1973)",
 "development": "1980s onwards",
-"note": "The label is mainly used by critics and analysts."
+"note": "The label is mainly used by critics and analysts, and many people given it reject it."
 },
 "islamism": {
 "originYear": 1870,
 "emergenceYear": 1928,
 "origins": "Islamic reformism",
 "emergence": "Muslim Brotherhood (1928)",
-"development": "Major force from the 1970s"
+"development": "Major force from the 1970s",
+"note": "It covers movements from electoral parties to armed groups, across Sunni and Shia traditions."
 },
 "salafi-jihadism": {
 "originYear": 1928,
 "emergenceYear": 1980,
 "origins": "Salafism; Qutb",
 "emergence": "Afghan war era",
-"development": "Al-Qaeda, ISIS"
+"development": "Al-Qaeda, ISIS",
+"note": "Its groups are clandestine and much evidence comes from their own propaganda and security sources, and they disagree sharply among themselves."
 },
 "khomeinism": {
 "originYear": 1900,
 "emergenceYear": 1970,
 "origins": "Shi'i jurisprudence",
 "emergence": "Khomeini's lectures on Islamic government (1970)",
-"development": "Iran after 1979"
+"development": "Iran after 1979",
+"note": "Khomeini’s stated views changed over his life, and the term is debated as a description of the later Iranian state."
 },
 "hindutva": {
 "originYear": 1870,
 "emergenceYear": 1923,
 "origins": "Hindu revivalism",
 "emergence": "Savarkar (1923)",
-"development": "RSS from 1925; national power from the 1990s"
+"development": "RSS from 1925; national power from the 1990s",
+"note": "Organisations and governments have interpreted it differently since Savarkar, and its history is politically contested."
 },
 "zionism-revisionist-religious-right": {
 "originYear": 1897,
 "emergenceYear": 1925,
 "origins": "Zionism; religious messianism",
 "emergence": "Jabotinsky's Revisionists (1925)",
-"development": "Religious Zionist right after 1967"
+"development": "Religious Zionist right after 1967",
+"note": "This combines two traditions with different origins, one largely secular, so it is not a single historical movement."
 },
 "neo-reactionaryism-nrx": {
 "originYear": 1850,
 "emergenceYear": 2007,
 "origins": "Carlyle; elitist theory",
 "emergence": "Yarvin's blog, 2007",
-"development": "2010s"
+"development": "2010s",
+"note": "It is a recent, mainly online current with few institutions and no government record, and several writers use pen names."
 },
 "stratocracy": {
 "originYear": -600,
@@ -1330,7 +1341,7 @@ export const HISTORY = {
 "origins": "Ancient military states",
 "emergence": "Term in use from the 17th century",
 "development": "Military regimes",
-"note": "A form of government more than an ideology."
+"note": "It is a form of government more than an ideology, and pure cases of direct army rule are hard to separate from other military regimes."
 },
 "authoritarian-capitalism": {
 "originYear": 1800,
