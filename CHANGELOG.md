@@ -24,6 +24,7 @@ Public release, still in development, so changes can occur.
 - Added Spartacism, Impossibilism (SPGB), Italian Left Communism, the Johnson-Forest Tendency and Cliffite State Capitalism (225 ideologies).
 - Added Mao-Spontex, Operaismo, Cybernetic Socialism, Smenovekhovstvo and Russian Cosmism (230 ideologies).
 - Added Landian Accelerationism, Neo-Cameralism, Extropianism, Anarcho-Distributism, Personarchy and Post-Civilisation (236 ideologies).
+- Added Communist Futurism, Apollonism and America First (Nick Fuentes) (239 ideologies), plus Ingsoc, Neo-Bolshevism and Death-Worship from Nineteen Eighty-Four as browse-only fiction.
 - Sessions saved by v0.5.0 or v0.5.1 keep their original wording and scoring.
 
 ## v0.5.1 (31 December 2026)

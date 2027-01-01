@@ -73,7 +73,7 @@ with sync_playwright() as p:
         page.on('console', lambda m: m.type == 'error' and 'favicon' not in m.location.get('url', '') and errors.append(m.text))
 
         page.goto(URL)
-        check('236 ideologies · 8 historical eras' in page.inner_text('header'), 'header counts')
+        check('239 ideologies · 8 historical eras' in page.inner_text('header'), 'header counts')
 
         # Explore Ideologies
         page.click('#exploreBtn')
@@ -93,7 +93,7 @@ with sync_playwright() as p:
         check('Age of Empires (1871–1914)' in detail and 'Why the Age of Empires' in detail and 'Contemporary Age' in detail, 'multi-era ideology page')
         page.fill('#ideologySearch', '')
         page.select_option('#browseMode', 'alpha')
-        check(page.locator('#ideologyList .ideology-entry').count() == 237, 'alphabetical list')
+        check(page.locator('#ideologyList .ideology-entry').count() == 243, 'alphabetical list')
         page.click('#closeExploreBtn')
 
         # Explore Philosophers and Politicians
