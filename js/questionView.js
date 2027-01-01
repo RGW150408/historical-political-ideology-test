@@ -18,7 +18,8 @@ let timer = null;
 export function cancelAutoAdvance() { clearTimeout(timer); timer = null; }
 
 function autoEnabled() {
-  try { return localStorage.getItem(AUTO_KEY) === 'on'; } catch { return byId('autoAdvance').checked; }
+  /* On unless the person has turned it off. */
+  try { return localStorage.getItem(AUTO_KEY) !== 'off'; } catch { return byId('autoAdvance').checked; }
 }
 
 export function renderScale(answer, dontKnow) {

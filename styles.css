@@ -371,7 +371,7 @@ dialog#method::backdrop { background: rgba(0,0,0,0.65); }
   /* Every answer is a full-width, labelled button. */
   .segments { grid-template-columns: 1fr; gap: 4px; }
   .segment, .segment:first-child, .segment:last-child { border-radius: 8px; }
-  .segment { min-height: 2.75rem; padding: .4rem .75rem; font-size: .92rem; color: var(--text); }
+  .segment { min-height: 2.5rem; padding: .3rem .75rem; font-size: .92rem; color: var(--text); }
   .segment span { position: static; width: auto; height: auto; overflow: visible; clip-path: none; }
   .segment kbd { display: none; }
   .scale-ends { display: none; }
@@ -380,7 +380,6 @@ dialog#method::backdrop { background: rgba(0,0,0,0.65); }
 /* On phones the title keeps its own line, and the test screen stays compact. */
 @media (max-width: 620px) {
   body:has(:is(#results, #explore, #countries, #people, #values, #compare):not(.hidden)) header { flex-direction: column; gap: .5rem; text-align: center; }
-  body:has(#quiz:not(.hidden)) #methodBtn { display: none; }
 }
 #compare .detail-head { flex-wrap: wrap; }
 #compare .detail-head > :first-child { overflow-wrap: normal; }
@@ -396,7 +395,6 @@ dialog#method::backdrop { background: rgba(0,0,0,0.65); }
   body:has(#quiz:not(.hidden)) .dev-banner { font-size: .65rem; line-height: 1.3; padding: 0 .4rem; margin-bottom: .3rem; }
   body:has(#quiz:not(.hidden)) header { margin-bottom: .3rem; gap: .5rem; }
   body:has(#quiz:not(.hidden)) header h1 { font-size: .85rem; line-height: 1.25; }
-  body:has(#quiz:not(.hidden)) .changelog-button { font-size: .75rem; padding: .35rem .6rem; min-height: 2.25rem; }
 
   .progress-wrap { margin-bottom: .35rem; }
   .progress-text { margin-bottom: .2rem; font-size: .75rem; }
@@ -415,6 +413,11 @@ dialog#method::backdrop { background: rgba(0,0,0,0.65); }
 
   .segments { gap: 4px; margin-bottom: .4rem; }
   .segment { line-height: 1.2; }
-  .dont-know { min-height: 2.75rem; padding: .3rem; }
+  .dont-know { min-height: 2.5rem; padding: .25rem; }
   .nav { margin-top: .5rem; }
 }
+
+/* The test screen keeps to the test: the header buttons return afterwards. */
+body:has(#quiz:not(.hidden)) .header-actions { display: none; }
+/* After a tap moves on, a touch screen must not leave the same spot looking picked. */
+@media (hover: none) { .segment:hover:not(:has(input:checked)) { border-color: transparent; } }
