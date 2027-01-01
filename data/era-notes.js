@@ -81,6 +81,7 @@ export const EMPIRES_NOTES = {
     "labour-zionism": "Socialist Zionist parties formed in the early twentieth century and settlers founded the first kibbutz."
   },
   people: {
+    "karl-liebknecht": "His anti-militarist campaigning began before 1914, including his 1907 book and imprisonment.",
     "charles-darwin": "The Descent of Man (1871) and the spread of arguments drawn from his work fall in this period; he died in 1882.",
     "peter-kropotkin": "His main anarchist works and international influence fall between the mid-1870s and the First World War.",
     "eduard-bernstein": "The revisionist controversy he opened in 1896–99 reshaped European socialism.",

@@ -8,7 +8,7 @@ Public release, still in development, so changes can occur.
 - Mixed question order, bold question text, labelled coloured answers on phones, "Somewhat" labels, auto-advance on by default.
 - Match reasons, furthest matches, chart, motto, profile links, sharing, friend comparison, saving on the device and 9:16 images.
 - Trial name EpochAxis, Inclusive Sans, "How it works", feedback and support links.
-- 15 philosophers and politicians added, making 139: Aristotle, Hegel, Darwin, Tocqueville, Thomas More, Comte, Proudhon, Bodin, Herder, Franco, Nasser, Tito, Kim Il Sung, Qutb and Perón.
+- 28 philosophers and politicians added, making 152: Aristotle, Hegel, Darwin, Tocqueville, Thomas More, Comte, Proudhon, Bodin, Herder, Franco, Nasser, Tito, Kim Il Sung, Qutb, Perón, Fichte, de Maistre, Napoleon III, Sukarno, Nkrumah, Mises, Pol Pot, Thoreau, Liebknecht, Herzen, Carlyle, Stirner and Humboldt.
 - Socialism of the 21st Century added (220 ideologies), with sources. More sources for Fiumanism.
 - Sources and uncertainty notes for 15 anarchist and related ideologies. Mutualism Economics changed from -2.5 to -1.2; older saved tests keep the earlier value.
 - Sources and uncertainty notes for 15 Marxist ideologies. De Leonism Praxis and Luxemburgism Governance and Democracy revised.
