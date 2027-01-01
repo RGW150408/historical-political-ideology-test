@@ -860,63 +860,72 @@ export const HISTORY = {
 "emergenceYear": 1945,
 "origins": "Argentine nationalism; social Catholicism",
 "emergence": "Perón's movement, 1945",
-"development": "In government from 1946"
+"development": "In government from 1946",
+"note": "It has included governments and factions from far left to right and free market, and historians have not agreed on what it is."
 },
 "distributism": {
 "originYear": 1891,
 "emergenceYear": 1912,
 "origins": "Catholic social teaching",
 "emergence": "Belloc and Chesterton, c.1912",
-"development": "Distributist League (1926)"
+"development": "Distributist League (1926)",
+"note": "Its founders never set out a systematic programme, and it was never tried in government."
 },
 "corporatism": {
 "originYear": 1800,
 "emergenceYear": 1880,
 "origins": "Medieval guilds; Hegel",
 "emergence": "Catholic and organicist theory, late 19th century",
-"development": "Interwar states; postwar neo-corporatism"
+"development": "Interwar states; postwar neo-corporatism",
+"note": "The word covers both democratic bargaining and the institutions of dictatorships, whose practice often differed from their doctrine."
 },
 "integralism": {
 "originYear": 1864,
 "emergenceYear": 1900,
 "origins": "Ultramontanism; Syllabus of Errors",
 "emergence": "Early 20th-century Catholic integrism",
-"development": "Portugal, Brazil; recent revival"
+"development": "Portugal, Brazil; recent revival",
+"note": "Older European movements and recent American writers use the term differently, and there are few modern examples of it in government."
 },
 "ba-athism": {
 "originYear": 1930,
 "emergenceYear": 1943,
 "origins": "Arab nationalism",
 "emergence": "Aflaq and Bitar; party founded 1947",
-"development": "Syria and Iraq from 1963"
+"development": "Syria and Iraq from 1963",
+"note": "The Syrian and Iraqi parties split and governed very differently from the early writings, and repression limits open evidence about support for the doctrine."
 },
 "nasserism": {
 "originYear": 1930,
 "emergenceYear": 1952,
 "origins": "Egyptian and Arab nationalism",
 "emergence": "Nasser's regime after 1952",
-"development": "1950s–60s"
+"development": "1950s–60s",
+"note": "It grew out of one leader’s decisions more than a written doctrine, and its meaning changed during and after his rule."
 },
 "gaddafism": {
 "originYear": 1952,
 "emergenceYear": 1973,
 "origins": "Nasserism; Islam",
 "emergence": "Third Universal Theory, 1970s",
-"development": "Libya to 2011"
+"development": "Libya to 2011",
+"note": "The Green Book and actual rule in Libya differed sharply, and independent research inside the country was very restricted."
 },
 "eurasianism": {
 "originYear": 1880,
 "emergenceYear": 1921,
 "origins": "Slavophile thought",
 "emergence": "Russian émigré Eurasianists (1921)",
-"development": "Neo-Eurasianism after 1991"
+"development": "Neo-Eurasianism after 1991",
+"note": "The 1920s émigré school and later neo-Eurasianism differ considerably."
 },
 "national-anarchism": {
 "originYear": 1920,
 "emergenceYear": 1990,
 "origins": "National-revolutionary ideas",
 "emergence": "Southgate and others, 1990s",
-"development": "Marginal"
+"development": "Marginal",
+"note": "It is a very small recent current, known mostly from its own websites and from critics."
 },
 "eco-fascism": {
 "originYear": 1900,
@@ -924,21 +933,23 @@ export const HISTORY = {
 "origins": "Völkisch environmentalism; blood-and-soil",
 "emergence": "Label and self-identification, late 20th century",
 "development": "Online currents since 2010s",
-"note": "Its use for interwar movements is debated."
+"note": "Its use for interwar movements is debated, no government has described itself this way and few groups have a full programme."
 },
 "falangism": {
 "originYear": 1920,
 "emergenceYear": 1933,
 "origins": "Spanish nationalism; Italian Fascism",
 "emergence": "Falange founded (1933)",
-"development": "Absorbed into Franco's regime from 1937"
+"development": "Absorbed into Franco's regime from 1937",
+"note": "The original Falange and the party Franco merged in 1937 differed, so it is hard to separate the doctrine from the regime."
 },
 "social-credit": {
 "originYear": 1910,
 "emergenceYear": 1920,
 "origins": "Underconsumption theory",
 "emergence": "Douglas, c.1918–1924",
-"development": "Canada, 1930s onwards"
+"development": "Canada, 1930s onwards",
+"note": "The economic theory and the parties using the name, which governed as conservatives in Canada, diverged widely."
 },
 "guild-conservatism-red-toryism": {
 "originYear": 1845,
@@ -946,14 +957,15 @@ export const HISTORY = {
 "origins": "Tory paternalism",
 "emergence": "Horowitz's 'Red Tory' (1966)",
 "development": "Blond, 2009",
-"note": "The paired name merges distinct traditions."
+"note": "The paired name merges distinct traditions, and the recent British version is known mainly from one author and was little applied."
 },
 "blue-labour": {
 "originYear": 1890,
 "emergenceYear": 2009,
 "origins": "Ethical socialism; guild traditions",
 "emergence": "Glasman, 2009",
-"development": "2010s onwards"
+"development": "2010s onwards",
+"note": "It is a recent and loose grouping within one party whose positions vary between its members, and it has not governed as a whole."
 },
 "communitarian-nationalism": {
 "originYear": 1800,
@@ -961,7 +973,7 @@ export const HISTORY = {
 "origins": "Romantic nationalism",
 "emergence": "Not clearly established",
 "development": "Post-Cold War anti-globalist politics",
-"note": "A loose descriptive category."
+"note": "It is a loose descriptive category. The sources cover related ideas only, so its scores are not historically verified."
 },
 "producerism": {
 "originYear": 1776,
