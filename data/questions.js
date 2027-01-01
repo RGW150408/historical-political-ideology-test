@@ -776,9 +776,9 @@ export const QUESTION_KEYS = {
 export const likert = [
   {value:3, label:"Strongly Agree"},
   {value:2, label:"Agree"},
-  {value:1, label:"Mildly Agree"},
+  {value:1, label:"Somewhat Agree"},
   {value:0, label:"Neutral"},
-  {value:-1, label:"Mildly Disagree"},
+  {value:-1, label:"Somewhat Disagree"},
   {value:-2, label:"Disagree"},
   {value:-3, label:"Strongly Disagree"}
 ];

@@ -19,6 +19,7 @@ def serve(folder):
     return f'http://127.0.0.1:{s.server_port}/'
 
 NEW, OLD = serve(ROOT), serve(ORIGINAL)
+ORDER = ['Strongly Disagree', 'Disagree', 'Somewhat Disagree', 'Neutral', 'Somewhat Agree', 'Agree', 'Strongly Agree']
 checks = 0
 def check(ok, what):
     global checks
@@ -75,7 +76,9 @@ with sync_playwright() as p:
         check(not page.evaluate('document.getElementById("method").open'), 'how it works closes')
         page.click('label:has(input[value=short])'); page.click('#beginBtn')
         labels = page.eval_on_selector_all('.segment span', 'els => els.map(e => [e.textContent, e.getBoundingClientRect().width])')
-        check([t for t, _ in labels] == ['Strongly Disagree', 'Disagree', 'Mildly Disagree', 'Neutral', 'Mildly Agree', 'Agree', 'Strongly Agree'], 'seven labels in order')
+        check([t for t, _ in labels] == (ORDER[::-1] if phone else ORDER), 'seven labels in order')
+        values = page.eval_on_selector_all('.segment input', 'els => els.map(e => +e.value)')
+        check(values == ([3,2,1,0,-1,-2,-3] if phone else [-3,-2,-1,0,1,2,3]), 'values follow the labels')
         boxes = page.eval_on_selector_all('.segment', 'els => els.map(e => { const r = e.getBoundingClientRect(); return [r.x, r.y, r.width, r.height] })')
         if phone:
             check(all(w > 20 for _, w in labels), 'labels visible')
