@@ -4,6 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>[Experimental] EpochAxis</title>
+<meta name="description" content="EpochAxis: a political ideology test that places your views across 20 domains and eight historical eras.">
+<meta property="og:title" content="EpochAxis">
+<meta property="og:description" content="A political ideology test that places your views across 20 domains and eight historical eras.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f1419">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231a2332'/%3E%3Cpath d='M6 16h20M16 6v20' stroke='%2393c5fd' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='21' cy='11' r='3.5' fill='%233b82f6'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -28,6 +34,11 @@
       <label><input type="radio" name="testLength" value="standard"><span><strong>Standard</strong>80 questions</span></label>
       <label><input type="radio" name="testLength" value="short"><span><strong>Short</strong>40 questions</span></label>
     </fieldset>
+    <div class="saved-box hidden" id="savedBox">
+      <span>Results saved on this device (<span id="savedDate"></span>)</span>
+      <button type="button" class="btn-secondary" id="viewSavedBtn">View</button>
+      <button type="button" class="btn-secondary" id="forgetSavedBtn">Forget</button>
+    </div>
     <div class="explore-actions">
       <button class="btn-primary" id="beginBtn">Start Test</button>
       <button class="btn-secondary" id="exploreBtn">Explore</button>
@@ -160,19 +171,30 @@
       <button type="button" data-target="countryTitle">Countries</button>
       <button type="button" class="nav-compare" data-action="compare">Compare</button>
     </nav>
+    <div class="shared-banner">
+      <p><strong>These are shared results</strong>, not yours.</p>
+      <button type="button" class="btn-primary" id="ownTestBtn">Take the test yourself</button>
+      <button type="button" class="btn-secondary hidden" id="sharedMine">Compare with your saved results</button>
+    </div>
+    <div id="motto" class="motto"></div>
     <section id="valuesCard" class="values-card" aria-label="Your values"></section>
     <div class="results-actions">
       <button type="button" class="btn-primary" id="copyBtn">Copy summary</button>
       <button type="button" class="btn-secondary" id="compareTopBtn">Compare with your results</button>
       <button type="button" class="btn-secondary" id="downloadBtn">Download card image</button>
-      <button type="button" class="btn-secondary" id="retakeTopBtn">Retake test</button>
+      <button type="button" class="btn-secondary own-only" id="shareBtn">Copy share link</button>
+      <button type="button" class="btn-secondary own-only" id="saveBtn">Save on this device</button>
+      <button type="button" class="btn-secondary own-only" id="retakeTopBtn">Retake test</button>
+      <input type="text" id="shareField" class="share-field hidden" readonly aria-label="Your share link">
       <p class="subtle-note" id="actionStatus" role="status"></p>
     </div>
+    <details class="chart-box" open><summary>Your scores at a glance</summary><div id="chartBody"></div></details>
     <section id="valueBreakdown" class="value-breakdown" aria-label="How your values were formed"></section>
     <h3 class="section-title" id="topTitle">Overall Closest Ideologies</h3>
     <p class="subtle-note distance-note">Distance is the typical gap between your scores and an ideology’s, on the ten-point scale from −5 to +5. Lower means closer, and small differences between matches mean little. Select a name to read its profile. <button type="button" class="help-toggle inline-link" id="distanceHelpBtn" aria-haspopup="dialog">How matching works</button></p>
     <div class="top-matches" id="topMatches"></div>
     <div class="section-download"><button type="button" class="btn-secondary" id="downloadIdeologiesBtn">Download ideologies image</button></div>
+    <details class="chart-box" id="furthest"><summary>Ideologies furthest from you</summary><div id="furthestList" class="top-matches"></div></details>
     <h3 class="section-title" id="eraTitle">Historical Placement</h3>
     <p class="subtle-note">The closest ideology and the closest philosopher or political thinker in each historical period, based on your full answer pattern. Each can appear at most twice. Select a name to read its profile.</p>
     <div id="periodResults" class="timeline"></div>
@@ -186,8 +208,14 @@
     <div class="section-download"><button type="button" class="btn-secondary" id="downloadCountriesBtn">Download historical countries image</button></div>
     <p class="subtle-note" id="sectionStatus" role="status"></p>
     <p class="subtle-note" id="resultsLength"></p>
+    <section class="chart-box own-only" id="friendSection">
+      <h3>Compare with a friend</h3>
+      <p class="subtle-note">Paste your friend’s share link. It is read on this device only.</p>
+      <div class="friend-row"><input type="text" id="friendInput" aria-label="Friend’s share link" placeholder="Paste link"><button type="button" class="btn-secondary" id="friendBtn">Compare</button></div>
+      <div id="friendResult"></div>
+    </section>
     <button class="restart" id="compareResultsBtn">Compare with your results</button>
-    <button class="restart" id="restartBtn">Take Test Again</button>
+    <button class="restart own-only" id="restartBtn">Take Test Again</button>
   </div>
 </div>
 
@@ -232,6 +260,10 @@
     <li>The other 180 ideologies have scores without recorded reasons or sources.</li>
     <li>Estimates are labelled on the profile.</li>
   </ul>
+
+  <h3>Sharing and saving (experimental)</h3>
+  <p>A share link carries your 20 scores in the part of the address that is not sent to the server. Anyone you give it to can read them. “Save on this device” keeps them in this browser until you press Forget.</p>
+  <p>Some explanations under “What does this mean?” are marked as drafts. They have not been reviewed.</p>
 
   <h3>How to read your results</h3>
   <p>A match shows that scores are close. It is not an identity, a recommendation or an endorsement of anyone’s actions.</p>

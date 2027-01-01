@@ -43,7 +43,8 @@ def results(page, url, data):
 def fingerprint(page):
     # text only, without whitespace, so that names becoming buttons does not count
     return page.evaluate('''() => ['valuesCard', 'valueBreakdown', 'topMatches', 'periodResults', 'peopleMatches', 'countryMatches']
-        .map(id => document.getElementById(id).textContent.replace(/Historical Political Ideology Test|EpochAxis/g, '').replace(/\\s+/g, ''))''')
+        .map(id => { const el = document.getElementById(id).cloneNode(true); el.querySelectorAll('.match-why').forEach(n => n.remove()); return el; })
+        .map(el => el.textContent.replace(/Historical Political Ideology Test|EpochAxis/g, '').replace(/\\s+/g, ''))''')
 
 def visible(page, selector):
     return page.is_visible(selector)
@@ -56,6 +57,9 @@ with sync_playwright() as p:
     for seed in range(40):
         a.goto(OLD)
         data = session(a, seed)  # one question set, given to both versions
+        if seed % 2:  # mixed order, as the new version now serves questions
+            pairs = list(zip(data['ids'], data['answers'])); random.Random(seed).shuffle(pairs)
+            data['ids'], data['answers'] = map(list, zip(*pairs))
         results(a, OLD, data); results(b, NEW, data)
         check(fingerprint(a) == fingerprint(b), f'results differ for seed {seed}')
     a.close(); b.close()
@@ -152,5 +156,46 @@ with sync_playwright() as p:
         page.click('#changelogBtn'); check(page.evaluate('document.getElementById("changelog").open'), 'changelog')
         check(not errors, f'{name} errors: {errors}')
         page.close()
+    # New results features.
+    ctx = browser.new_context(viewport={'width': 360, 'height': 740}, is_mobile=True, has_touch=True,
+                              permissions=['clipboard-read', 'clipboard-write'])
+    page = ctx.new_page(); errors = []
+    page.on('pageerror', lambda e: errors.append(str(e)))
+    page.goto(NEW); page.click('label:has(input[value=short])'); page.click('#beginBtn')
+    ids = page.evaluate('JSON.parse(sessionStorage.getItem("ideologyTestSession")).ids')
+    check(len(set(ids)) == 40 and ids != sorted(ids), 'questions are mixed')
+    check(int(page.eval_on_selector('#questionText', 'e => getComputedStyle(e).fontWeight')) >= 700, 'question is bold')
+    page.goto(NEW); results(page, NEW, session(page, 4))
+    check(page.locator('#topMatches .match-why').count() == 5, 'reason on each match')
+    check(page.locator('#chartBody .chart-row').count() == 20, 'chart has 20 rows')
+    check(page.locator('#furthestList .match-row').count() == 3, 'three furthest')
+    check(page.inner_text('#motto strong').count('·') == 2, 'motto of three values')
+    page.click('#topMatches button.era-link >> nth=0')
+    check(page.locator('#profile .you-mark').count() == 20, 'your score on profile'); page.keyboard.press('Escape')
+    page.click('#topMatches .match-why summary >> nth=0')
+    check(visible(page, '#topMatches .match-why p >> nth=0'), 'reason opens')
+    for sel in ['#peopleMatches button.era-link >> nth=0', '#countryMatches button.era-link >> nth=0']:
+        page.click(sel)
+        check(page.locator('#profile .you-mark').count() > 0, f'your score on {sel}'); page.keyboard.press('Escape')
+    page.click('#saveBtn'); page.click('#shareBtn'); link = page.input_value('#shareField')
+    page.fill('#friendInput', link); page.click('#friendBtn')
+    check('100% similar' in page.inner_text('#friendResult'), 'own link compares as identical')
+    for bad in ['', 'nonsense', '#r=0.5.1~<img src=x onerror=alert(1)>', '#r=9.9~' + '_'.join('1' * 20), '#r=0.5.1~' + '_'.join(['9'] * 20)]:
+        page.fill('#friendInput', bad); page.click('#friendBtn')
+        check('does not look like' in page.inner_text('#friendResult'), f'bad link refused {bad[:20]}')
+    other = ctx.new_page(); other.on('pageerror', lambda e: errors.append(str(e)))
+    other.goto(link); other.wait_for_selector('#topMatches .match-row')
+    check(visible(other, '#ownTestBtn') and not visible(other, '#saveBtn') and not visible(other, '#friendSection'), 'shared view')
+    strip = lambda pg: fingerprint(pg)[1:]
+    check(strip(page) == strip(other), 'shared results match')
+    other.click('#sharedMine'); check('100% similar' in other.inner_text('#friendResult'), 'compare with saved')
+    other.goto(NEW); check(visible(other, '#savedBox'), 'saved box')
+    other.click('#viewSavedBtn'); other.wait_for_selector('#topMatches .match-row')
+    check(strip(page) == strip(other), 'saved results match')
+    other.goto(NEW); other.click('#forgetSavedBtn'); check(not visible(other, '#savedBox'), 'forgotten')
+    check(other.evaluate('localStorage.getItem("epochaxisSavedResults")') is None, 'removed from storage')
+    check(not errors, f'errors in new features: {errors}')
+    ctx.close()
+
     browser.close()
 print(f'OK: {checks} checks passed.')

@@ -44,7 +44,7 @@ export function renderResults({ scores, versionLine, enough, top, eras, people, 
   document.querySelector('.distance-note').classList.toggle('hidden', !enough);
 
   byId('topMatches').innerHTML = enough
-    ? top.map((m, i) => `<div class="match-row"><span class="name">${i + 1}. <button type="button" class="era-link" data-kind="ideology" data-id="${escapeHTML(m.id)}" aria-haspopup="dialog">${escapeHTML(m.name)}</button></span>${meterHTML(similarity(m.dist))}<span class="dist">distance ${m.dist.toFixed(2)}</span></div>`).join('')
+    ? top.map((m, i) => `<div class="match-row"><span class="name">${i + 1}. <button type="button" class="era-link" data-kind="ideology" data-id="${escapeHTML(m.id)}" aria-haspopup="dialog">${escapeHTML(m.name)}</button></span>${meterHTML(similarity(m.dist))}<span class="dist">distance ${m.dist.toFixed(2)}</span><details class="match-why"><summary>Why this match</summary><p>${escapeHTML(longReason(compareProfile(scores, m), 'it'))}</p></details></div>`).join('')
     : `<p class="subtle-note">No matches are shown: only ${Object.keys(scores).length} of ${DOMAINS.length} domains had enough answers, and matching needs at least ${MIN_DOMAINS}.</p>`;
 
   const thinkerFor = new Map(thinkers.map(t => [t.period.key, t]));
