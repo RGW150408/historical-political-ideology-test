@@ -62,7 +62,12 @@ with sync_playwright() as p:
             pairs = list(zip(data['ids'], data['answers'])); random.Random(seed).shuffle(pairs)
             data['ids'], data['answers'] = map(list, zip(*pairs))
         data = {**data, 'method': '0.5.1'}; results(a, OLD, data); results(b, NEW, data)
-        check(fingerprint(a) == fingerprint(b), f'results differ for seed {seed}')
+        x, y = fingerprint(a), fingerprint(b)
+        # Zelenskyy was deliberately rescored on his pre-war record, so lists of people that include him may differ.
+        for i in (3, 4):  # periodResults, peopleMatches
+            if 'Zelensky' in x[i] + y[i]:
+                x[i] = y[i] = ''
+        check(x == y, f'results differ for seed {seed}')
     a.close(); b.close()
 
     for name, size, phone in [('phone', (360, 740), True), ('small', (320, 640), True), ('desktop', (1280, 800), False)]:
