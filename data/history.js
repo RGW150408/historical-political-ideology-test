@@ -133,42 +133,47 @@ export const HISTORY = {
 "origins": "Dada, Surrealism, Western Marxism",
 "emergence": "Situationist International (1957)",
 "development": "Peak around 1968",
-"note": "The Situationists rejected the '-ism' label."
+"note": "The Situationists rejected the “-ism” label. The group was very small, usually 10 to 20 members, changed membership often and dissolved in 1972, so it left theory and interventions but no record of governing."
 },
 "left-communism": {
 "originYear": 1900,
 "emergenceYear": 1918,
 "origins": "Radical wing of the Second International",
 "emergence": "Splits with Bolshevik policy, 1918–20",
-"development": "Italian and Dutch–German lefts"
+"development": "Italian and Dutch–German lefts",
+"note": "It was never one body: the Dutch–German and Italian lefts disagreed, especially on the party. Both became small groups after the early 1920s, and most of the movement’s mass base disappeared with the German revolution’s defeat."
 },
 "luxemburgism": {
 "originYear": 1899,
 "emergenceYear": 1919,
 "origins": "Marx; debates on reform and revolution",
 "emergence": "Identified as a current after Luxemburg's death (1919)",
-"development": "Revived by the New Left"
+"development": "Revived by the New Left",
+"note": "The label was attached after her murder in 1919, and she never governed. Her criticisms of the Bolsheviks were written in prison in 1918 and published in 1922, and later camps have used her work selectively."
 },
 "de-leonism": {
 "originYear": 1848,
 "emergenceYear": 1890,
 "origins": "Marxism",
 "emergence": "De Leon's leadership of the US Socialist Labor Party, 1890s",
-"development": "IWW debates from 1905; now very small"
+"development": "IWW debates from 1905; now very small",
+"note": "De Leon died in 1914, and the Socialist Labor Party that carried his ideas stayed small. No industrial union government was ever set up, so how it would govern is known only from party writing."
 },
 "classical-marxism": {
 "originYear": 1770,
 "emergenceYear": 1845,
 "origins": "German idealism, French socialism, British political economy",
 "emergence": "Marx and Engels, 1845–48",
-"development": "Spread through socialist parties from the 1870s"
+"development": "Spread through socialist parties from the 1870s",
+"note": "Marx said little about how a communist society would be organised, and some early works were not published in his lifetime. Values for government and economy therefore depend on a few texts and on interpretation."
 },
 "orthodox-marxism": {
 "originYear": 1848,
 "emergenceYear": 1889,
 "origins": "Marx and Engels",
 "emergence": "Kautsky and the Second International, c.1890",
-"development": "Dominant until 1914"
+"development": "Dominant until 1914",
+"note": "It was the Second International’s mainstream to 1914, but parties combined revolutionary theory with everyday reform work. The split over the First World War left rival claims to the tradition."
 },
 "leninism": {
 "originYear": 1848,
@@ -176,28 +181,31 @@ export const HISTORY = {
 "origins": "Marxism; Russian revolutionary populism",
 "emergence": "What Is to Be Done? (1902); Bolshevism from 1903",
 "development": "State doctrine after 1917",
-"note": "'Leninism' was codified largely after Lenin's death."
+"note": "“Leninism” was largely codified after Lenin’s death. Historians such as Lars Lih dispute the textbook account of What Is to Be Done?, and his views shifted between 1902, 1917 and rule after 1917."
 },
 "trotskyism": {
 "originYear": 1905,
 "emergenceYear": 1924,
 "origins": "Permanent revolution theory (1905–06)",
 "emergence": "Left Opposition, 1923–24",
-"development": "Fourth International (1938)"
+"development": "Fourth International (1938)",
+"note": "Trotsky’s movement was persecuted and then split, notably in 1940 and 1953, and it has not held state power. Its many successors read the doctrine differently."
 },
 "posadism": {
 "originYear": 1938,
 "emergenceYear": 1962,
 "origins": "Fourth International",
 "emergence": "Posadas's split, 1962",
-"development": "Small groups; later internet interest"
+"development": "Small groups; later internet interest",
+"note": "It was a small movement built around one leader, whose most unusual claims on nuclear war and UFOs receive more attention than its ordinary political programme. The main modern study is a single book."
 },
 "marxism-leninism": {
 "originYear": 1902,
 "emergenceYear": 1924,
 "origins": "Marx and Lenin",
 "emergence": "Codified under Stalin, mid-1920s onward",
-"development": "Official doctrine of communist states"
+"development": "Official doctrine of communist states",
+"note": "It was an official state doctrine that was revised under successive Soviet leaders and in other countries, so its stated values differ by period and often from practice."
 },
 "stalinism": {
 "originYear": 1902,
@@ -205,7 +213,7 @@ export const HISTORY = {
 "origins": "Bolshevism",
 "emergence": "Stalin's consolidation and 'revolution from above', 1928–29",
 "development": "To 1953; influence afterwards",
-"note": "Largely a label used by others; scholars dispute its continuity with Leninism."
+"note": "The label was largely used by others. The opening of Soviet archives after 1991 settled some questions, but historians still dispute the causes of the Great Terror and how far Stalinism continued Leninism."
 },
 "maoism": {
 "originYear": 1921,
@@ -213,21 +221,23 @@ export const HISTORY = {
 "origins": "Marxism-Leninism; Chinese peasant movements",
 "emergence": "Mao's leadership and writings, 1930s–40s",
 "development": "Global influence in the 1960s",
-"note": "Some date it to the Yan'an period, others to the 1960s when the label spread."
+"note": "Mao’s ideas changed from the Yan’an period to the Cultural Revolution, and movements abroad adapted them in different ways. Chinese archival access is limited."
 },
 "marxism-leninism-maoism": {
 "originYear": 1935,
 "emergenceYear": 1982,
 "origins": "Maoism",
 "emergence": "Formulated by Peru's Shining Path, 1980s",
-"development": "Revolutionary Internationalist Movement, 1993"
+"development": "Revolutionary Internationalist Movement, 1993",
+"note": "It was first set out by Peru’s Shining Path in the 1980s, after Mao’s death. Its record comes largely from insurgent groups at war, and followers disagree on how it applies outside agrarian countries."
 },
 "hoxhaism": {
 "originYear": 1941,
 "emergenceYear": 1961,
 "origins": "Stalinist Marxism-Leninism",
 "emergence": "Albania's break with the USSR (1961) and later China (1978)",
-"development": "Small parties worldwide"
+"development": "Small parties worldwide",
+"note": "It is named after a ruler of a closed state, and the term is rarely used by its own followers. Independent research inside Albania was not possible until the 1990s."
 },
 "juche": {
 "originYear": 1930,
@@ -235,7 +245,7 @@ export const HISTORY = {
 "origins": "Korean anti-colonial nationalism; Marxism-Leninism",
 "emergence": "Kim Il Sung's 1955 speech",
 "development": "Systematised in the 1960s–70s",
-"note": "North Korea's own account of earlier origins is disputed."
+"note": "North Korea’s own account of its origins is disputed, sources are tightly controlled, and scholars such as B. R. Myers argue that Juche is largely a public front for a race-based nationalism, which others contest."
 },
 "titoism": {
 "originYear": 1941,
