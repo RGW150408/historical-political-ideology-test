@@ -622,11 +622,11 @@ S: Nation, security and markets score high.
 
 @volodymyr-zelenskyy
 B: Born in 1978, a comedian and producer who played a president on television.
-I: Anti-corruption, national sovereignty and European integration.
-W: Wartime addresses; digital government initiatives.
-P: Elected in 2019, he has led Ukraine against Russia's full-scale invasion. Martial law has postponed elections and concentrated powers.
-D: He campaigned on seeking peace and became a wartime leader.
-S: National defence and Western alignment drive the scores. He has limited written theory.
+I: Anti-corruption, peace in the Donbas, deregulation, digital government and a European future.
+W: His inaugural address of 2019; the State in a Smartphone programme.
+P: Elected in 2019 against the political establishment, he pursued peace talks and market reforms, then in 2021 moved against oligarchs and pro-Russian media. He has led Ukraine against Russia's full-scale invasion since 2022.
+D: His sanctions against television channels were criticised as an abuse of power.
+S: Scores describe his platform and record from 2019 to February 2022, not wartime measures. He has limited written theory.
 
 @martin-luther-king-jr
 B: Born in Atlanta in 1929, a Baptist minister with a doctorate in theology.
