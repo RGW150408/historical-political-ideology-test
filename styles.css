@@ -503,8 +503,8 @@ body.shared-view .own-only, body.shared-view #compareTopBtn, body.shared-view #c
 #results .results-actions > #copyBtn { grid-column: 1 / -1; }
 body.shared-view #results .results-actions > button:not(.own-only) { grid-column: 1 / -1; }
 
-/* ---- Tiny optional support link ---------------------------------------- */
-.support { text-align: center; margin: .6rem 0 0; font-size: .72rem; }
+/* ---- Tiny feedback and support links ----------------------------------- */
+.foot-links { display: flex; flex-wrap: wrap; justify-content: center; margin: .6rem 0 0; font-size: .72rem; }
 .support.hidden { display: none; }
-.support a { display: inline-block; padding: .5rem .75rem; color: var(--muted); text-decoration: underline; text-underline-offset: .2em; }
-.support a:hover, .support a:focus-visible { color: var(--text); }
+.foot-links a { display: inline-block; padding: .6rem .75rem; color: var(--muted); text-decoration: underline; text-underline-offset: .2em; }
+.foot-links a:hover, .foot-links a:focus-visible { color: var(--text); }

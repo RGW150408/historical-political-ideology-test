@@ -207,6 +207,11 @@ with sync_playwright() as p:
     fresh = browser.new_context(); guest = fresh.new_page(); guest.goto(link); guest.wait_for_selector('#topMatches .match-row')
     check(guest.evaluate('localStorage.getItem("epochaxisSavedResults")') is None and not visible(guest, '#savedNote'), 'shared results are never saved')
     fresh.close()
+    page.goto(NEW); page.evaluate('sessionStorage.clear()'); page.reload()
+    for root in ['#intro', '#results']:
+        check(page.get_attribute(root + ' .feedback-link', 'href') == 'https://forms.gle/MyGqiSFN1iB5fACf6', f'feedback link in {root}')
+        check(page.get_attribute(root + ' .support a', 'href') == 'https://ko-fi.com/epochaxis', f'support link in {root}')
+    check(visible(page, '#intro .feedback-link') and visible(page, '#intro .support a'), 'foot links visible')
     check(not errors, f'errors in new features: {errors}')
     ctx.close()
 
