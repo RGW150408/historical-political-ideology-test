@@ -1105,28 +1105,31 @@ export const HISTORY = {
 "origins": "Plebiscitary and nativist movements",
 "emergence": "Late 19th century",
 "development": "Major force since the 1980s",
-"note": "'Populism' is a contested category."
+"note": "Scholars disagree on how to define populism, and parties given this label differ widely, especially on economics."
 },
 "economic-nationalism": {
 "originYear": 1600,
 "emergenceYear": 1791,
 "origins": "Mercantilism",
 "emergence": "Hamilton's Report on Manufactures; List (1841)",
-"development": "Tariff politics"
+"development": "Tariff politics",
+"note": "It is a set of ideas and policies used by governments of very different politics, so it implies no single social or constitutional programme."
 },
 "agrarian-conservatism": {
 "originYear": 1750,
 "emergenceYear": 1815,
 "origins": "Landed and rural traditions",
 "emergence": "19th-century agrarian interests",
-"development": "Interwar rural politics"
+"development": "Interwar rural politics",
+"note": "Farm-based politics differed greatly by country and landholding, and agrarian parties were not all conservative."
 },
 "civic-conservatism": {
 "originYear": 1790,
 "emergenceYear": 1990,
 "origins": "Burke; Tocqueville",
 "emergence": "1990s",
-"development": "2010s 'Big Society'"
+"development": "2010s 'Big Society'",
+"note": "It is a fairly recent British label linked mainly with David Willetts, with limited independent study and no separate government record."
 },
 "libertarianism-right": {
 "originYear": 1689,
@@ -1137,21 +1140,24 @@ export const HISTORY = {
 "source": [
 "Stanford Encyclopedia of Philosophy: Libertarianism",
 "https://plato.stanford.edu/entries/libertarianism/"
-]
+],
+"note": "It is a broad family that includes both minimal-state and stateless positions, which differ sharply."
 },
 "minarchism": {
 "originYear": 1792,
 "emergenceYear": 1971,
 "origins": "Humboldt; night-watchman state",
 "emergence": "Term from the 1970s",
-"development": "Nozick (1974)"
+"development": "Nozick (1974)",
+"note": "It is mostly a theoretical position, as no modern state has matched the minimal state it describes."
 },
 "objectivism": {
 "originYear": 1936,
 "emergenceYear": 1957,
 "origins": "Rand's early fiction",
 "emergence": "Atlas Shrugged and Objectivist circle",
-"development": "1960s onwards"
+"development": "1960s onwards",
+"note": "It is a whole philosophy set out mainly by one author, and it has no record as a governing programme."
 },
 "austrian-school-libertarianism": {
 "originYear": 1871,
@@ -1159,42 +1165,47 @@ export const HISTORY = {
 "origins": "Menger and the Austrian School",
 "emergence": "Mises and Hayek's postwar circles; Rothbard",
 "development": "1970s revival",
-"note": "The Austrian School of economics (1871) is older than this political current."
+"note": "The Austrian School of economics (1871) is older than this political current, and its economists did not all share libertarian politics."
 },
 "chicago-school-economics": {
 "originYear": 1920,
 "emergenceYear": 1946,
 "origins": "Neoclassical economics",
 "emergence": "Postwar Chicago department under Friedman and others",
-"development": "1970s–80s"
+"development": "1970s–80s",
+"note": "It is a school of economics more than a political ideology, and the meaning of the label has changed over time."
 },
 "paleolibertarianism": {
 "originYear": 1945,
 "emergenceYear": 1990,
 "origins": "US Old Right; Rothbard",
 "emergence": "Rockwell, 1990",
-"development": "1990s"
+"development": "1990s",
+"note": "It was a short-lived American strategy of the 1990s, and its own founders’ use of the label did not last."
 },
 "anarcho-capitalism": {
 "originYear": 1849,
 "emergenceYear": 1965,
 "origins": "Molinari; US individualist anarchists",
 "emergence": "Rothbard, 1950s–60s",
-"development": "1970s onwards"
+"development": "1970s onwards",
+"note": "No modern society has been organised on it, and whether it counts as anarchism is disputed."
 },
 "voluntaryism": {
 "originYear": 1840,
 "emergenceYear": 1982,
 "origins": "19th-century British voluntaryists",
 "emergence": "The Voluntaryist (1982)",
-"development": "Small modern current"
+"development": "Small modern current",
+"note": "It rests largely on Auberon Herbert and later small circles, so there is little record of it in practice."
 },
 "agorism": {
 "originYear": 1960,
 "emergenceYear": 1975,
 "origins": "Rothbardian libertarianism",
 "emergence": "Konkin, 1970s",
-"development": "New Libertarian Manifesto (1980)"
+"development": "New Libertarian Manifesto (1980)",
+"note": "It is a small movement whose underground methods leave little reliable record, and much of the writing comes from supporters."
 },
 "propertarianism": {
 "originYear": 1960,
@@ -1202,14 +1213,15 @@ export const HISTORY = {
 "origins": "Rothbard",
 "emergence": "Modern named current, c.2000s–2010s",
 "development": "Small online movement",
-"note": "The term has older, different uses."
+"note": "The term has older, different uses and is often applied by critics or outsiders."
 },
 "crypto-anarchism": {
 "originYear": 1976,
 "emergenceYear": 1988,
 "origins": "Public-key cryptography",
 "emergence": "May's manifesto (1988)",
-"development": "Cypherpunks; Bitcoin from 2008"
+"development": "Cypherpunks; Bitcoin from 2008",
+"note": "It grew from online groups since the late 1980s, many participants used pseudonyms, and their views were not uniform."
 },
 "constitutional-monarchism-authoritarian": {
 "originYear": 1650,
