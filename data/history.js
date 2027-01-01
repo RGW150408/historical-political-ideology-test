@@ -252,35 +252,40 @@ export const HISTORY = {
 "emergenceYear": 1948,
 "origins": "Yugoslav partisan communism",
 "emergence": "Split with Stalin (1948)",
-"development": "Self-management from 1950; non-alignment from 1961"
+"development": "Self-management from 1950; non-alignment from 1961",
+"note": "The label groups policies that changed over three decades, from early Soviet-style rule to market reforms and self-management. Practice differed between republics, and the one-party state limited open debate."
 },
 "guevarism": {
 "originYear": 1954,
 "emergenceYear": 1960,
 "origins": "Marxism-Leninism; Cuban guerrilla war",
 "emergence": "Guerrilla Warfare (1960)",
-"development": "Latin American insurgencies, 1960s"
+"development": "Latin American insurgencies, 1960s",
+"note": "Guevara died in 1967, and his ideas were developed in guerrilla writing and a short period in government. His foco theory changed between 1960 and 1967, so it matters which text is used."
 },
 "castroism": {
 "originYear": 1868,
 "emergenceYear": 1959,
 "origins": "Martí and Cuban nationalism",
 "emergence": "Cuban Revolution; socialism declared 1961",
-"development": "1960s onwards"
+"development": "1960s onwards",
+"note": "Castro’s stated views moved from broad nationalism to Marxism-Leninism around 1961 and policy kept shifting over decades, so no single programme represents the whole period. Cuban archives remain restricted."
 },
 "chavismo": {
 "originYear": 1815,
 "emergenceYear": 1998,
 "origins": "Bolívar; Latin American left nationalism",
 "emergence": "Chávez movement, 1990s; in power 1999",
-"development": "2000s 'twenty-first century socialism'"
+"development": "2000s 'twenty-first century socialism'",
+"note": "It is closely tied to one leader, changed from his first government to its later socialist phase and after his death in 2013, and scholars are sharply divided on how democratic it was."
 },
 "eco-socialism": {
 "originYear": 1867,
 "emergenceYear": 1975,
 "origins": "Marx on nature; William Morris",
 "emergence": "1970s environmental and socialist debates",
-"development": "1990s onwards"
+"development": "1990s onwards",
+"note": "It is a recent and varied current, set out mainly in manifestos and theory since the 2000s. No state has applied it as a whole, so practical policy is less certain than its principles."
 },
 "democratic-socialism": {
 "originYear": 1789,
@@ -288,21 +293,23 @@ export const HISTORY = {
 "origins": "Radical democracy and early socialism",
 "emergence": "Chartist and 1848-era currents",
 "development": "Sharply distinguished from Leninism after 1917",
-"note": "The boundary with social democracy was blurred before 1917."
+"note": "The term has covered both revolutionary and reformist routes, and its boundary with social democracy is disputed and has moved over time, so parties using the name differ widely."
 },
 "eurocommunism": {
 "originYear": 1944,
 "emergenceYear": 1975,
 "origins": "Gramsci; Italian communism",
 "emergence": "Term in use from the mid-1970s",
-"development": "Italy, Spain and France, 1970s"
+"development": "Italy, Spain and France, 1970s",
+"note": "It was a short phase in the 1970s, mainly in the Italian, Spanish and French parties, which did not share one doctrine and never governed as Eurocommunists at national level."
 },
 "market-socialism": {
 "originYear": 1820,
 "emergenceYear": 1929,
 "origins": "Ricardian socialists and mutualists",
 "emergence": "Socialist calculation debate (Lange and others), 1920s–30s",
-"development": "Yugoslav and later reform models"
+"development": "Yugoslav and later reform models",
+"note": "It is a family of economic models more than one movement. Proposals differ on ownership, planning and workplace control and say less about culture or foreign affairs."
 },
 "ricardian-socialism": {
 "originYear": 1776,
@@ -310,35 +317,39 @@ export const HISTORY = {
 "origins": "Smith and Ricardo's labour theory",
 "emergence": "Thompson, Hodgskin, Gray, 1820s",
 "development": "Faded by mid-century",
-"note": "The label was applied retrospectively."
+"note": "The name was given later and the writers were not a formal school; several owed more to Adam Smith than to Ricardo. Their work is mainly economic, so other areas are thinly covered."
 },
 "guild-socialism": {
 "originYear": 1860,
 "emergenceYear": 1906,
 "origins": "Ruskin and Morris",
 "emergence": "Penty (1906) and Orage",
-"development": "National Guilds League, 1915–20s"
+"development": "National Guilds League, 1915–20s",
+"note": "It flourished briefly around the First World War and faded in the 1920s. No guild system was set up nationally, and its main writers disagreed about the role of the state."
 },
 "fabianism": {
 "originYear": 1800,
 "emergenceYear": 1884,
 "origins": "British radicalism and utilitarianism",
 "emergence": "Fabian Society (1884)",
-"development": "Influential on Labour"
+"development": "Influential on Labour",
+"note": "Fabians disagreed among themselves, for example on “permeating” the Liberals or building a separate party, and their views on empire and the Soviet Union changed over time."
 },
 "utopian-socialism": {
 "originYear": 1516,
 "emergenceYear": 1800,
 "origins": "More; Morelly",
 "emergence": "Saint-Simon, Fourier and Owen",
-"development": "1820s–40s communities"
+"development": "1820s–40s communities",
+"note": "The label was popularised by Engels and groups thinkers, such as Owen, Fourier and Saint-Simon, whose plans differed greatly. Their experiments were small and often short-lived."
 },
 "syndicalism": {
 "originYear": 1830,
 "emergenceYear": 1890,
 "origins": "Trade unionism and the First International",
 "emergence": "French unions, 1890s",
-"development": "Peak 1900–1920"
+"development": "Peak 1900–1920",
+"note": "Historians use both broad and narrow definitions. It was a movement of unions with varied local doctrines, and many records concern strikes and organising more than a future society."
 },
 "left-wing-nationalism": {
 "originYear": 1789,
@@ -346,14 +357,15 @@ export const HISTORY = {
 "origins": "French revolutionary patriotism",
 "emergence": "Democratic-national movements, 1830s–40s",
 "development": "Anti-colonial movements in the 20th century",
-"note": "No single founding moment."
+"note": "It is a broad description applied across very different countries and periods, with no founding text or single programme, so any one score is an average over dissimilar movements."
 },
 "arab-socialism": {
 "originYear": 1860,
 "emergenceYear": 1947,
 "origins": "Arab national revival",
 "emergence": "Ba'ath and related programmes, 1940s",
-"development": "Egypt, Syria, Iraq, 1950s–70s"
+"development": "Egypt, Syria, Iraq, 1950s–70s",
+"note": "It covers Baathist, Nasserist and other versions that disagreed with each other. Much of the record comes from ruling parties and military governments that restricted open debate."
 },
 "african-socialism": {
 "originYear": 1945,
