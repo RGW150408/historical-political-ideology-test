@@ -371,7 +371,7 @@ dialog#method::backdrop { background: rgba(0,0,0,0.65); }
   /* Every answer is a full-width, labelled button. */
   .segments { grid-template-columns: 1fr; gap: 4px; }
   .segment, .segment:first-child, .segment:last-child { border-radius: 8px; }
-  .segment { min-height: 2.5rem; padding: .3rem .75rem; font-size: .92rem; color: var(--text); }
+  .segment { min-height: 2.75rem; padding: .4rem .75rem; font-size: .92rem; color: var(--text); }
   .segment span { position: static; width: auto; height: auto; overflow: visible; clip-path: none; }
   .segment kbd { display: none; }
   .scale-ends { display: none; }
@@ -413,7 +413,7 @@ dialog#method::backdrop { background: rgba(0,0,0,0.65); }
 
   .segments { gap: 4px; margin-bottom: .4rem; }
   .segment { line-height: 1.2; }
-  .dont-know { min-height: 2.5rem; padding: .25rem; }
+  .dont-know { min-height: 2.75rem; padding: .3rem; }
   .nav { margin-top: .5rem; }
 }
 
@@ -421,3 +421,20 @@ dialog#method::backdrop { background: rgba(0,0,0,0.65); }
 body:has(#quiz:not(.hidden)) .header-actions { display: none; }
 /* After a tap moves on, a touch screen must not leave the same spot looking picked. */
 @media (hover: none) { .segment:hover:not(:has(input:checked)) { border-color: transparent; } }
+
+/* ---- Answer colours: deep red, through grey, to deep green ------------- */
+/* Colour only supports the words: every button keeps its label, and the chosen
+   one is marked with a white ring and a tick, not by colour. s1–s7 = values -3 to +3. */
+.segment.s1 { --fill: #7f1d1d; --ink: #fff; }
+.segment.s2 { --fill: #b91c1c; --ink: #fff; }
+.segment.s3 { --fill: #fca5a5; --ink: #111827; }
+.segment.s4 { --fill: #9ca3af; --ink: #111827; }
+.segment.s5 { --fill: #bbf7d0; --ink: #111827; }
+.segment.s6 { --fill: #4ade80; --ink: #111827; }
+.segment.s7 { --fill: #166534; --ink: #fff; }
+.segment, .segment kbd, .segment:has(input:checked), .segment:has(input:checked) kbd { color: var(--ink); }
+.segment, .segment:has(input:checked) { background: var(--fill); }
+.segment { font-weight: 600; }
+.segment:hover:not(:has(input:checked)) { border-color: #cbd5e1; }
+.segment:has(input:checked) { border: 3px solid #fff; box-shadow: inset 0 0 0 3px #0f1419; font-weight: 700; }
+.segment:has(input:checked) span::before { content: '✓ '; }

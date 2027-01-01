@@ -43,7 +43,7 @@ def results(page, url, data):
 def fingerprint(page):
     # text only, without whitespace, so that names becoming buttons does not count
     return page.evaluate('''() => ['valuesCard', 'valueBreakdown', 'topMatches', 'periodResults', 'peopleMatches', 'countryMatches']
-        .map(id => document.getElementById(id).textContent.replace(/\\s+/g, ''))''')
+        .map(id => document.getElementById(id).textContent.replace(/Historical Political Ideology Test|EpochAxis/g, '').replace(/\\s+/g, ''))''')
 
 def visible(page, selector):
     return page.is_visible(selector)
@@ -76,6 +76,9 @@ with sync_playwright() as p:
         check(not page.evaluate('document.getElementById("method").open'), 'how it works closes')
         page.click('label:has(input[value=short])'); page.click('#beginBtn')
         check(page.is_checked('#autoAdvance'), 'auto-advance starts on')
+        check(page.inner_text('header h1') == 'EpochAxis' and 'EpochAxis' in page.title(), 'new name')
+        fills = page.eval_on_selector_all('.segment', 'els => Object.fromEntries(els.map(e => [e.querySelector("input").value, getComputedStyle(e).backgroundColor]))')
+        check(len(set(fills.values())) == 7 and fills['-3'] == 'rgb(127, 29, 29)' and fills['0'] == 'rgb(156, 163, 175)' and fills['3'] == 'rgb(22, 101, 52)', 'answer colours follow values')
         check(not visible(page, '#changelogBtn') and not visible(page, '#methodBtn'), 'no header buttons in a test')
         page.click('.segment.s6'); page.wait_for_timeout(800)
         check(page.inner_text('#progressLabel').startswith('Question 2 '), 'advances by default')
@@ -87,7 +90,7 @@ with sync_playwright() as p:
         boxes = page.eval_on_selector_all('.segment', 'els => els.map(e => { const r = e.getBoundingClientRect(); return [r.x, r.y, r.width, r.height] })')
         if phone:
             check(all(w > 20 for _, w in labels), 'labels visible')
-            check(all(39.5 <= h <= 40.5 for *_, h in boxes) and len({round(x) for x, *_ in boxes}) == 1, 'stacked, 40px high')
+            check(all(h >= 43.5 for *_, h in boxes) and len({round(x) for x, *_ in boxes}) == 1, 'stacked, 44px high')
         else:
             check(len({round(y) for _, y, *_ in boxes}) == 1, 'desktop keeps one row')
         page.click('.segment.s6'); shot('question')

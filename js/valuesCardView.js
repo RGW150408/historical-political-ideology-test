@@ -36,7 +36,7 @@ export function valuesCardHTML({ values, eras }, scores, people, countries = [])
     <span class="sim-bar" aria-hidden="true"><i style="width:${p.similarity}%"></i></span><span class="vp-why">${escapeHTML(p.short)}</span></li>`;
   const country = c => `<li><div class="vp-line"><span class="vp-name">${escapeHTML(c.name)}</span><span class="vp-score">${c.similarity}%</span></div>
     <span class="sim-bar" aria-hidden="true"><i style="width:${c.similarity}%"></i></span><span class="vp-why">${dates(c)} · ${escapeHTML(SHORT[splitEra(eraName(c.era)).name])}${c.short ? ` · ${escapeHTML(c.short)}` : ''}</span></li>`;
-  return `<div class="card-title"><h2>Your values</h2><span>Historical Political Ideology Test</span></div>
+  return `<div class="card-title"><h2>Your values</h2><span>EpochAxis</span></div>
     <div class="value-grid">${values.map(cell).join('')}</div>
     <p class="card-key">Dots: the two scores behind each value, low → high.</p>
     ${eras.length ? `<h3 class="card-section">Across history</h3><ul class="value-eras">${eras.map(era).join('')}</ul>` : ''}

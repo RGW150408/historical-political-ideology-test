@@ -47,7 +47,7 @@ function pen(ctx, paint) {
     },
     title(value) {
       p.add(value, 52, INK, 700, 6);
-      p.add('Historical Political Ideology Test', 26, MUTED, 400, 24);
+      p.add('EpochAxis', 26, MUTED, 400, 24);
       p.rule();
     }
   };
