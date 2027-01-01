@@ -9,6 +9,7 @@ Public release, still in development, so changes can occur.
 - Match reasons, furthest matches, chart, motto, profile links, sharing, friend comparison, saving on the device and 9:16 images.
 - Trial name EpochAxis, Inclusive Sans, "How it works", feedback and support links.
 - Socialism of the 21st Century added (220 ideologies), with sources. More sources for Fiumanism.
+- Sources and uncertainty notes for 15 anarchist and related ideologies. Mutualism Economics changed from -2.5 to -1.2; older saved tests keep the earlier value.
 - Sessions saved by v0.5.0 or v0.5.1 keep their original wording and scoring.
 
 ## v0.5.1 (31 December 2026)

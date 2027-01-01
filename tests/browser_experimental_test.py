@@ -61,7 +61,7 @@ with sync_playwright() as p:
         if seed % 2:  # mixed order, as the new version now serves questions
             pairs = list(zip(data['ids'], data['answers'])); random.Random(seed).shuffle(pairs)
             data['ids'], data['answers'] = map(list, zip(*pairs))
-        results(a, OLD, {**data, 'method': '0.5.1'}); results(b, NEW, data)
+        data = {**data, 'method': '0.5.1'}; results(a, OLD, data); results(b, NEW, data)
         check(fingerprint(a) == fingerprint(b), f'results differ for seed {seed}')
     a.close(); b.close()
 

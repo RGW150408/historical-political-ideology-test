@@ -5,6 +5,7 @@ import { escapeHTML } from './app.js';
 import { IDEOLOGY_NOTES } from '../data/profile-notes.js';
 import { noteHTML, sourceList } from './profileView.js';
 import { EMPIRES_NOTES } from '../data/era-notes.js';
+import { IDEOLOGY_SOURCES } from '../data/ideology-sources.js';
 
 /* ============================================================
    EXPLORE IDEOLOGIES
@@ -157,7 +158,7 @@ export function ideologyDetailHTML(id) {
       <h4>Ideological Domain Profile</h4>
       <p class="subtle-note">All 20 domains, scored from −5 to +5.</p>
       <div class="domain-profile-list">${domainHTML}</div>
-      ${research ? `<h5>Sources</h5>${sourceList(research.sources)}` : ""}
+      ${research || IDEOLOGY_SOURCES[ideo.id] ? `<h5>Sources</h5>${sourceList((research ?? { sources: IDEOLOGY_SOURCES[ideo.id] }).sources)}` : ""}
     </section>`;
 }
 

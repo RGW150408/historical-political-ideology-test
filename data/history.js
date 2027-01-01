@@ -12,105 +12,120 @@ export const HISTORY = {
 "source": [
 "Robert Graham, Anarchism and the First International",
 "https://link.springer.com/doi/10.1007/978-3-319-75620-2_19"
-]
+],
+"note": "The position took shape inside the anti-authoritarian International in the late 1870s, among several writers (Kropotkin, Malatesta, Cafiero, Reclus). It was only applied briefly and locally, in wartime Ukraine and Spain, so there is little evidence of how it would work over time or at scale."
 },
 "anarcho-syndicalism": {
 "originYear": 1864,
 "emergenceYear": 1895,
 "origins": "Anti-authoritarian wing of the First International",
 "emergence": "French revolutionary syndicalism, 1890s",
-"development": "CNT in Spain; IWA founded 1922"
+"development": "CNT in Spain; IWA founded 1922",
+"note": "Its programme is well recorded through unions such as Spain’s CNT, but practice in 1936–39 was shaped by civil war, including the CNT joining the government. That makes it hard to separate doctrine from emergency choices."
 },
 "anarcho-collectivism": {
 "originYear": 1840,
 "emergenceYear": 1868,
 "origins": "Proudhon's mutualism",
 "emergence": "Bakunin and allies in the First International, late 1860s",
-"development": "Strong in Spain until the 1880s; later mostly absorbed by other currents"
+"development": "Strong in Spain until the 1880s; later mostly absorbed by other currents",
+"note": "It led anarchist thought only briefly, from the late 1860s until communism displaced it in the following decades. Bakunin wrote little about the future economy, and the fullest outline is Guillaume’s essay of 1874, so several values rest on a small body of text."
 },
 "mutualism": {
 "originYear": 1793,
 "emergenceYear": 1840,
 "origins": "Owenite and French workers' cooperation",
 "emergence": "Proudhon, What is Property? (1840)",
-"development": "Mid-19th century; modern revival"
+"development": "Mid-19th century; modern revival",
+"note": "Proudhon’s writing spans decades and changed over time. His People’s Bank of 1849 was shut down before it could operate at scale, so the central proposal was never tested as designed."
 },
 "egoist-anarchism": {
 "originYear": 1830,
 "emergenceYear": 1844,
 "origins": "Young Hegelian debates",
 "emergence": "Stirner, The Ego and Its Own (1844); 'anarchist' label applied later",
-"development": "Revival by individualist anarchists from the 1890s"
+"development": "Revival by individualist anarchists from the 1890s",
+"note": "Stirner’s one major book (1844) offers no political programme and sketches the “union of egoists” only briefly. Its use as an anarchism was developed largely by later readers."
 },
 "insurrectionary-anarchism": {
 "originYear": 1830,
 "emergenceYear": 1876,
 "origins": "Blanquist and Bakuninist insurrectionism",
 "emergence": "Italian anarchists' 'propaganda by the deed', 1870s",
-"development": "Galleani circle; theorised again by Bonanno from the 1970s"
+"development": "Galleani circle; theorised again by Bonanno from the 1970s",
+"note": "It favours small informal groups and rejects permanent organisations and fixed programmes. Much of the record is pamphlets and anonymous statements, and insurrectionists disagree among themselves."
 },
 "green-anarchism": {
 "originYear": 1860,
 "emergenceYear": 1970,
 "origins": "Reclus, Thoreau and naturist anarchism",
 "emergence": "Radical environmental anarchism, 1970s",
-"development": "1980s–2000s journals and direct action"
+"development": "1980s–2000s journals and direct action",
+"note": "It is a loose current carried mainly by small magazines and activist networks, with positions ranging from social ecology’s neighbours to rejection of civilisation. One set of scores cannot fit them all."
 },
 "anarcho-primitivism": {
 "originYear": 1750,
 "emergenceYear": 1975,
 "origins": "Romantic critiques of civilisation",
 "emergence": "Perlman and Zerzan, 1970s–80s",
-"development": "1990s onwards"
+"development": "1990s onwards",
+"note": "It rests on contested readings of anthropology about life before agriculture, and proposes few institutions. Values on economics and government are therefore inferred more than stated."
 },
 "queer-anarchism": {
 "originYear": 1890,
 "emergenceYear": 1970,
 "origins": "Early anarchist defences of sexual freedom",
 "emergence": "Gay liberation era; specifically 'queer' from about 1990",
-"development": "Zines and networks since the 1990s"
+"development": "Zines and networks since the 1990s",
+"note": "It is recent and found mainly in edited collections and activist writing, with no shared programme or institutions. Its editors deliberately avoid fixed definitions."
 },
 "anarcha-feminism": {
 "originYear": 1870,
 "emergenceYear": 1970,
 "origins": "Goldman, de Cleyre and Mujeres Libres",
 "emergence": "Named current within second-wave feminism, c.1970",
-"development": "1970s onwards"
+"development": "1970s onwards",
+"note": "The label was applied later to earlier figures such as Goldman, and groups such as Mujeres Libres did not all use the language of feminism. The early record mixes their views with later interpretation."
 },
 "post-left-anarchy": {
 "originYear": 1844,
 "emergenceYear": 1985,
 "origins": "Stirner; Situationists",
 "emergence": "Essays by Bob Black and others, 1980s",
-"development": "Term established in the 1990s"
+"development": "Term established in the 1990s",
+"note": "The phrase dates from Black’s Anarchy after Leftism (1997). It is mainly a critique of the left carried in journals, not a programme, so most institutional values are inferred."
 },
 "platformism": {
 "originYear": 1870,
 "emergenceYear": 1926,
 "origins": "Bakuninist organisational ideas",
 "emergence": "Organisational Platform (1926)",
-"development": "Postwar revivals; especifismo"
+"development": "Postwar revivals; especifismo",
+"note": "The 1926 Platform was a draft by Russian exiles that many leading anarchists opposed, and the general union it proposed was not realised. Later platformist groups adapted it differently."
 },
 "communization": {
 "originYear": 1840,
 "emergenceYear": 1969,
 "origins": "Early Marx; left communism",
 "emergence": "French ultra-left after 1968",
-"development": "Théorie Communiste, Tiqqun and others"
+"development": "Théorie Communiste, Tiqqun and others",
+"note": "This is a theoretical debate in journals and books with no historical society to examine, and its currents disagree on what the process would involve."
 },
 "autonomous-marxism": {
 "originYear": 1845,
 "emergenceYear": 1961,
 "origins": "Marx; council communism",
 "emergence": "Italian operaismo, early 1960s",
-"development": "Autonomia in the 1970s; Negri"
+"development": "Autonomia in the 1970s; Negri",
+"note": "The current moved from 1960s workerism to the looser Autonomia of the 1970s, and was disrupted by arrests from 1979. Tronti, Negri and others took different paths, so its values vary by period."
 },
 "council-communism": {
 "originYear": 1905,
 "emergenceYear": 1920,
 "origins": "Russian soviets of 1905 and 1917",
 "emergence": "Pannekoek and Gorter, c.1920",
-"development": "Dutch–German left; post-1968 interest"
+"development": "Dutch–German left; post-1968 interest",
+"note": "Its mass influence was short, in Germany and the Netherlands around 1919–23, and it continued mainly through small groups and writers. Little shows how councils would have governed over time."
 },
 "situationism": {
 "originYear": 1920,
