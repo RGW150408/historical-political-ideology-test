@@ -1,0 +1,143 @@
+#!/usr/bin/env python3
+"""Checks for the experimental build, and that results match the original.
+Run: python3 tests/browser_experimental_test.py <path-to-original-project> [screenshot-dir]"""
+import functools, http.server, json, random, sys, threading
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+ROOT = Path(__file__).resolve().parent.parent
+ORIGINAL = Path(sys.argv[1]).resolve()
+SHOTS = Path(sys.argv[2]) if len(sys.argv) > 2 else None
+if SHOTS: SHOTS.mkdir(parents=True, exist_ok=True)
+
+class Quiet(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *a): pass
+
+def serve(folder):
+    s = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Quiet, directory=str(folder)))
+    threading.Thread(target=s.serve_forever, daemon=True).start()
+    return f'http://127.0.0.1:{s.server_port}/'
+
+NEW, OLD = serve(ROOT), serve(ORIGINAL)
+checks = 0
+def check(ok, what):
+    global checks
+    checks += 1
+    if not ok: raise AssertionError(what)
+
+SIZES = {'short': 40, 'standard': 80, 'long': 160, 'extended': 320}
+def session(page, seed):
+    r = random.Random(seed)
+    length = list(SIZES)[seed % 4]
+    ids = page.evaluate('async l => (await import("./js/selection.js")).selectQuestionIds(l)', length)
+    return {'method': '0.5.1', 'length': length, 'ids': ids, 'current': len(ids) - 1,
+            'answers': [r.choice([-3, -2, -1, 0, 1, 2, 3]) for _ in ids], 'finished': True}
+
+def results(page, url, data):
+    page.goto(url)
+    page.evaluate('s => sessionStorage.setItem("ideologyTestSession", s)', json.dumps(data))
+    page.reload()
+    page.wait_for_selector('#topMatches .match-row')
+
+def fingerprint(page):
+    # text only, without whitespace, so that names becoming buttons does not count
+    return page.evaluate('''() => ['valuesCard', 'valueBreakdown', 'topMatches', 'periodResults', 'peopleMatches', 'countryMatches']
+        .map(id => document.getElementById(id).textContent.replace(/\\s+/g, ''))''')
+
+def visible(page, selector):
+    return page.is_visible(selector)
+
+with sync_playwright() as p:
+    browser = p.chromium.launch()
+
+    # 1. Results are identical to the original.
+    a, b = browser.new_page(), browser.new_page()
+    for seed in range(40):
+        a.goto(OLD)
+        data = session(a, seed)  # one question set, given to both versions
+        results(a, OLD, data); results(b, NEW, data)
+        check(fingerprint(a) == fingerprint(b), f'results differ for seed {seed}')
+    a.close(); b.close()
+
+    for name, size, phone in [('phone', (360, 740), True), ('small', (320, 640), True), ('desktop', (1280, 800), False)]:
+        page = browser.new_page(viewport={'width': size[0], 'height': size[1]}, is_mobile=phone, has_touch=phone)
+        errors = []
+        page.on('pageerror', lambda e: errors.append(str(e)))
+        page.on('console', lambda m: m.type == 'error' and errors.append(m.text))
+        width = lambda: page.evaluate('document.documentElement.scrollWidth - document.documentElement.clientWidth')
+        shot = lambda f: SHOTS and page.screenshot(path=str(SHOTS / f'{name}-{f}.png'))
+
+        # 2. Answers and the question screen.
+        page.goto(NEW)
+        check(page.title().startswith('[Experimental]') and visible(page, '.dev-banner'), 'marked experimental')
+        page.click('#methodBtn'); check(page.evaluate('document.getElementById("method").open'), 'how it works opens')
+        shot('method'); page.click('#closeMethodBtn')
+        check(not page.evaluate('document.getElementById("method").open'), 'how it works closes')
+        page.click('label:has(input[value=short])'); page.click('#beginBtn')
+        labels = page.eval_on_selector_all('.segment span', 'els => els.map(e => [e.textContent, e.getBoundingClientRect().width])')
+        check([t for t, _ in labels] == ['Strongly Disagree', 'Disagree', 'Mildly Disagree', 'Neutral', 'Mildly Agree', 'Agree', 'Strongly Agree'], 'seven labels in order')
+        boxes = page.eval_on_selector_all('.segment', 'els => els.map(e => { const r = e.getBoundingClientRect(); return [r.x, r.y, r.width, r.height] })')
+        if phone:
+            check(all(w > 20 for _, w in labels), 'labels visible')
+            check(all(h >= 43.5 for *_, h in boxes) and len({round(x) for x, *_ in boxes}) == 1, 'stacked, 44px high')
+        else:
+            check(len({round(y) for _, y, *_ in boxes}) == 1, 'desktop keeps one row')
+            check(visible(page, '#methodBtn'), 'desktop keeps how-it-works in a test')
+        page.click('.segment.s6'); shot('question')
+        check(page.is_enabled('#nextBtn') and page.inner_text('#nextBtn').startswith('Next'), 'tap selects')
+        page.keyboard.press('2'); check(page.eval_on_selector('input[name=answer]:checked', 'e => e.closest("label").className').endswith('s2'), 'number keys')
+        page.keyboard.press('ArrowRight'); check(page.eval_on_selector('input[name=answer]:checked', 'e => e.closest("label").className').endswith('s3'), 'arrow keys')
+        page.check('#autoAdvance'); page.click('.segment.s5'); page.wait_for_timeout(800)
+        check(page.inner_text('#progressLabel').startswith('Question 2 '), 'auto-advance')
+        page.uncheck('#autoAdvance')
+        page.click('#prevBtn'); check(page.is_checked('.s5 input'), 'previous keeps the answer')
+        page.click('#nextBtn')
+        while page.is_visible('#quiz'):
+            page.click('.dont-know' if page.inner_text('#progressLabel').startswith('Question 3 ') else '.segment.s5')
+            check(page.evaluate('document.getElementById("questionText").getBoundingClientRect().top') >= 0, 'question in view')
+            page.click('#nextBtn')
+        check(width() <= 0, f'{name} results overflow')
+
+        # 3. Profiles open from matches, and closing returns to the same place.
+        page.goto(NEW); results(page, NEW, session(page, 2)); page.wait_for_timeout(900)
+        for section, kind in [('topMatches', 'ideology'), ('peopleMatches', 'person')]:
+            links = page.locator(f'#{section} button.era-link')
+            check(links.count() == 5, f'{section} has five links')
+            for i in range(5):
+                text = links.nth(i).inner_text()
+                links.nth(i).click()
+                check(page.inner_text('#profile h3') == text, f'{kind} profile {text}')
+                if i == 0: shot(f'profile-{kind}')
+                before = page.evaluate('scrollY')
+                page.keyboard.press('Escape') if i % 2 else page.click('#profile [data-action=close-detail]')
+                check(not page.evaluate('document.getElementById("profile").open') and abs(page.evaluate('scrollY') - before) < 2, 'returns to the same place')
+        check(page.locator('#periodResults button.era-link').count() == 16, 'timeline links still there')
+        page.locator('#countryMatches button.era-link').first.click()
+        check(page.evaluate('document.getElementById("profile").open'), 'country profile still opens'); page.keyboard.press('Escape')
+
+        # 4. Section buttons and comparison.
+        page.evaluate('scrollTo(0, 0)'); page.wait_for_timeout(200); shot('results-top')
+        nav = page.eval_on_selector_all('#resultsNav button', 'els => els.map(e => { const r = e.getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth })')
+        check(len(nav) == 7 and all(nav), 'all section buttons on screen')
+        for target in ['valuesCard', 'valueBreakdown', 'topTitle', 'eraTitle', 'peopleTitle', 'countryTitle']:
+            page.click(f'#resultsNav [data-target={target}]'); page.wait_for_timeout(1500)
+            gap = page.evaluate(f'document.getElementById("{target}").getBoundingClientRect().top - document.getElementById("resultsNav").getBoundingClientRect().bottom')
+            check(gap >= -2, f'{target} hidden under the buttons ({gap})')
+            if target == 'topTitle': shot('ideologies')
+        for trigger in ['#resultsNav .nav-compare', '#compareTopBtn', '#compareResultsBtn']:
+            page.click(trigger)
+            check(visible(page, '#compare') and 'Your profile' in page.inner_text('#compareSelectors'), f'compare from {trigger}')
+            check(width() <= 0, 'compare overflow')
+            shot('compare')
+            page.click('#closeCompareBtn'); check(visible(page, '#results') and not visible(page, '#compare'), 'back to results')
+
+        # 5. Explore still works.
+        page.goto(NEW); page.evaluate('sessionStorage.clear()'); page.reload()
+        page.click('#exploreBtn')
+        for tab in ['explore', 'countries', 'people', 'values']:
+            page.click(f'#exploreTabs [data-tab={tab}]'); check(visible(page, f'#{tab}') and width() <= 0, f'{tab} tab')
+        page.click('#changelogBtn'); check(page.evaluate('document.getElementById("changelog").open'), 'changelog')
+        check(not errors, f'{name} errors: {errors}')
+        page.close()
+    browser.close()
+print(f'OK: {checks} checks passed.')

@@ -337,3 +337,55 @@ kbd { font-family: inherit; border: 0; }
 .explore-tabs.hidden { display: none; }
 .explore-tabs .era-tab { font-size: .9rem; }
 @media (max-width: 560px) { #countries.card { padding: 1.25rem .85rem; } }
+
+/* ---- Experimental build ----------------------------------------------- */
+.dev-banner { text-align: center; font-size: .74rem; color: #93c5fd; border: 1px dashed #46587a; border-radius: 8px; padding: .3rem .6rem; margin-bottom: 1rem; }
+.header-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: .5rem; }
+body:has(:is(#quiz, #results, #explore, #countries, #people, #values, #compare):not(.hidden)) .header-actions { flex-shrink: 0; justify-content: flex-end; }
+
+/* How it works */
+dialog#method { width: min(680px, calc(100vw - 1.5rem)); max-height: 85vh; margin: auto; padding: 1.25rem; overflow-y: auto; background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 12px; }
+dialog#method::backdrop { background: rgba(0,0,0,0.65); }
+#method h3 { font-size: 1rem; color: #93c5fd; margin: 1.1rem 0 .4rem; }
+#method p, #method li { font-size: .9rem; margin-bottom: .5rem; }
+#method ul { padding-left: 1.2rem; }
+
+/* Names in the result lists open profiles. */
+.match-row .name { display: flex; align-items: center; gap: .35rem; min-width: 0; }
+.match-row .era-link { margin: 0; font-size: .9rem; min-height: 2.75rem; overflow-wrap: anywhere; }
+.match-row { padding-top: .25rem; padding-bottom: .25rem; }
+.person-head .ideology-name { display: flex; align-items: baseline; gap: .35rem; min-width: 0; }
+.person-head .ideology-name .era-link { margin: 0; font-size: inherit; overflow-wrap: anywhere; }
+.distance-note { margin-bottom: .75rem; }
+.inline-link { padding: 0; font-size: inherit; }
+
+/* Section buttons wrap, so none starts off screen. */
+.results-nav { flex-wrap: wrap; justify-content: center; overflow-x: visible; }
+.results-nav .nav-compare { border-color: var(--accent); background: rgba(59,130,246,.18); }
+@media (max-width: 620px) {
+  .results-nav { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .results-nav button { padding: .45rem .25rem; }
+  .results-nav button[data-target="valueBreakdown"] { font-size: .74rem; }
+  .section-title, .values-card, .value-breakdown { scroll-margin-top: 6.5rem; }
+
+  /* Every answer is a full-width, labelled button. */
+  .segments { grid-template-columns: 1fr; gap: 4px; }
+  .segment, .segment:first-child, .segment:last-child { border-radius: 8px; }
+  .segment { min-height: 2.75rem; padding: .4rem .75rem; font-size: .92rem; color: var(--text); }
+  .segment span { position: static; width: auto; height: auto; overflow: visible; clip-path: none; }
+  .segment kbd { display: none; }
+  .scale-ends { display: none; }
+}
+
+/* On phones the title keeps its own line, and the test screen stays compact. */
+@media (max-width: 620px) {
+  body:has(:is(#results, #explore, #countries, #people, #values, #compare):not(.hidden)) header { flex-direction: column; gap: .5rem; text-align: center; }
+  body:has(#quiz:not(.hidden)) #methodBtn { display: none; }
+}
+#compare .detail-head { flex-wrap: wrap; }
+#compare .detail-head > :first-child { overflow-wrap: normal; }
+@media (max-width: 620px) {
+  /* The highlighted button already shows the choice; the spoken readout stays for screen readers. */
+  .answer-readout { position: absolute; width: 1px; height: 1px; min-height: 0; margin: 0; overflow: hidden; clip-path: inset(50%); }
+  .segments { margin-bottom: .6rem; }
+}

@@ -41,9 +41,10 @@ export function renderResults({ scores, versionLine, enough, top, eras, people, 
   byId('valuesCard').innerHTML = valuesCardHTML(card, scores, matches, places);
   byId('valueBreakdown').innerHTML = valueBreakdownHTML(scores);
   byId('resultsLength').textContent = versionLine;
+  document.querySelector('.distance-note').classList.toggle('hidden', !enough);
 
   byId('topMatches').innerHTML = enough
-    ? top.map((m, i) => `<div class="match-row"><span class="name">${i + 1}. ${escapeHTML(m.name)}</span>${meterHTML(similarity(m.dist))}<span class="dist">distance ${m.dist.toFixed(2)}</span></div>`).join('')
+    ? top.map((m, i) => `<div class="match-row"><span class="name">${i + 1}. <button type="button" class="era-link" data-kind="ideology" data-id="${escapeHTML(m.id)}" aria-haspopup="dialog">${escapeHTML(m.name)}</button></span>${meterHTML(similarity(m.dist))}<span class="dist">distance ${m.dist.toFixed(2)}</span></div>`).join('')
     : `<p class="subtle-note">No matches are shown: only ${Object.keys(scores).length} of ${DOMAINS.length} domains had enough answers, and matching needs at least ${MIN_DOMAINS}.</p>`;
 
   const thinkerFor = new Map(thinkers.map(t => [t.period.key, t]));
@@ -69,7 +70,7 @@ export function renderResults({ scores, versionLine, enough, top, eras, people, 
   byId('peopleMatches').innerHTML = matches.length
     ? matches.map((p, i) => `<div class="period-card person-card">
         <div class="person-head">
-          <div class="ideology-name">${i + 1}. ${escapeHTML(p.name)}</div>
+          <div class="ideology-name">${i + 1}. <button type="button" class="era-link" data-kind="person" data-id="${escapeHTML(p.id)}" aria-haspopup="dialog">${escapeHTML(p.name)}</button></div>
           <div class="sim"><strong>${p.similarity}%</strong> similar</div>
         </div>
         ${meterHTML(p.similarity)}

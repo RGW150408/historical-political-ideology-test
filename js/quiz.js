@@ -87,6 +87,10 @@ export function renderQuestion() {
   document.getElementById('prevBtn').disabled = current === 0;
   document.getElementById('nextBtn').disabled = answers[current] === null;
   document.getElementById('nextBtn').textContent = current === ids.length-1 ? 'See Results' : 'Next →';
+  /* The stacked answers can be taller than a small screen, so a new question starts in view. */
+  const wrap = document.querySelector('.progress-wrap');
+  const below = document.getElementById('nextBtn').getBoundingClientRect().bottom > window.innerHeight;
+  if (wrap.getBoundingClientRect().top < 0 || below) wrap.scrollIntoView({ block: 'start' });
 }
 
 const answeredCount = () => answers.filter(a => a !== null).length;

@@ -3,15 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Historical Political Ideology Test</title>
+<title>[Experimental] Historical Political Ideology Test</title>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <div class="container">
+  <p class="dev-banner">Experimental build · not published</p>
   <header>
     <h1>Historical Political Ideology Test</h1>
     <p>40 to 320 questions · 20 domains · 219 ideologies · 8 historical eras</p>
-    <button type="button" class="btn-secondary changelog-button" id="changelogBtn" aria-haspopup="dialog">View Changelog</button>
+    <div class="header-actions">
+      <button type="button" class="btn-secondary changelog-button" id="methodBtn" aria-haspopup="dialog">How it works</button>
+      <button type="button" class="btn-secondary changelog-button" id="changelogBtn" aria-haspopup="dialog">View Changelog</button>
+    </div>
   </header>
 
   <div id="intro" class="card intro-card">
@@ -154,16 +158,19 @@
       <button type="button" data-target="eraTitle">History</button>
       <button type="button" data-target="peopleTitle">People</button>
       <button type="button" data-target="countryTitle">Countries</button>
+      <button type="button" class="nav-compare" data-action="compare">Compare</button>
     </nav>
     <section id="valuesCard" class="values-card" aria-label="Your values"></section>
     <div class="results-actions">
       <button type="button" class="btn-primary" id="copyBtn">Copy summary</button>
+      <button type="button" class="btn-secondary" id="compareTopBtn">Compare with your results</button>
       <button type="button" class="btn-secondary" id="downloadBtn">Download card image</button>
       <button type="button" class="btn-secondary" id="retakeTopBtn">Retake test</button>
       <p class="subtle-note" id="actionStatus" role="status"></p>
     </div>
     <section id="valueBreakdown" class="value-breakdown" aria-label="How your values were formed"></section>
     <h3 class="section-title" id="topTitle">Overall Closest Ideologies</h3>
+    <p class="subtle-note distance-note">Distance is the typical gap between your scores and an ideology’s, on the ten-point scale from −5 to +5. Lower means closer, and small differences between matches mean little. Select a name to read its profile. <button type="button" class="help-toggle inline-link" id="distanceHelpBtn" aria-haspopup="dialog">How matching works</button></p>
     <div class="top-matches" id="topMatches"></div>
     <div class="section-download"><button type="button" class="btn-secondary" id="downloadIdeologiesBtn">Download ideologies image</button></div>
     <h3 class="section-title" id="eraTitle">Historical Placement</h3>
@@ -193,6 +200,42 @@
 </dialog>
 
 <dialog id="profile" aria-label="Profile"></dialog>
+
+<dialog id="method" aria-labelledby="methodTitle">
+  <div class="detail-head">
+    <h2 id="methodTitle">How it works</h2>
+    <button type="button" class="btn-secondary detail-close" id="closeMethodBtn">Close</button>
+  </div>
+
+  <h3>From answers to scores</h3>
+  <p>Each answer runs from Strongly disagree (−3) to Strongly agree (+3). Some statements are worded in the opposite direction, and their answers are flipped. Your score in each of the 20 domains is the average of its answers, shown from −5 to +5. All questions count equally.</p>
+  <p>“Don’t know” is left out. A domain is scored only if you answer at least half of its questions. Matches need at least 15 scored domains.</p>
+
+  <h3>What “distance” means</h3>
+  <p>Your scores are compared with a profile’s scores, domain by domain, over the domains both have. Distance is the root-mean-square of those gaps, so one large gap counts for more than several small ones. It is on the same ten-point scale as the scores: 0 is identical, and lower is closer.</p>
+  <p>“Similar” percentages are 100% minus the distance as a share of ten points. They are not a probability, or a share of your views that you hold in common.</p>
+  <p>Matches that are only a few hundredths apart are practically tied. A few different answers could change their order.</p>
+
+  <h3>What is matched</h3>
+  <ul>
+    <li>Ideologies: 219. A reference point, True Centrism, can be browsed but is never a result.</li>
+    <li>Historical eras: the closest ideology and thinker in each of eight periods. Each can appear at most twice, so an era may not show the very closest one; a note says when.</li>
+    <li>Philosophers and politicians: 124 people.</li>
+    <li>Countries: 86 profiles, each a state in one period. The overall list shows each state once.</li>
+  </ul>
+
+  <h3>Where the profile scores come from</h3>
+  <p><strong>Every profile score is a judgement, not a measurement, and there is no record of an independent review.</strong></p>
+  <ul>
+    <li>39 newer ideologies, and the people and countries, have a written reason for each score and a list of sources. This material was drafted by Claude, an AI model.</li>
+    <li>Many of those sources were not checked while drafting. Where a page was looked up, often only a short extract was read.</li>
+    <li>The other 180 ideologies have scores without recorded reasons or sources.</li>
+    <li>Estimates are labelled on the profile.</li>
+  </ul>
+
+  <h3>How to read your results</h3>
+  <p>A match shows that scores are close. It is not an identity, a recommendation or an endorsement of anyone’s actions.</p>
+</dialog>
 
 <script type="module" src="js/app.js"></script>
 </body>

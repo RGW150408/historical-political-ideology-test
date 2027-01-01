@@ -61,7 +61,7 @@ export function initQuestionControls(api) {
     /* The last question never submits itself. */
     if (!toggle.checked || api.isLast()) return;
     timer = setTimeout(() => {
-      if (!byId('quiz').classList.contains('hidden') && !byId('changelog').open) api.next();
+      if (!byId('quiz').classList.contains('hidden') && !document.querySelector('dialog[open]')) api.next();
     }, AUTO_DELAY);
   };
   const choose = input => {
@@ -75,7 +75,7 @@ export function initQuestionControls(api) {
   byId('changelogBtn').addEventListener('click', cancelAutoAdvance);
 
   document.addEventListener('keydown', e => {
-    if (byId('quiz').classList.contains('hidden') || byId('changelog').open) return;
+    if (byId('quiz').classList.contains('hidden') || document.querySelector('dialog[open]')) return;
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     const inputs = [...byId('scaleOptions').querySelectorAll('.segment input')];
     const dontKnow = byId('scaleOptions').querySelector('.dont-know input');

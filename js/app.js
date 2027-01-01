@@ -1,5 +1,5 @@
 import { startTest, resumeTest, compareResults, clearSession, toggleHelp, selectAnswer, nextQuestion, prevQuestion, isLastQuestion } from './quiz.js';
-import { initQuestionControls } from './questionView.js';
+import { initQuestionControls, cancelAutoAdvance } from './questionView.js';
 import { initResultsControls } from './resultsView.js';
 import {
   closeExplore, renderIdeologyBrowser, closeIdeologyDetail,
@@ -60,6 +60,8 @@ const openProfile = e => {
 };
 on('periodResults', 'click', openProfile);
 on('countryMatches', 'click', openProfile);
+on('topMatches', 'click', openProfile);
+on('peopleMatches', 'click', openProfile);
 on('profile', 'click', e => {
   if (e.target.id === 'profile' || e.target.closest('[data-action="close-detail"]')) e.currentTarget.close();
 });
@@ -83,6 +85,16 @@ const retake = () => {
 on('restartBtn', 'click', retake);
 initResultsControls({ retake });
 on('compareResultsBtn', 'click', () => compareResults());
+on('compareTopBtn', 'click', () => compareResults());
+on('resultsNav', 'click', e => {
+  if (e.target.closest('button[data-action="compare"]')) compareResults();
+});
+const method = document.getElementById('method');
+const openMethod = () => { cancelAutoAdvance(); method.showModal(); method.scrollTop = 0; };
+on('methodBtn', 'click', openMethod);
+on('distanceHelpBtn', 'click', openMethod);
+on('closeMethodBtn', 'click', () => method.close());
+on('method', 'click', e => { if (e.target === method) method.close(); });
 on('quitBtn', 'click', () => {
   if (confirm('Leave this test? Your answers will be cleared.')) restart();
 });
