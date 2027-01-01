@@ -612,14 +612,16 @@ export const HISTORY = {
 "emergenceYear": 1933,
 "origins": "Enlightenment; 19th-century secularism",
 "emergence": "Humanist Manifesto (1933)",
-"development": "Label common from the mid-20th century"
+"development": "Label common from the mid-20th century",
+"note": "It is a life stance more than a political programme. Humanists hold a range of economic views, so many political scores are inferred."
 },
 "cosmopolitanism": {
 "originYear": -400,
 "emergenceYear": 1750,
 "origins": "Cynics and Stoics",
 "emergence": "Enlightenment restatement (Kant, 1795)",
-"development": "Globalisation-era theory"
+"development": "Globalisation-era theory",
+"note": "It is chiefly a moral and philosophical idea with versions reaching back to ancient Greece, and they differ on whether it calls for any world institutions."
 },
 "liberal-internationalism": {
 "originYear": 1795,
@@ -627,42 +629,47 @@ export const HISTORY = {
 "origins": "Kant; Cobden",
 "emergence": "Wilson and the League of Nations",
 "development": "UN and postwar institutions",
-"note": "Some historians date it to the mid-19th century."
+"note": "Some historians date it to the nineteenth century, and it has taken different forms since, so its positions depend on which version is meant."
 },
 "federalism-supranational": {
 "originYear": 1795,
 "emergenceYear": 1920,
 "origins": "Kant; 19th-century European federation schemes",
 "emergence": "Interwar federalist movements",
-"development": "European integration after 1950"
+"development": "European integration after 1950",
+"note": "It has been argued for by socialists, liberals and others, and the European Union only partly follows it, so there is no complete practical example."
 },
 "keynesianism": {
 "originYear": 1900,
 "emergenceYear": 1936,
 "origins": "Underconsumption debates",
 "emergence": "Keynes, General Theory (1936)",
-"development": "Postwar consensus; revival after 2008"
+"development": "Postwar consensus; revival after 2008",
+"note": "It is first a theory of the economy. Its followers differ on policy and it says little about culture, religion or many other areas."
 },
 "communitarianism-centre-left": {
 "originYear": -350,
 "emergenceYear": 1980,
 "origins": "Aristotle; Hegel; Tönnies",
 "emergence": "1980s critiques of liberalism",
-"development": "1990s Responsive Communitarianism"
+"development": "1990s Responsive Communitarianism",
+"note": "Several philosophers linked with it rejected the label, and political versions differ from the academic debate."
 },
 "agrarianism-progressive": {
 "originYear": 1700,
 "emergenceYear": 1860,
 "origins": "Jeffersonian and physiocratic thought",
 "emergence": "Farmers' movements, later 19th century",
-"development": "Interwar peasant parties"
+"development": "Interwar peasant parties",
+"note": "Farmers’ movements and parties differed widely between countries and periods, and many moved between left and right."
 },
 "labourism": {
 "originYear": 1830,
 "emergenceYear": 1890,
 "origins": "Chartism and trade unionism",
 "emergence": "Labour representation movements",
-"development": "UK Labour after 1900"
+"development": "UK Labour after 1900",
+"note": "The term lacks an agreed definition and was popularised partly by critics, and it describes a habit of practice more than a written doctrine."
 },
 "indigenism": {
 "originYear": 1550,
@@ -670,28 +677,31 @@ export const HISTORY = {
 "origins": "Colonial-era defences of Indigenous peoples",
 "emergence": "Latin American indigenismo",
 "development": "Indigenous-led movements from the 1970s",
-"note": "State indigenismo and Indigenous-led politics differ considerably."
+"note": "State-led indigenismo and politics led by Indigenous peoples themselves differ considerably, and Indigenous movements are very diverse."
 },
 "pacifism": {
 "originYear": 30,
 "emergenceYear": 1660,
 "origins": "Early Christian non-violence",
 "emergence": "Quaker peace testimony; peace societies from 1815",
-"development": "Word 'pacifism' coined c.1901"
+"development": "Word 'pacifism' coined c.1901",
+"note": "It ranges from absolute rejection of violence to opposition to particular wars, and says little about economics or government."
 },
 "radical-centrism": {
 "originYear": 1970,
 "emergenceYear": 1990,
 "origins": "Third-party and reform thought",
 "emergence": "1990s",
-"development": "2000s"
+"development": "2000s",
+"note": "It is a loose, recent label with no agreed doctrine or party, and critics question how it differs from ordinary centrism."
 },
 "third-way": {
 "originYear": 1936,
 "emergenceYear": 1992,
 "origins": "Earlier 'middle way' ideas",
 "emergence": "New Democrats and New Labour, 1990s",
-"development": "Late 1990s"
+"development": "Late 1990s",
+"note": "It is tied to a few governments of the 1990s and 2000s, its content was disputed at the time and the term has since fallen from use."
 },
 "liberal-centrism": {
 "originYear": 1689,
@@ -699,7 +709,7 @@ export const HISTORY = {
 "origins": "Locke, Montesquieu",
 "emergence": "French juste milieu and constitutional liberalism",
 "development": "20th-century centre parties",
-"note": "No agreed founding point."
+"note": "There is no agreed founding point or doctrine, and what counts as the centre moves between countries and periods."
 },
 "ordoliberalism": {
 "originYear": 1890,
@@ -710,14 +720,16 @@ export const HISTORY = {
 "source": [
 "Article on the genesis of ordoliberalism (Springer)",
 "https://link.springer.com/article/10.1007/s11127-021-00879-w"
-]
+],
+"note": "Its first generation disagreed on social and moral questions, and it is often confused with wider neoliberalism."
 },
 "social-market-economy": {
 "originYear": 1930,
 "emergenceYear": 1946,
 "origins": "Ordoliberalism; Christian social ethics",
 "emergence": "Müller-Armack's term (1946)",
-"development": "West Germany from 1949"
+"development": "West Germany from 1949",
+"note": "It was presented as an adaptable framework, not a fixed system, and later governments and parties use the term in different ways."
 },
 "christian-democracy": {
 "originYear": 1789,
