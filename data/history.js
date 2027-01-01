@@ -981,7 +981,7 @@ export const HISTORY = {
 "origins": "Labour theory of property; republicanism",
 "emergence": "Jacksonian-era politics",
 "development": "US populist movements",
-"note": "The term is largely an analyst's label."
+"note": "The term is largely an analyst’s label for a style of argument found on both left and right, so there is no single programme."
 },
 "populist-autarky": {
 "originYear": 1800,
@@ -989,63 +989,71 @@ export const HISTORY = {
 "origins": "Fichte's closed commercial state; List",
 "emergence": "Not clearly established",
 "development": "Interwar autarky programmes",
-"note": "A descriptive category rather than a named tradition."
+"note": "It is a descriptive category rather than a named tradition. The sources cover related ideas only, so its scores are not historically verified."
 },
 "kemalism": {
 "originYear": 1860,
 "emergenceYear": 1923,
 "origins": "Ottoman reformism; positivism",
 "emergence": "Turkish Republic (1923)",
-"development": "Six principles codified 1931–37"
+"development": "Six principles codified 1931–37",
+"note": "Its principles were applied differently under Atatürk and by later parties, the military and courts, which all claimed his name."
 },
 "pancasila": {
 "originYear": 1920,
 "emergenceYear": 1945,
 "origins": "Indonesian nationalism",
 "emergence": "Sukarno's speech (1945)",
-"development": "State ideology under successive regimes"
+"development": "State ideology under successive regimes",
+"note": "It is a set of broad state principles that Sukarno, Suharto’s New Order and later governments interpreted very differently."
 },
 "integral-nationalism": {
 "originYear": 1870,
 "emergenceYear": 1900,
 "origins": "Counter-revolutionary thought",
 "emergence": "Maurras and Action Française",
-"development": "Interwar Europe"
+"development": "Interwar Europe",
+"note": "It is mainly tied to Maurras and one French movement, and wider use of the label for other countries is debated."
 },
 "conservative-liberalism": {
 "originYear": 1790,
 "emergenceYear": 1815,
 "origins": "Burke; moderate Enlightenment",
 "emergence": "French Doctrinaires and similar currents",
-"development": "19th–20th century parties"
+"development": "19th–20th century parties",
+"note": "The label is applied mostly by scholars to a range of parties, and its boundary with liberal conservatism is unclear."
 },
 "fiscal-conservatism": {
 "originYear": 1776,
 "emergenceYear": 1830,
 "origins": "Smith on public debt",
 "emergence": "19th-century 'sound finance'",
-"development": "Modern label and politics, 20th century"
+"development": "Modern label and politics, 20th century",
+"note": "It is a position on budgets and spending more than a full ideology, and governments using it have often run deficits."
 },
 "thatcherism": {
 "originYear": 1945,
 "emergenceYear": 1975,
 "origins": "Neoliberal and Conservative thought",
 "emergence": "Thatcher's leadership from 1975",
-"development": "1979–1990 government"
+"development": "1979–1990 government",
+"note": "Historians disagree on how coherent it was and how far policy followed ideas, and it changed over her years in office."
 },
 "reaganism": {
 "originYear": 1955,
 "emergenceYear": 1980,
 "origins": "Postwar US conservative fusionism",
 "emergence": "Reagan presidency",
-"development": "1980s"
+"development": "1980s",
+"note": "Rhetoric and policy often differed, and his record has been reinterpreted by later supporters and critics."
 },
 "neoconservatism": {
 "originYear": 1950,
 "emergenceYear": 1970,
 "origins": "Cold War liberalism",
 "emergence": "US intellectuals, c.1970",
-"development": "1990s–2000s"
+"development": "1990s–2000s",
+"note": "Its early concerns were mainly domestic and later ones mainly foreign policy, and several people linked with it rejected the label."
 },
 "traditionalist-conservatism": {
 "originYear": 1688,
@@ -1056,14 +1064,16 @@ export const HISTORY = {
 "source": [
 "Stanford Encyclopedia of Philosophy: Conservatism",
 "https://plato.stanford.edu/entries/conservatism/"
-]
+],
+"note": "It is sceptical of fixed programmes and rooted in particular national traditions, so its positions vary between countries."
 },
 "social-conservatism": {
 "originYear": 1790,
 "emergenceYear": 1830,
 "origins": "Religious and counter-revolutionary thought",
 "emergence": "19th-century moral politics",
-"development": "Modern label, late 20th century"
+"development": "Modern label, late 20th century",
+"note": "What counts as traditional differs between societies and periods, and it combines with very different economic views."
 },
 "national-conservatism": {
 "originYear": 1870,
@@ -1071,21 +1081,23 @@ export const HISTORY = {
 "origins": "19th-century national conservative parties",
 "emergence": "Current movement, later 2010s",
 "development": "Conferences from 2019",
-"note": "The name has also been used for older European parties."
+"note": "The name has also been used for older European parties, and the present movement is recent and still changing."
 },
 "paleoconservatism": {
 "originYear": 1920,
 "emergenceYear": 1985,
 "origins": "US 'Old Right'",
 "emergence": "Named in the 1980s",
-"development": "Buchanan campaigns, 1990s"
+"development": "Buchanan campaigns, 1990s",
+"note": "It is a small American current that has had little time in government, and its boundary with later national populism is disputed."
 },
 "cultural-conservatism": {
 "originYear": 1757,
 "emergenceYear": 1800,
 "origins": "Burke; Herder",
 "emergence": "Romantic-era defence of national culture",
-"development": "19th century onwards"
+"development": "19th century onwards",
+"note": "The culture to be conserved differs between countries, and the label says little about economics."
 },
 "right-wing-populism": {
 "originYear": 1850,
