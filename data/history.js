@@ -740,21 +740,24 @@ export const HISTORY = {
 "source": [
 "Encyclopedia.com: Christian Democracy",
 "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/christian-democracy"
-]
+],
+"note": "Parties using the name have differed widely between countries and decades, and religious teaching, party programmes and record in government do not always match."
 },
 "technocracy": {
 "originYear": 1800,
 "emergenceYear": 1919,
 "origins": "Saint-Simon",
 "emergence": "Term and movement c.1919–1933",
-"development": "Expert governance debates"
+"development": "Expert governance debates",
+"note": "It is more often a way of governing or a criticism than a self-declared ideology, and says little about culture or values."
 },
 "evidence-based-policy": {
 "originYear": 1900,
 "emergenceYear": 1997,
 "origins": "Social reform statistics; evidence-based medicine",
 "emergence": "UK policy agenda, late 1990s",
-"development": "2000s"
+"development": "2000s",
+"note": "It is a method for making policy more than an ideology, and does not itself say what goals policy should pursue, so most scores are inferred."
 },
 "syncretic-centrism": {
 "originYear": 1900,
@@ -762,7 +765,7 @@ export const HISTORY = {
 "origins": "Coalition politics",
 "emergence": "Not clearly established",
 "development": "Not clearly established",
-"note": "A descriptive category rather than a historical movement."
+"note": "It is a descriptive category rather than a historical movement, so there is no founding text or party and its scores are largely inferred."
 },
 "classical-liberalism": {
 "originYear": 1640,
@@ -770,35 +773,39 @@ export const HISTORY = {
 "origins": "Natural-law and English constitutional debates",
 "emergence": "Locke and Enlightenment political economy; 'liberal' as a party label from c.1810",
 "development": "Dominant in the 19th century",
-"note": "Calling 17th–18th century thinkers 'liberals' is retrospective."
+"note": "Calling seventeenth and eighteenth century thinkers liberals is retrospective, and they disagreed on democracy, empire and the role of the state."
 },
 "one-nation-conservatism": {
 "originYear": 1790,
 "emergenceYear": 1845,
 "origins": "Burke; Tory paternalism",
 "emergence": "Disraeli, Sybil (1845)",
-"development": "Postwar British Conservatism"
+"development": "Postwar British Conservatism",
+"note": "Disraeli did not use the phrase, and later Conservatives read their own programmes back into his career."
 },
 "liberal-conservatism": {
 "originYear": 1790,
 "emergenceYear": 1818,
 "origins": "Burke",
 "emergence": "Post-revolutionary constitutional conservatism",
-"development": "19th–20th century centre-right"
+"development": "19th–20th century centre-right",
+"note": "The label covers different mixes in different countries, and is often a party’s self-description more than a settled doctrine."
 },
 "compassionate-conservatism": {
 "originYear": 1945,
 "emergenceYear": 1996,
 "origins": "Religious and civic conservatism",
 "emergence": "US usage, 1990s",
-"development": "G. W. Bush, 2000"
+"development": "G. W. Bush, 2000",
+"note": "It was mainly associated with one American campaign and presidency, and its practice differed from its stated ideas."
 },
 "neoliberalism": {
 "originYear": 1920,
 "emergenceYear": 1947,
 "origins": "Classical liberalism; Lippmann Colloquium (1938)",
 "emergence": "Mont Pelerin Society (1947)",
-"development": "Policy dominance from the late 1970s"
+"development": "Policy dominance from the late 1970s",
+"note": "Scholars dispute its definition, the term is often used by critics, and few governments or thinkers apply it to themselves today."
 },
 "moderately-institutionalist-apoliticism": {
 "originYear": 1945,
@@ -806,7 +813,7 @@ export const HISTORY = {
 "origins": "Not clearly established",
 "emergence": "Not clearly established",
 "development": "Not clearly established",
-"note": "This appears not to be a recognised historical ideology."
+"note": "This does not appear to be a recognised historical ideology. The sources cover related ideas only, so its scores are not historically verified."
 },
 "third-positionism": {
 "originYear": 1919,
@@ -814,35 +821,39 @@ export const HISTORY = {
 "origins": "Interwar national-revolutionary ideas",
 "emergence": "Postwar neo-fascist 'third position'",
 "development": "1970s–80s",
-"note": "The label is also applied retrospectively to interwar groups."
+"note": "It is a small and fragmented current whose groups often disguise their aims, and the label is also applied retrospectively to interwar movements."
 },
 "national-bolshevism": {
 "originYear": 1917,
 "emergenceYear": 1919,
 "origins": "German and Russian responses to 1917",
 "emergence": "Hamburg group (1919); Niekisch",
-"development": "Russian National Bolshevik Party (1990s)"
+"development": "Russian National Bolshevik Party (1990s)",
+"note": "German, Russian émigré and post-Soviet versions differ greatly, and none held power."
 },
 "strasserism": {
 "originYear": 1920,
 "emergenceYear": 1925,
 "origins": "Völkisch 'socialism'",
 "emergence": "Strasser brothers within the Nazi Party",
-"development": "Postwar far-right revivals"
+"development": "Postwar far-right revivals",
+"note": "Much of the account of a distinct Strasserist wing comes from Otto Strasser’s later writings, which historians question, and it never held power."
 },
 "national-syndicalism": {
 "originYear": 1900,
 "emergenceYear": 1910,
 "origins": "Sorel; integral nationalism",
 "emergence": "French and Italian circles, c.1910",
-"development": "Italy, Spain, Portugal"
+"development": "Italy, Spain, Portugal",
+"note": "It took different forms in France, Italy, Spain and Portugal and was often absorbed into fascist regimes that did not carry out its programme."
 },
 "sorelianism": {
 "originYear": 1890,
 "emergenceYear": 1908,
 "origins": "Marx, Proudhon, Bergson",
 "emergence": "Reflections on Violence (1908)",
-"development": "Influence on left and right"
+"development": "Influence on left and right",
+"note": "Sorel changed his political allegiances several times and left no programme, and movements of both left and right have claimed his ideas."
 },
 "peronism": {
 "originYear": 1930,
