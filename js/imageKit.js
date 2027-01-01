@@ -2,7 +2,7 @@
    1080 × 1920 (9:16). It is measured first, then painted to fit. No library. */
 export const WIDTH = 1080, HEIGHT = 1920, PAD = 64, INNER = WIDTH - 2 * PAD;
 const FOOTER = 96;
-export const FONT = "'Segoe UI', system-ui, -apple-system, sans-serif";
+export const FONT = "'Inclusive Sans', 'Segoe UI', system-ui, -apple-system, sans-serif";
 export const INK = '#f1f5fb', MUTED = '#9fadc4', LINE = '#2d3a4f', ACCENT = '#60a5fa', BG = '#0c121c';
 
 /* Splits text into lines that fit; a single over-long word is broken too. */
@@ -56,6 +56,10 @@ function pen(ctx, paint, extra = 0) {
   };
   return p;
 }
+
+/* A canvas does not wait for a web font by itself, so ask for it first. */
+export const fontsReady = () => Promise.all([400, 700].map(weight =>
+  document.fonts.load(`${weight} 30px 'Inclusive Sans'`, 'Aa Łř'))).catch(() => {});
 
 export function render(draw) {
   const canvas = document.createElement('canvas');

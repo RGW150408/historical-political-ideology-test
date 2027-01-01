@@ -10,6 +10,7 @@ import { resolveValuesCard } from './valuesCard.js';
 import { valuesCardHTML, valueBreakdownHTML } from './valuesCardView.js';
 import { similarity, compareProfile, longReason, shortReason } from './similarity.js';
 import { summaryText } from './summary.js';
+import { fontsReady } from './imageKit.js';
 import { drawCard, drawIdeologies, drawPlacement, drawPeople, drawCountries } from './cardImage.js';
 import { dates } from './countries.js';
 import { eraName } from './countriesView.js';
@@ -113,9 +114,10 @@ async function copyText(text) {
   return done;
 }
 
-function download(draw, filename, what) {
+async function download(draw, filename, what) {
   const status = byId('actionStatus');
   const say = message => { status.textContent = message; byId('sectionStatus').textContent = message; };
+  await fontsReady();
   draw(shown).toBlob(blob => {
     if (!blob) { say('This browser could not make the image. A screenshot will work.'); return; }
     const link = document.createElement('a');
