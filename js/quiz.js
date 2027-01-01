@@ -6,9 +6,9 @@ import { selectQuestionIds, TEST_LENGTHS, DEFAULT_LENGTH } from './selection.js'
 import { parseSession } from './session.js';
 import { METHOD_VERSION } from './version.js';
 import { eraMatches, eraThinkers } from './eras.js';
-import { questionFor, DONT_KNOW, offersDontKnow, ideologiesFor } from './bank.js';
+import { questionFor, DONT_KNOW, offersDontKnow, ideologiesFor, peopleFor } from './bank.js';
 import { openCompareWithResults } from './explore.js';
-import { closestPeople } from './people.js';
+import { closestPeople, people as allPeople } from './people.js';
 import { renderResults } from './resultsView.js';
 import { renderScale, renderProgress, showReadout, cancelAutoAdvance } from './questionView.js';
 import { HELP_DRAFTS } from '../data/help-drafts.js';
@@ -172,8 +172,8 @@ export function showScores(scores, method, versionLine) {
   renderResults({
     scores, versionLine, enough, top,
     eras: enough ? eraMatches(scores, candidates, periods, method) : [],
-    people: closestPeople(scores, 5),
-    countries: closestCountries(scores, 5), countryEras: enough ? countriesByEra(scores, periods) : [], thinkers: enough ? eraThinkers(scores, periods) : []
+    people: closestPeople(scores, 5, peopleFor(method, allPeople)),
+    countries: closestCountries(scores, 5), countryEras: enough ? countriesByEra(scores, periods) : [], thinkers: enough ? eraThinkers(scores, periods, peopleFor(method, allPeople)) : []
   });
   renderExtras({ scores, method, enough, candidates, top });
   showSavedNote(false);

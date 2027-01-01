@@ -39,6 +39,9 @@ export const ideologiesFor = (method, list) => {
     .map(i => EARLIER_SCORES[i.id] ? { ...i, profile: { ...i.profile, ...EARLIER_SCORES[i.id] } } : i);
 };
 
+/* People added in 0.5.2 are left out of results saved under earlier methods. */
+export const peopleFor = (method, list) => method === '0.5.2' ? list : list.filter(p => p.since !== '0.5.2');
+
 const banks = { '0.5.0': v050, '0.5.1': v051, '0.5.2': current };
 
 export const questionFor = (id, method = METHOD_VERSION) => banks[method].get(id)?.question;

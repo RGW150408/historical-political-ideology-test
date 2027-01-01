@@ -995,3 +995,123 @@ W: The Meaning of Conservatism; The Aesthetics of Music; Green Philosophy; How t
 P: He edited The Salisbury Review and helped dissident scholars in communist Europe.
 D: His early emphasis on authority was joined by ecological and aesthetic themes.
 S: Tradition, nation and membership give high scores.
+
+@aristotle
+B: Born in Stagira in 384 BC, Aristotle studied at Plato's Academy, tutored Alexander and later founded a school in Athens.
+I: People are political animals who flourish in a well-ordered city. The best practical constitution mixes rule by the few and the many and rests on a large middle class.
+W: Politics; Nicomachean Ethics; Constitution of the Athenians.
+P: As a resident foreigner in Athens he held no office. His political thought shaped medieval, Islamic and modern philosophy.
+D: His surviving texts are lecture material, so the order in which his views formed is debated.
+S: Civic virtue and community drive his scores. His defence of slavery and of male rule raises the hierarchy score.
+
+@g-w-f-hegel
+B: Born in Stuttgart in 1770, Hegel studied theology at Tübingen, taught in Jena and Nuremberg and became professor in Berlin.
+I: Freedom is achieved in institutions: family, civil society and a rational constitutional state. History is the process by which this freedom becomes known.
+W: Phenomenology of Spirit; Science of Logic; Elements of the Philosophy of Right.
+P: He welcomed the French Revolution and supported Prussian reforms. Marx, British idealists and conservatives all drew on him.
+D: Early enthusiasm for revolution gave way to a defence of constitutional reform.
+S: Rationalism, progress and community drive his scores. Commentators reject both the purely conservative and purely progressive readings, so several values stay moderate.
+
+@charles-darwin
+B: Born in Shrewsbury in 1809 into a wealthy family with anti-slavery traditions, Darwin studied at Edinburgh and Cambridge and sailed on HMS Beagle.
+I: Species change through natural selection. In The Descent of Man he argued that sympathy and morality also evolved, while repeating racial and sexual hierarchies of his time.
+W: On the Origin of Species; The Descent of Man; The Voyage of the Beagle.
+P: He took little part in politics. His ideas were later used for many causes, including Social Darwinism, which is not the same as his own views.
+D: He moved from Anglican training towards agnosticism.
+S: He was not a political thinker, so many scores are low-confidence inferences. The hierarchy score reflects his own writing, not later Social Darwinism.
+
+@alexis-de-tocqueville
+B: Born in Paris in 1805 to an aristocratic family, Tocqueville trained in law, toured the United States and later sat as a deputy.
+I: Democratic equality is spreading and can secure or destroy liberty. Local government, free associations and mores guard against despotism.
+W: Democracy in America; The Old Regime and the Revolution.
+P: He was a deputy and briefly foreign minister, opposed slavery and supported French rule in Algeria.
+D: His early hopes from America gave way to concern about French centralisation after 1848.
+S: Liberty and localism drive his scores. His support for empire raises the foreign policy score.
+
+@thomas-more
+B: Born in London in 1478, More trained as a lawyer, joined the humanist circle of Erasmus and rose to be Lord Chancellor.
+I: Utopia imagines a commonwealth without private property. In office and in polemic he defended the Church's authority and the punishment of heresy.
+W: Utopia; History of King Richard III; A Dialogue Concerning Heresies.
+P: He resigned in 1532 and was executed in 1535. Socialists and Catholics have both claimed him.
+D: His later polemics are far less open in tone than his early humanism.
+S: Economic scores lean on Utopia, whose seriousness is disputed. Authority and religion rest on his conduct.
+
+@auguste-comte
+B: Born in Montpellier in 1798, Comte studied at the École Polytechnique and worked as Saint-Simon's secretary.
+I: Knowledge passes through theological, metaphysical and positive stages. A science of society should guide a new order based on altruism.
+W: Course of Positive Philosophy; System of Positive Polity.
+P: He held no political office. Positivism influenced reformers in Brazil, Mexico, Turkey and elsewhere.
+D: His later work added a Religion of Humanity that admirers such as Mill rejected.
+S: Rationalism, order and communal duty drive his scores.
+
+@pierre-joseph-proudhon
+B: Born in Besançon in 1809 to a poor family, Proudhon worked as a printer and largely educated himself.
+I: Property as unearned income is theft, while possession and fair exchange protect liberty. Free contracts and federation should replace the state.
+W: What Is Property?; System of Economical Contradictions; The Principle of Federation.
+P: He sat in the 1848 assembly and was imprisoned. Anarchists, syndicalists and some right-wing circles later claimed him.
+D: He moved from pure anarchy towards federalism.
+S: Decentralisation and anti-capitalism drive his scores, and his views on women raise the culture score.
+
+@jean-bodin
+B: Born near Angers around 1530, Bodin was a lawyer and royal servant during the French Wars of Religion.
+I: A commonwealth needs one sovereign power to make law. That power is bound by divine and natural law but cannot rightly be resisted.
+W: Six Books of the Commonwealth; Method for the Easy Comprehension of History; On the Demon-Mania of Witches.
+P: He advised the crown and favoured settlement over religious war. His account of sovereignty shaped later state theory.
+D: His early writing wants one religion, while later work shows more room for difference.
+S: Sovereign authority and order drive his scores.
+
+@j-g-herder
+B: Born in East Prussia in 1744, Herder studied with Kant and became a Lutheran churchman in Weimar.
+I: Each people expresses humanity in its own language and culture, and none has the right to dominate another.
+W: Treatise on the Origin of Language; Ideas for the Philosophy of History of Humanity; Letters for the Advancement of Humanity.
+P: He held church and school posts. Both humanitarian cosmopolitans and later nationalists drew on him.
+D: The French Revolution sharpened his political writing.
+S: His anti-imperialism and humanism pull against later ethnic nationalist readings.
+
+@francisco-franco
+B: Born in Ferrol in 1892, Franco made his career in the army, especially in Morocco.
+I: His rule rested on nationalism, Catholicism, military order and hostility to communism, liberalism and separatism.
+W: He left speeches and decrees more than theory.
+P: He led the 1936 uprising and ruled until his death. Spain returned to democracy after 1975.
+D: The regime moved from fascist styling and autarky towards technocratic economic opening.
+S: Scores rest on the regime's conduct. Historians differ on how far it was fascist.
+
+@gamal-abdel-nasser
+B: Born in Alexandria in 1918, Nasser became an army officer and led the Free Officers who overthrew the monarchy in 1952.
+I: Arab unity, independence from imperial powers and state-led development with redistribution.
+W: The Philosophy of the Revolution; speeches and the 1962 National Charter.
+P: He ruled Egypt until 1970 and jailed opponents on left and right. Defeat in 1967 damaged Nasserism.
+D: Policy moved towards socialism around 1961.
+S: State economy, nationalism and authoritarian rule drive his scores.
+
+@josip-broz-tito
+B: Born in Kumrovec in 1892, Tito was a metalworker, prisoner of war in Russia and underground communist organiser.
+I: Each country may take its own road to socialism, with workers' councils and independence from both blocs.
+W: Speeches and party programmes more than theory.
+P: He led the resistance, ruled from 1945 to 1980 and helped found the Non-Aligned Movement. Yugoslavia broke up after his death.
+D: He moved from Soviet-style rule to self-management and decentralisation after 1948.
+S: Social ownership and one-party rule drive his scores.
+
+@kim-il-sung
+B: Born near Pyongyang in 1912, Kim grew up partly in Manchuria, fought as an anti-Japanese guerrilla and returned with Soviet backing in 1945.
+I: Juche presents the Korean people as masters of their destiny, under the guidance of a supreme leader.
+W: Collected works, much of it official and of doubtful authorship.
+P: He ruled from 1948 until 1994 and passed power to his son.
+D: Marxism-Leninism gave way to Juche and dynastic rule.
+S: Scores rest on the record of the state, not its own claims.
+
+@sayyid-qutb
+B: Born near Asyut in 1906, Qutb was a teacher, literary critic and education official who turned to the Muslim Brotherhood after time in the United States.
+I: Sovereignty belongs to God alone. Societies not ruled by his law are in ignorance and must be transformed.
+W: Social Justice in Islam; In the Shade of the Quran; Milestones.
+P: He was imprisoned under Nasser and executed in 1966. Later militant movements drew on his work.
+D: He moved from literary and social reform to revolutionary Islamism, especially in prison.
+S: Religious and revolutionary commitments drive his scores.
+
+@juan-peron
+B: Born in Buenos Aires Province in 1895, Perón was an army officer who gained power through the labour department after the 1943 coup.
+I: Justicialism promised social justice, economic independence and political sovereignty, between capitalism and communism.
+W: Speeches and doctrinal texts such as The Organised Community.
+P: He was president from 1946 to 1955 and again in 1973 and 1974. Peronism remains a major force with left and right wings.
+D: In exile he encouraged rival factions, then turned against the radical left on his return.
+S: Labour reform, nationalism and personal rule drive his scores. The doctrine was loosely defined.
