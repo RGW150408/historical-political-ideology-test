@@ -28,18 +28,16 @@ Public release, still in development, so changes can occur.
 - Added Landian Accelerationism, Neo-Cameralism, Extropianism, Anarcho-Distributism, Personarchy and Post-Civilisation (236 ideologies).
 - Added Communist Futurism, Apollonism and America First (Nick Fuentes) (239 ideologies), plus Ingsoc, Neo-Bolshevism and Death-Worship from Nineteen Eighty-Four as browse-only fiction.
 - Sessions saved by v0.5.0 or v0.5.1 keep their original wording and scoring.
+- Countries: 59 profiles added (145 in total), covering every European country from 2000 onwards. Norway and Switzerland already had profiles.
+  - One each: Ireland, France, Germany, Spain, Portugal, the Netherlands, Belgium, Luxembourg, Austria, Czechia, Slovakia, Slovenia, Estonia, Latvia, Lithuania, Finland, Sweden, Denmark, Iceland, Greece, Cyprus, Malta, Andorra, Liechtenstein, Monaco, San Marino, Vatican City, Bosnia and Herzegovina, Croatia, North Macedonia, Albania, Kosovo, Bulgaria and Romania.
+  - Split by period: Russia (2000–2021, 2022 onwards), Ukraine (2000–2013, 2014–2021, 2022 onwards), the United Kingdom (2000–2019, 2020 onwards), Italy (2000–2021, 2022 onwards), Türkiye (2000–2015, 2016 onwards), Poland (2000–2014, 2015–2022, 2023 onwards), Hungary (2000–2009, 2010–2025, 2026 onwards), Serbia (2000–2011, 2012–2026), Montenegro (2000–2019, 2020 onwards), Moldova (2000–2008, 2009–2020, 2021 onwards) and Belarus (2000–2019, 2020 onwards).
 
 ## v0.5.1 (31 December 2026)
 
 In short: a restructured results page, a "Your values" card, 39 new ideologies, 124 philosophers and politicians with biographies, an eighth era (Age of Empires), a thinker for every era, "Don't know", and all original questions scored. Sections below follow the order of development, so later ones supersede earlier ones.
 
 ### Historical countries and images
-- "Closest Historical Countries": State-and-period profiles (at least ten per era) with their own data and matching, a card block, a results section and a profile page for each.
-- Russia (2000–2021 and 2022 onwards) and Ukraine (2000–2013, 2014–2021 and 2022 onwards) added as separate period profiles.
-- Added modern profiles for the United Kingdom, Ireland, France, Germany, Italy, Spain, Portugal, the Netherlands, Belgium, Luxembourg and Türkiye (before and from 2016). The United Kingdom is split before and after Brexit (2020), and Italy before and under Meloni (2022).
-- Added Austria, Czechia, Slovakia, Slovenia, Estonia, Latvia, Lithuania, and three periods each for Poland and Hungary, 
-- Added Finland, Sweden, Denmark, Iceland, Greece, Cyprus, Malta, Andorra, Liechtenstein, Monaco, San Marino and Vatican City, 129 profiles in total.
-- Added Serbia (2), Montenegro (2), Bosnia and Herzegovina, Croatia, North Macedonia, Albania, Kosovo, Bulgaria, Romania, Moldova (3) and Belarus (2), 145 profiles in total.
+- "Closest Historical Countries": 86 state-and-period profiles (at least ten per era) with their own data and matching, a card block, a results section and a profile page for each.
 - PNG images for ideologies, historical placement, philosophers and politicians, and historical countries. The card image now includes countries.
 - One Explore button on the main page, with tabs for ideologies, countries (new page), philosophers and politicians, and values.
 - Ideology, era and philosopher matching are unchanged.
