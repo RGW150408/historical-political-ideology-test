@@ -409,7 +409,7 @@ if (snapshot({ questions, ideologies: ideologiesFor('0.5.0', ideologies), period
     if (!p.eras.length && !p.other) fail(`${p.name}: in no era or list`);
     for (const e of p.eras) { if (!eraKeys.has(e)) fail(`${p.name}: unknown era ${e}`); eraCount[e] = (eraCount[e] ?? 0) + 1; }
   }
-  if (PEOPLE.length !== 193) fail(`${PEOPLE.length} people (expected 193)`);
+  if (PEOPLE.length !== 205) fail(`${PEOPLE.length} people (expected 205)`);
   if (PEOPLE.filter(p => p.other).length !== 16) fail('The Other list needs its sixteen people');
   // Enough individually profiled thinkers in every era for the cap to be met.
   for (const period of periods) {

@@ -1547,3 +1547,99 @@ W: The Catholic Worker newspaper; The Long Loneliness (1952).
 P: She co-founded the movement with Peter Maurin in 1933 and was arrested for civil disobedience.
 D: Her pacifism in the Second World War was unpopular.
 S: Pacifism, faith and anti-statism drive the scores.
+
+@g-k-chesterton
+B: Born in London in 1874, a journalist, novelist and Christian apologist.
+I: Tradition, democracy, the family and distributism.
+W: Orthodoxy (1908); What’s Wrong with the World (1910); G. K.’s Weekly.
+P: He campaigned through journalism and public debate and became a Catholic in 1922.
+D: His writing has been criticised for antisemitic prejudice, and his economics is often called nostalgic.
+S: Distributism and Christian tradition drive the scores.
+
+@gustavo-gutierrez
+B: Born in Lima in 1928, he studied medicine before becoming a priest.
+I: Liberation from unjust structures and a preferential option for the poor.
+W: A Theology of Liberation (1971).
+P: He worked as a parish priest and founded the Bartolomé de Las Casas Institute.
+D: His use of Marxist analysis drew criticism from the Vatican and conservatives.
+S: Faith and structural change drive the scores.
+
+@jean-francois-lyotard
+B: Born in Vincennes in 1924, he taught in Algeria and in Paris.
+I: Incredulity towards metanarratives, difference and justice without a universal rule.
+W: The Postmodern Condition (1979); The Differend (1983).
+P: He was active for fifteen years in Socialisme ou Barbarie and a splinter group.
+D: Critics accused him of relativism and nihilism.
+S: Suspicion of universal stories drives the scores, and several political domains rest on inference.
+
+@elisee-reclus
+B: Born in Sainte-Foy-la-Grande in 1830, son of a Protestant pastor.
+I: Anarchism, mutual aid, and the unity of humanity and nature.
+W: The Earth and Its Inhabitants; L’Homme et la terre.
+P: He joined the First International, defended the Paris Commune and was exiled.
+D: His optimism about progress is read in different ways today.
+S: Anarchism and ecological geography drive the scores.
+
+@anton-pannekoek
+B: Born in 1873, he had a distinguished career in astronomy.
+I: Workers’ councils, self-organisation and the role of consciousness.
+W: World Revolution and Communist Tactics (1920); Workers’ Councils.
+P: He was active in Dutch and German socialism and opposed Lenin’s tactics.
+D: Lenin attacked his views in Left-Wing Communism.
+S: Council self-rule drives the scores.
+
+@abdullah-ocalan
+B: Born in Turkey in 1949, he founded the PKK, which fought an armed conflict with the Turkish state.
+I: Democratic confederalism, jineology, ecology and the critique of the nation state.
+W: The Political Thought of Abdullah Öcalan (2017).
+P: He has been imprisoned since 1999.
+D: He is regarded very differently: several states list the PKK as a terrorist organisation, while supporters see him as a political prisoner.
+S: The scores describe his later thought, not the earlier Marxist-Leninist programme.
+
+@evo-morales
+B: Born in 1959, he rose as a leader of coca growers’ unions.
+I: Indigenous rights, national control of resources and opposition to neoliberalism.
+W: Speeches and the 2009 constitution adopted under his government.
+P: He was president from 2006 until he left office in 2019 amid a disputed election.
+D: Critics point to democratic backsliding and gaps between environmental rhetoric and policy.
+S: The scores cover his time in government.
+
+@porfirio-diaz
+B: Born in Oaxaca in 1830, a general in the war against French intervention.
+I: Order, progress, investment and political control.
+W: Public statements and government programmes.
+P: He ruled from 1876, apart from one term, until revolution forced him into exile in 1911.
+D: His growth and stability are weighed against dictatorship and inequality.
+S: Authoritarian modernisation drives the scores.
+
+@antonio-negri
+B: Born in Padua in 1933, professor of state theory.
+I: Autonomy, refusal of work, Empire and multitude.
+W: Empire (2000); Multitude (2004), both with Michael Hardt.
+P: He co-founded Potere Operaio, was arrested in 1979 and lived for years in France.
+D: His responsibility for political violence in Italy remains disputed.
+S: Autonomist communism drives the scores.
+
+@kimberle-crenshaw
+B: Born in Canton, Ohio, in 1959, a professor at Columbia and UCLA law schools.
+I: Intersectionality, critical race theory and Black feminist legal thought.
+W: Demarginalizing the Intersection of Race and Sex (1989); Mapping the Margins (1991).
+P: She co-founded the African American Policy Forum.
+D: Critical race theory has become a subject of political dispute.
+S: Equality drives the scores. Several domains are unscored or rest on inference.
+
+@murray-bookchin
+B: Born in New York in 1921, a worker and trade union organiser who became a writer and teacher.
+I: Social ecology, dialectical naturalism and libertarian municipalism.
+W: The Ecology of Freedom.
+P: He co-founded the Institute for Social Ecology and was active in the green movement.
+D: He broke with much of anarchism and disputed deep ecology.
+S: Decentralised democracy and ecology drive the scores.
+
+@arne-naess
+B: Born in Oslo in 1912, a professor of philosophy and a mountaineer.
+I: Deep ecology, ecosophy, nonviolence and self-realisation.
+W: Writings collected in the Selected Works of Arne Naess.
+P: He took part in environmental direct action and stood as a minor Green Party candidate in 2005.
+D: Critics, including social ecologists, have challenged deep ecology on humanity and population.
+S: Ecology and nonviolence drive the scores.

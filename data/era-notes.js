@@ -81,6 +81,10 @@ export const EMPIRES_NOTES = {
     "labour-zionism": "Socialist Zionist parties formed in the early twentieth century and settlers founded the first kibbutz."
   },
   people: {
+    "g-k-chesterton": "His main political and religious books began to appear before 1914.",
+    "elisee-reclus": "He wrote his later geography and anarchist works in this period.",
+    "anton-pannekoek": "He joined the left wing of Dutch and German social democracy before 1914.",
+    "porfirio-diaz": "He ruled Mexico for most of the period from 1876 to 1911.",
     "gabriele-dannunzio": "He sat in parliament and turned to political oratory in this period.",
     "f-t-marinetti": "He launched Futurism with its 1909 manifesto.",
     "henri-bergson": "His major early works and rise to fame belong to this period.",
