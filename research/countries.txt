@@ -1088,3 +1088,147 @@ P: Catholic doctrine, with social teaching critical of both unrestrained markets
 U: Scores combine how the state is run with the Holy See’s official teaching, which differ sharply on some points. Three popes fall in the period.
 W: Pope Leo XIV, Magnifica Humanitas (retrieved) https://www.vatican.va/content/leo-xiv/en/encyclicals.index.html; US Conference of Catholic Bishops, Pope Leo’s vision for peace (retrieved) https://www.usccb.org/news/2026/postwar-order-frays-pope-leo-articulates-vision-peace-through-human-dignity; Times of Israel, the encyclical and just war (retrieved) https://www.timesofisrael.com/pope-criticizes-trump-administration-over-outdated-idea-of-a-just-war/amp/
 S: EC:-1.5Im Social teaching favouring workers and the poor; RM:-1Il Church ownership with stewardship teaching; CU:4.5Dh Traditional teaching on family and sexuality; AU:4Ih Supreme authority in one office; NA:-4Ih Universal church above nations; FP:-4.5Dh Consistent advocacy of peace and disarmament; TE:-1Im Caution about artificial intelligence; SC:3Im Moral discipline within the church; TO:3.5Ih Highly centralised authority; PV:1Im Faith and reason together; EV:3Dh Human dignity as the standard; PR:2Im Diplomacy and teaching; MO:5Dh Religion is the foundation; PE:-1.5Im Critique of both markets and materialist socialism; IC:3Dm Common good and community; EH:1.5Im Hierarchical church with equal human dignity; GD:-4.5Dh No popular election of rulers; HO:0Il Providential view of history; EN:-2.5Dm Care for creation; CH:3Ih Guarding tradition
+
+@serbia-transition|Serbia in democratic transition (2000–2011)|serbia|contemporary|2000|2011|Parliamentary republic
+A: The years after Milošević’s fall in October 2000, with reform, EU candidacy and deep disputes over Kosovo.
+G: Coalition governments led by democratic parties, first within a union with Montenegro and from 2006 alone.
+E: Privatisation and market reform from a damaged, state-controlled economy.
+P: A divided democratic camp, split between pro-European reform and national conservatism.
+U: Djindjić was assassinated in 2003. Montenegro left the union in 2006 and Kosovo declared independence in 2008.
+W: Wilson Center, Where is Serbia going? (retrieved) https://www.wilsoncenter.org/publication/351-where-serbia-going; Freedom House, Nations in Transit 2006 on Serbia (retrieved) https://www.refworld.org/node/50861
+S: EC:1Im Market reform and privatisation; RM:0.5Im Private ownership expanding; CU:0.5Im National conservative and liberal camps; AU:0Im Fragile coalition authority; NA:2Im Kosovo and national questions; FP:-1Im Military restraint after the wars; TE:0.5Il Limited emphasis; SC:-0.5Im Liberalising from authoritarian rule; TO:1Im Centralised with Vojvodina autonomy; PV:1Il Mixed; EV:-0.5Im Disputes over war crimes cooperation; PR:0.5Im Elections and reform after street revolution; MO:0.5Im Orthodox church regaining influence; PE:1Im Transition capitalism; IC:1Im National and social solidarity; EH:0Im Hardship and inequality; GD:2Im Competitive elections restored; HO:1Im Hope of European integration; EN:0.5Il Legacy industry; CH:-1.5Im Break with the old regime
+
+@serbia-vucic|Serbia under the Progressive Party (2012–2026)|serbia|contemporary|2012|2026|Parliamentary republic
+A: The period dominated by Aleksandar Vučić, combining EU candidacy, ties with Russia and China and shrinking checks.
+G: Formally parliamentary, with power concentrated around Vučić as prime minister and then president.
+E: Foreign investment, infrastructure building, subsidies and fiscal consolidation.
+P: National populism with pragmatic economics and balancing between East and West.
+U: Mass protests from late 2024 led to the governing party’s defeat in October 2026. A new government was still being formed at the start of 2027.
+W: CEPA, Serbia’s new government (retrieved) https://cepa.org/article/serbias-new-government-has-a-mountain-to-climb/; RTÉ, what next for Serbia’s election winners (retrieved) https://www.rte.ie/news/2026/1101/1597425-serbia-politics/; US News, the student movement’s government (retrieved) https://www.usnews.com/news/world/articles/2026-11-27/serbias-student-movement-yet-to-name-prime-minister-as-deadlines-loom
+S: EC:1Im Investor-friendly with state subsidies; RM:0.5Im State firms alongside foreign capital; CU:2Im Conservative national values; AU:3Ih Concentrated power and media control; NA:2.5Im Sovereignty and Kosovo; FP:-0.5Im Military neutrality with rearmament; TE:1.5Im Digital and industrial investment; SC:2Im Surveillance and pressure on protesters; TO:2.5Im Centralised; PV:-1Il Populist messaging; EV:-1.5Im Weak protection for critics; PR:-0.5Im Elections with an uneven field; MO:1Im Church aligned with national politics; PE:2Im Clientelist capitalism; IC:1.5Im National unity; EH:1.5Im Patronage and inequality; GD:-1Im Competitive but unfair elections; HO:0.5Im Promise of progress; EN:1.5Il Mining and construction; CH:0.5Im Defence of incumbent power
+
+@montenegro-dps|Montenegro under the Democratic Party of Socialists (2000–2019)|montenegro|contemporary|2000|2019|Parliamentary republic
+A: The long rule of Milo Đukanović’s party, through independence in 2006 and NATO membership in 2017.
+G: Parliamentary government dominated by one party with strong personal leadership.
+E: A small market economy of tourism, services and foreign investment.
+P: Post-communist party turned pro-Western and pro-independence.
+U: The union with Serbia lasted until 2006. Corruption and organised crime concerns ran through the period.
+W: BTI 2026 Montenegro report (retrieved) https://bti-project.org/content/en/downloads/reports/country_report_2026_MNE.pdf; Osservatorio Balcani Caucaso, Montenegro after independence (retrieved) https://www.balcanicaucaso.org/en/?p=295877
+S: EC:1.5Im Market reform and foreign investment; RM:1Im Privatisation favouring insiders; CU:0.5Im Secular civic identity with conservative society; AU:2Im Dominant ruling party; NA:0Im Independence with Western alignment; FP:-0.5Im NATO membership; TE:0Il Limited emphasis; SC:1Im Pressure on media; TO:2.5Im Centralised; PV:0Il Pragmatic; EV:-0.5Im Rights unevenly enforced; PR:0Im Patronage politics; MO:1Im Disputes between churches and state; PE:2.5Im Clientelist capitalism; IC:1Im Civic and national solidarity; EH:1Im Insider advantage; GD:0Im Elections without alternation; HO:0.5Im Euro-Atlantic progress; EN:0.5Il Coastal development; CH:1.5Im Long continuity in power
+
+@montenegro-post-dps|Montenegro after the Democratic Party of Socialists (2020 onwards)|montenegro|contemporary|2020|9999|Parliamentary republic
+A: The first change of ruling party, followed by shifting coalitions and a fast push towards the EU.
+G: Coalition government answerable to parliament. Three governments took office between 2020 and 2023.
+E: A tourism-led market economy with higher minimum wages and tax changes under Europe Now.
+P: A broad and ideologically mixed coalition, from centrist economists to Serb national conservatives.
+U: Milojko Spajić has led the government since October 2023. An election is due by mid-2027.
+W: OSW, Montenegro’s road to EU membership (retrieved) https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-07-15/catching-last-train-montenegro-road-to-eu-membership; BTI 2026 Montenegro report (retrieved) https://bti-project.org/content/en/downloads/reports/country_report_2026_MNE.pdf
+S: EC:0Im Market economy with wage increases; RM:0Im Private tourism economy; CU:1.5Im Greater church and traditional influence; AU:0.5Im Fragmented authority; NA:0Im Mix of European and Serb identities; FP:-0.5Im NATO member; TE:0.5Il Digital reform plans; SC:-0.5Im Somewhat freer after alternation; TO:2Im Centralised; PV:0.5Il Technocratic leanings; EV:0.5Im Judicial reform for EU entry; PR:1Im Coalition bargaining and protest; MO:2Im Orthodox church more prominent; PE:1Im Reforming capitalism; IC:1.5Im Community identities; EH:0Im Wage focus; GD:2Im Alternation achieved; HO:1.5Im EU optimism; EN:0Il Tourism and environment tension; CH:-0.5Im Reform after long rule
+
+@bosnia-contemporary|Bosnia and Herzegovina (since 2000)|bosnia|contemporary|2000|9999|Federal parliamentary republic with ethnic power-sharing
+A: A state of two entities built on the Dayton peace agreement, under international oversight.
+G: A three-member presidency and power shared between Bosniaks, Croats and Serbs.
+E: A transition economy with a large public sector, high emigration and slow reform.
+P: Nationalist parties of each community alongside civic and social democratic opposition.
+U: Scores average very different entity governments. Nationalist parties stayed dominant in the October 2026 election.
+W: Friedrich Naumann Foundation, Bosnia’s 2026 elections (retrieved) https://www.freiheit.org/western-balkans/general-elections-2026-new-technology-familiar-outcomes; Brussels Signal, nationalist parties after the 2026 election (retrieved) https://brusselssignal.eu/2026/10/nationalist-parties-tighten-grip-on-bosnia-as-dodik-claims-victory-off-the-ballot/
+S: EC:0Im Mixed transition economy; RM:-0.5Im Large public sector; CU:2Im Conservative communities; AU:0.5Im Weak and divided authority; NA:1Im Competing national identities; FP:-1.5Im Peace-keeping constraints; TE:-0.5Il Limited emphasis; SC:0.5Im Uneven freedoms; TO:-2.5Ih Highly decentralised; PV:-0.5Il Identity politics; EV:-0.5Im Minority exclusion in offices; PR:1Im Power-sharing bargaining; MO:2Im Religion tied to identity; PE:1Im Patronage capitalism; IC:3Ih Community identity; EH:1Im Unequal rights for others; GD:1Im Elections within ethnic limits; HO:-0.5Il Stalled reform; EN:0Il Limited priority; CH:1.5Im Entrenched arrangement
+
+@croatia-contemporary|Republic of Croatia (since 2000)|croatia|contemporary|2000|9999|Parliamentary republic
+A: A post-war democracy that joined NATO in 2009 and the EU in 2013, then the euro and Schengen in 2023.
+G: Prime ministerial government with a directly elected president, mostly led by the HDZ.
+E: A tourism-centred market economy with state holdings and EU funds.
+P: Christian democratic conservatism alternating with social democracy.
+U: Corruption and media pressure remain concerns.
+W: Freedom House, Croatia 2026 (retrieved) https://freedomhouse.org/country/croatia/freedom-world/2026; Freedom House, Croatia overview (retrieved) https://www.freedomhouse.org/country/croatia
+S: EC:0Im Mixed market economy; RM:0Im State holdings with private firms; CU:1.5Im Catholic conservative society; AU:0Im Parliamentary limits; NA:1.5Im National identity after independence war; FP:-0.5Im Alliance member; TE:0Il Limited emphasis; SC:0Im Generally free with media pressure; TO:1Im Moderately centralised; PV:0Il Pragmatic; EV:0Im Rights with discrimination problems; PR:1.5Im Elections and parties; MO:2Im Strong Catholic influence; PE:1Im Capitalism with patronage concerns; IC:1.5Im National and family ties; EH:0.5Im Moderate inequality; GD:2.5Im Free and fair elections; HO:1Im European integration; EN:0Il Coastal development; CH:0.5Im Continuity
+
+@north-macedonia-contemporary|North Macedonia (since 2000)|north-macedonia|contemporary|2000|9999|Parliamentary republic
+A: A multi-ethnic republic that averted civil war in 2001, changed its name in 2019 and joined NATO in 2020.
+G: Coalition governments that usually include Albanian parties, alternating between VMRO-DPMNE and the Social Democrats.
+E: A small open economy with low taxes and foreign investment zones.
+P: National conservatism alternating with pro-European social democracy.
+U: VMRO-DPMNE governed from 2006 to 2017 and returned in 2024.
+W: Freedom House, North Macedonia 2025 (retrieved) https://www.ecoi.net/en/document/2134971.html; PACE, post-monitoring dialogue 2026 (retrieved) https://pace.coe.int/en/files/35757/pdf
+S: EC:1.5Im Low flat taxes; RM:0.5Im Private investment; CU:1.5Im Conservative society; AU:1Im Government pressure on institutions; NA:2Im National identity disputes; FP:-1Im Compromise with neighbours; TE:0Il Limited emphasis; SC:1Im Some pressure on journalists; TO:0.5Im Centralised with municipal rights; PV:-0.5Il Populist at times; EV:-0.5Im Minority rights through agreements; PR:1Im Elections and protest; MO:2Im Religion tied to identity; PE:2Im Clientelist capitalism; IC:2Im Communal identity; EH:0.5Im Inequality and clientelism; GD:1.5Im Competitive elections; HO:0Il Stalled integration; EN:0Il Limited priority; CH:0.5Im Alternation
+
+@albania-contemporary|Republic of Albania (since 2000)|albania|contemporary|2000|9999|Parliamentary republic
+A: A post-communist republic that joined NATO in 2009 and is negotiating EU entry.
+G: Prime ministerial government in a polarised two-camp system. Socialists have governed since 2013.
+E: A low-income but growing market economy with construction, tourism and remittances.
+P: Personality-led parties, strongly pro-Western across both camps.
+U: Judicial reform and corruption are central to the period.
+W: Freedom House, Albania 2026 (retrieved) https://freedomhouse.org/country/albania/freedom-world/2026; Freedom House, Albania overview (retrieved) https://freedomhouse.org/country/albania
+S: EC:1Im Market economy with public investment; RM:0.5Im Private ownership expanding; CU:0Im Secular with traditional family life; AU:1.5Im Strong prime ministers; NA:0Im Western alignment; FP:-0.5Im NATO member; TE:0Il Limited emphasis; SC:0.5Im Media concentration; TO:1Im Centralised; PV:0Il Pragmatic; EV:0Im Rights with weak enforcement; PR:0.5Im Polarised protest and elections; MO:0Im Religious tolerance in a secular state; PE:2Im Transition capitalism; IC:1Im Family networks; EH:1Im Corruption and poverty; GD:1Im Competitive but disputed elections; HO:1.5Im European aspiration; EN:0.5Il Development pressure; CH:0Im Continuity with judicial reform
+
+@kosovo-contemporary|Kosovo (since 2000)|kosovo|contemporary|2000|9999|Parliamentary republic
+A: A territory under UN administration after 1999 that declared independence in 2008, not recognised by Serbia.
+G: A parliament with reserved minority seats, a government and an indirectly elected president.
+E: A young, low-income economy reliant on remittances and international support.
+P: Albanian national politics, with Vetëvendosje combining self-determination and social spending.
+U: Albin Kurti formed a new government in September 2026 after three elections in eighteen months.
+W: Al Jazeera, Kosovo approves a new government (retrieved) https://www.aljazeera.com/news/2026/9/13/kosovo-approves-new-government-after-months-of-political-deadlock; OSW, new government in Kosovo (retrieved) https://www.osw.waw.pl/en/publikacje/analyses/2026-02-18/new-government-kosovo-end-political-crisis
+S: EC:0Im Market economy with rising social transfers; RM:0Im Private economy with public firms; CU:0.5Im Family traditions in a secular state; AU:0.5Im Weak institutions; NA:2.5Im National self-determination; FP:-0.5Im Security reliant on NATO; TE:0Il Limited emphasis; SC:0Im Generally free; TO:1Im Central government with Serb municipalities; PV:0Il Pragmatic; EV:0Im Minority guarantees and disputes; PR:1Im Elections and mobilisation; MO:0Im Secular state; PE:1Im Social and market mix; IC:2Im National solidarity; EH:0Im Poverty and unemployment; GD:2Im Competitive elections; HO:1.5Im State-building; EN:0Il Limited priority; CH:-1Im Challenge to older elites
+
+@bulgaria-contemporary|Republic of Bulgaria (since 2000)|bulgaria|contemporary|2000|9999|Parliamentary republic
+A: A post-communist democracy that joined NATO in 2004, the EU in 2007 and the euro in 2026.
+G: Parliamentary government with frequent coalitions and, from 2021, repeated early elections.
+E: A low flat-tax market economy with persistent poverty and emigration.
+P: Conservative, socialist, liberal and nationalist parties, with anti-corruption movements.
+U: Rumen Radev’s Progressive Bulgaria won an outright majority in April 2026.
+W: OSW, Radev’s government in Bulgaria (retrieved) https://www.osw.waw.pl/en/publikacje/analyses/2026-05-08/radevs-government-bulgaria-status-quo-despite-hopes-change; PISM, Progressive Bulgaria’s victory (retrieved) https://pism.pl/publications/former-president-becomes-new-prime-minister-progressive-bulgarias-electoral-victory
+S: EC:1.5Im Low flat tax with social spending; RM:1Im Privatised economy; CU:1.5Im Conservative social attitudes; AU:0.5Im Unstable authority; NA:1Im National interest within alliances; FP:-1Im Cautious defence policy; TE:0Il Limited emphasis; SC:0.5Im Media concentration; TO:1.5Im Centralised; PV:0Il Pragmatic; EV:-0.5Im Discrimination against Roma; PR:1Im Elections and mass protest; MO:1Im Orthodox tradition with secular state; PE:2Im Oligarchic concerns; IC:1Im Family and national ties; EH:1.5Im High inequality; GD:2Im Competitive elections; HO:0Il Disillusion and hope; EN:0Il Energy security first; CH:0Im Alternating change and continuity
+
+@romania-contemporary|Romania (since 2000)|romania|contemporary|2000|9999|Semi-presidential republic
+A: A post-communist democracy that joined NATO in 2004 and the EU in 2007, with a strong anti-corruption drive.
+G: A directly elected president and a prime minister backed by parliament, with frequent coalition changes.
+E: A fast-growing market economy with low taxes for much of the period and recent austerity.
+P: Social democrats, liberals and reformists, with a rising national-populist right.
+U: The government fell in May 2026 and Luca Niculescu was approved as prime minister in October.
+W: JURIST, Romania’s government formation crisis (retrieved) https://www.jurist.org/news/2026/10/romania-dispatch-parliamentary-vote-ends-months-long-government-formation-crisis/; Al Jazeera, Bolojan government toppled (retrieved) https://www.aljazeera.com/news/2026/5/5/romania-pm-ilie-bolojans-government-toppled-in-no-confidence-vote
+S: EC:1.5Im Low taxes with fiscal correction; RM:1Im Privatisation; CU:1.5Im Conservative Orthodox society; AU:0Im Checks between president and parliament; NA:0.5Im Western alignment with a nationalist current; FP:-0.5Im NATO frontline member; TE:0.5Il Growing technology sector; SC:0.5Im Surveillance and media concerns; TO:1.5Im Centralised; PV:0Il Pragmatic; EV:0Im Roma and judicial concerns; PR:1Im Elections and street protest; MO:2Im Strong Orthodox church; PE:1.5Im Market capitalism; IC:1Im Family ties; EH:1.5Im High inequality; GD:2Im Competitive elections; HO:1Im Catch-up growth; EN:0.5Il Resource use; CH:0Im Institutional continuity
+
+@moldova-communist|Moldova before and under the Communist Party (2000–2008)|moldova|contemporary|2000|2008|Parliamentary republic
+A: A poor post-Soviet republic governed from 2001 by an elected Communist Party, with Transnistria outside its control.
+G: Parliament elects the president. The Communist majority concentrated decisions in its leadership.
+E: A mixed economy with remittances, agriculture and state influence.
+P: Soviet nostalgia and Moldovan statehood, moving from closeness with Russia towards the EU after 2003.
+U: Freedom House recorded worsening media, judicial and electoral conditions after 2001.
+W: Freedom House, Nations in Transit 2006 on Moldova (retrieved) https://webarchive.archive.unhcr.org/20170111185122mp_/http://www.refworld.org/country,,,,MDA,,473aff38c,0.html; Freedom House, Freedom in the World 2009 on Moldova (retrieved) https://www.refworld.org/node/69029
+S: EC:-1.5Im Social guarantees and state influence; RM:-1.5Im State role retained; CU:1.5Im Conservative social attitudes; AU:2.5Im Party control of institutions; NA:0.5Im Moldovan statehood between blocs; FP:-1.5Im Neutrality; TE:0Il Limited emphasis; SC:1.5Im Media restrictions; TO:2.5Im Centralised; PV:0Il No clear doctrine; EV:-0.5Im Weakened rights protection; PR:-0.5Im Managed party politics; MO:0.5Il Church favoured selectively; PE:0Im Mixed economy under a communist label; IC:-1Im Collective welfare language; EH:-0.5Im Equality rhetoric amid poverty; GD:-0.5Im Elections with an uneven field; HO:0Il Restoration themes; EN:0.5Il Agrarian and industrial use; CH:1.5Im Return to Soviet-era standards
+
+@moldova-european-turn|Moldova’s coalition years (2009–2020)|moldova|contemporary|2009|2020|Parliamentary republic
+A: Pro-European coalitions and later rival blocs, marked by a major banking fraud and oligarch influence.
+G: Unstable coalitions, with a directly elected president again from 2016.
+E: A remittance-based market economy with an EU association agreement from 2014.
+P: Competition between pro-European, pro-Russian and oligarch-backed forces.
+U: The label covers shifting governments, including a pro-Russian presidency from 2016 to 2020.
+W: Freedom House, Freedom in the World 2011 (retrieved) https://www.ecoi.net/de/dokument/163556; Freedom House, Moldova 2021 (retrieved) https://freedomhouse.org/country/moldova/freedom-world/2021
+S: EC:0.5Im Market reform with social spending; RM:0Im Private ownership; CU:1Im Conservative society; AU:0Im Divided authority; NA:0Im East–West division; FP:-1.5Im Constitutional neutrality; TE:0Il Limited emphasis; SC:0Im Freer media than before; TO:1.5Im Centralised with Gagauz autonomy; PV:0Il Pragmatic; EV:0Im Rights reforms unevenly applied; PR:1Im Elections and protest; MO:1Im Church remains influential; PE:1.5Im Captured capitalism; IC:0.5Im Community ties; EH:1Im Oligarch power and poverty; GD:1Im Flawed competition; HO:0.5Il Uncertain progress; EN:0Il Agricultural use; CH:0Im Stop-start change
+
+@moldova-pas|Moldova under Action and Solidarity (2021 onwards)|moldova|contemporary|2021|9999|Parliamentary republic
+A: A pro-European government focused on anti-corruption, EU accession and resisting Russian interference.
+G: A single-party majority with President Maia Sandu as the leading figure.
+E: Market reform with EU support after energy and inflation shocks.
+P: Liberal, pro-European reformism.
+U: The party kept its majority in September 2025. Critics dispute some security measures.
+W: BTI 2026 Moldova report (retrieved) https://bti-project.org/content/en/downloads/reports/country_report_2026_MDA.pdf; International IDEA, PAS retains majority (retrieved) https://www.idea.int/democracytracker/?idea_country=146
+S: EC:0.5Im Market reform with energy support; RM:0Im Private economy; CU:-0.5Im Moderately liberal; AU:0.5Im Institutional reform with security powers; NA:-1.5Im European integration; FP:-0.5Im Neutral but building defences; TE:0.5Il Digital government; SC:0.5Im Restrictions on interference-linked media; TO:1.5Im Centralised; PV:1Im Evidence and reform language; EV:1Im Rights and anti-corruption; PR:1.5Im Elections and institutions; MO:0Im Secular policy in a religious society; PE:1.5Im Market capitalism; IC:0.5Im Civic community; EH:0Im Anti-oligarch focus; GD:2Im Competitive elections; HO:2Im European future; EN:-0.5Il Energy transition; CH:-1.5Im Reform of the old system
+
+@belarus-pre-2020|Belarus under Lukashenka before the 2020 protests (2000–2019)|belarus|contemporary|2000|2019|Presidential authoritarian state
+A: A state-led, authoritarian presidency with a large public sector and close ties to Russia.
+G: Power concentrated in Alyaksandr Lukashenka, president since 1994. Decrees override laws.
+E: State enterprises, price controls and subsidised Russian energy.
+P: Soviet continuity, paternalism and sovereignty.
+U: Repression was constant but less sweeping than after 2020, with some opening to the West in the 2010s.
+W: Freedom House, Belarus 2025 (retrieved) https://freedomhouse.org/index%2Ephp/country/belarus/freedom-world/2025; International IDEA, Belarus (retrieved) https://www.idea.int/democracytracker/country/belarus
+S: EC:-3Ih State-led economy; RM:-3Ih Dominant state ownership; CU:2Im Conservative paternalism; AU:4Ih Personal rule; NA:1Im Sovereignty alongside a union with Russia; FP:-0.5Im Defensive posture; TE:1Im Information technology park; SC:3.5Ih Surveillance and censorship; TO:4Ih Highly centralised; PV:-0.5Il Pragmatic with propaganda; EV:-2.5Im Rights suppressed; PR:-1Im Opposition action restricted; MO:-0.5Il Secular state favouring the Orthodox church; PE:-1Im State-managed economy; IC:-2Im Collective discipline; EH:-1.5Im Wage equality under state control; GD:-3.5Ih Elections not free; HO:0Il Stability over progress; EN:1.5Im Industrial and agricultural mastery; CH:3Im Preserving the system
+
+@belarus-post-2020|Belarus after the 2020 protests (2020 onwards)|belarus|contemporary|2020|9999|Presidential authoritarian state
+A: A period of mass repression after a disputed election, and deep dependence on Russia.
+G: Lukashenka’s personal rule without independent institutions.
+E: A state-dominated economy under sanctions and tied to Russian markets and credit.
+P: Sovereignty and order rhetoric, alignment with Russia and hostility to the West.
+U: Belarus hosted Russian forces used in the 2022 invasion of Ukraine.
+W: Freedom House, Belarus 2026 (retrieved) https://freedomhouse.org/country/belarus/freedom-world/2026; Human Rights Watch, World Report 2026 on Belarus (retrieved) https://www.ecoi.net/en/document/2136192.html
+S: EC:-2.5Ih State-led economy; RM:-2.5Ih Dominant state ownership; CU:2.5Im Official traditionalism; AU:5Ih Unchecked personal rule; NA:0.5Im Alignment with Russia; FP:2Im Military support for Russia’s war; TE:1Im Restricted technology sector after exodus; SC:5Ih Mass political imprisonment; TO:4.5Ih Highly centralised; PV:-1.5Im Propaganda-driven; EV:-4Ih Systematic abuses; PR:-2Im Dissent criminalised; MO:0Il Secular state with church alignment; PE:-1Im State-managed economy; IC:-2Im Imposed unity; EH:-0.5Im Privilege for loyalists; GD:-4.5Ih Openly rigged elections; HO:-0.5Il Siege outlook; EN:1.5Im Industrial use; CH:3.5Ih Defending the regime by force

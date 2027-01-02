@@ -39,6 +39,7 @@ In short: a restructured results page, a "Your values" card, 39 new ideologies, 
 - Added modern profiles for the United Kingdom, Ireland, France, Germany, Italy, Spain, Portugal, the Netherlands, Belgium, Luxembourg and Türkiye (before and from 2016). The United Kingdom is split before and after Brexit (2020), and Italy before and under Meloni (2022).
 - Added Austria, Czechia, Slovakia, Slovenia, Estonia, Latvia, Lithuania, and three periods each for Poland and Hungary, 
 - Added Finland, Sweden, Denmark, Iceland, Greece, Cyprus, Malta, Andorra, Liechtenstein, Monaco, San Marino and Vatican City, 129 profiles in total.
+- Added Serbia (2), Montenegro (2), Bosnia and Herzegovina, Croatia, North Macedonia, Albania, Kosovo, Bulgaria, Romania, Moldova (3) and Belarus (2), 145 profiles in total.
 - PNG images for ideologies, historical placement, philosophers and politicians, and historical countries. The card image now includes countries.
 - One Explore button on the main page, with tabs for ideologies, countries (new page), philosophers and politicians, and values.
 - Ideology, era and philosopher matching are unchanged.
