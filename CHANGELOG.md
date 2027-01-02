@@ -1,6 +1,39 @@
 # Changelog
 
-## v0.5.1 (in development)
+## v0.5.2 (2 January 2027)
+
+Public release, still in development, so changes can occur.
+
+- 25 questions reworded; scoring directions and calculations unchanged. Explanations for 54 more questions.
+- Mixed question order, bold question text, labelled coloured answers on phones, "Somewhat" labels, auto-advance on by default.
+- A political compass (economic and authority axes) with a cultural scale beside it, also shown small on the "Your values" card, with its own 9:16 image.
+- Match reasons, furthest matches, chart, motto, profile links, sharing, friend comparison, saving on the device and 9:16 images.
+- Trial name EpochAxis, Inclusive Sans, "How it works", feedback and support links.
+- All 124 earlier profiles have been checked against at least two more sources each, with some scores revised.
+- 81 philosophers and politicians added, making 205: Aristotle, Hegel, Darwin, Tocqueville, Thomas More, Comte, Proudhon, Bodin, Herder, Franco, Nasser, Tito, Kim Il Sung, Qutb, Perón, Fichte, de Maistre, Napoleon III, Sukarno, Nkrumah, Mises, Pol Pot, Thoreau, Liebknecht, Herzen, Carlyle, Stirner, Humboldt, Cobden, List, Menger, Nozick, Martí, Pinochet, Gaddafi, Blair, Allende, Chávez, Beveridge, Suharto, George W. Bush, Ruskin, Morris, Hooker, Blanqui, Rothbard, Nyerere, Senghor, Malatesta, Zetkin, Orbán, Savarkar, Jabotinsky, Moses Hess, D’Annunzio, Marinetti, Aldo Leopold, Bergson, Tönnies, C. L. R. James, Bordiga, Hoxha, Aflaq, Lippmann, Bolingbroke, Byron, Dorothy Day, Chesterton, Gutiérrez, Lyotard, Reclus, Pannekoek, Öcalan, Evo Morales, Porfirio Díaz, Negri, Crenshaw, Bookchin and Arne Næss. Two of these are second profiles, for Putin and Zelenskyy from 2022 onwards.
+- Socialism of the 21st Century added (220 ideologies), with sources. More sources for Fiumanism.
+- Sources and uncertainty notes for 15 anarchist and related ideologies. Mutualism Economics changed from -2.5 to -1.2; older saved tests keep the earlier value.
+- Sources and uncertainty notes for 15 Marxist ideologies. De Leonism Praxis and Luxemburgism Governance and Democracy revised.
+- Sources and uncertainty notes for 15 socialist and related ideologies. Eurocommunism Praxis revised.
+- Sources and uncertainty notes for 15 religious socialist, feminist, ecological and related ideologies. No score changes.
+- Sources and uncertainty notes for 15 social democratic, liberal and related ideologies. No score changes.
+- Sources and uncertainty notes for 15 internationalist, centrist and related ideologies. No score changes.
+- Sources and uncertainty notes for 15 conservative, technocratic and nationalist-syncretic ideologies. No score changes.
+- Sources and uncertainty notes for 15 nationalist, corporatist and communitarian ideologies. No score changes.
+- Sources and uncertainty notes for 15 nationalist and conservative ideologies. No score changes.
+- Sources and uncertainty notes for 15 populist, conservative and libertarian ideologies. No score changes.
+- Sources and uncertainty notes for 15 monarchist, religious and reactionary ideologies. No score changes.
+- Sources and uncertainty notes for the final 15 nationalist and far-right ideologies, completing all 180. No score changes.
+- Added Spartacism, Impossibilism (SPGB), Italian Left Communism, the Johnson-Forest Tendency and Cliffite State Capitalism (225 ideologies).
+- Added Mao-Spontex, Operaismo, Cybernetic Socialism, Smenovekhovstvo and Russian Cosmism (230 ideologies).
+- Added Landian Accelerationism, Neo-Cameralism, Extropianism, Anarcho-Distributism, Personarchy and Post-Civilisation (236 ideologies).
+- Added Communist Futurism, Apollonism and America First (Nick Fuentes) (239 ideologies), plus Ingsoc, Neo-Bolshevism and Death-Worship from Nineteen Eighty-Four as browse-only fiction.
+- Sessions saved by v0.5.0 or v0.5.1 keep their original wording and scoring.
+- Countries: 59 profiles added (145 in total), covering every European country from 2000 onwards. Norway and Switzerland already had profiles.
+  - One each: Ireland, France, Germany, Spain, Portugal, the Netherlands, Belgium, Luxembourg, Austria, Czechia, Slovakia, Slovenia, Estonia, Latvia, Lithuania, Finland, Sweden, Denmark, Iceland, Greece, Cyprus, Malta, Andorra, Liechtenstein, Monaco, San Marino, Vatican City, Bosnia and Herzegovina, Croatia, North Macedonia, Albania, Kosovo, Bulgaria and Romania.
+  - Split by period: Russia (2000–2021, 2022 onwards), Ukraine (2000–2013, 2014–2021, 2022 onwards), the United Kingdom (2000–2019, 2020 onwards), Italy (2000–2021, 2022 onwards), Türkiye (2000–2015, 2016 onwards), Poland (2000–2014, 2015–2022, 2023 onwards), Hungary (2000–2009, 2010–2025, 2026 onwards), Serbia (2000–2011, 2012–2026), Montenegro (2000–2019, 2020 onwards), Moldova (2000–2008, 2009–2020, 2021 onwards) and Belarus (2000–2019, 2020 onwards).
+
+## v0.5.1 (31 December 2026)
 
 In short: a restructured results page, a "Your values" card, 39 new ideologies, 124 philosophers and politicians with biographies, an eighth era (Age of Empires), a thinker for every era, "Don't know", and all original questions scored. Sections below follow the order of development, so later ones supersede earlier ones.
 

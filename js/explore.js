@@ -5,6 +5,7 @@ import { escapeHTML } from './app.js';
 import { IDEOLOGY_NOTES } from '../data/profile-notes.js';
 import { noteHTML, sourceList } from './profileView.js';
 import { EMPIRES_NOTES } from '../data/era-notes.js';
+import { IDEOLOGY_SOURCES } from '../data/ideology-sources.js';
 
 /* ============================================================
    EXPLORE IDEOLOGIES
@@ -13,9 +14,10 @@ import { EMPIRES_NOTES } from '../data/era-notes.js';
    ============================================================ */
 
 /* No period assigned. */
-export const isOther = ideo => !ideo.reference && !ideo.eras.length;
+export const isOther = ideo => !ideo.reference && !ideo.fiction && !ideo.eras.length;
 
 export function precursorPeriods(ideo){
+  if (ideo.fiction) return [];
   const x = HISTORY[ideo.id];
   return periods.filter(p => !ideo.eras.includes(p.key) && PERIOD_YEARS[p.key][1] >= x.originYear && PERIOD_YEARS[p.key][0] < x.emergenceYear);
 }
@@ -97,7 +99,7 @@ export function renderIdeologyBrowser() {
   items.forEach(ideo => {
     const button = document.createElement("button");
     button.className = "ideology-entry";
-    button.innerHTML = `${escapeHTML(ideo.name)}<small>${(ideo.eras || []).length} historical period association(s)</small>`;
+    button.innerHTML = `${escapeHTML(ideo.name)}<small>${ideo.fiction ? "Fiction · never a test result" : `${(ideo.eras || []).length} historical period association(s)`}</small>`;
     button.addEventListener("click", () => showIdeologyDetail(ideo.id));
     list.appendChild(button);
   });
@@ -140,13 +142,14 @@ export function ideologyDetailHTML(id) {
   return `
     <div class="detail-head">
       <h3>${escapeHTML(ideo.name)}</h3>
+      ${ideo.fiction ? '<p class="subtle-note"><strong>Fiction.</strong> This doctrine comes from George Orwell’s novel Nineteen Eighty-Four. It can be browsed and compared but is never a test result.</p>' : ""}
       <button class="btn-secondary detail-close" data-action="close-detail">Close</button>
     </div>
     <section class="info-card">
       <h4>Historical Origins and Development</h4>
       ${historyHTML(ideo)}
       <h5>Relevant historical periods</h5>
-      <ul class="period-list">${[...eraNames, ...(isOther(ideo) ? [OTHER_LABEL] : [])].map(n => `<li>${escapeHTML(n)}</li>`).join("")}</ul>
+      <ul class="period-list">${[...eraNames, ...(isOther(ideo) ? [OTHER_LABEL] : []), ...(ideo.fiction ? ["None: a fictional doctrine"] : [])].map(n => `<li>${escapeHTML(n)}</li>`).join("")}</ul>
       ${EMPIRES_NOTES.ideologies[id] ? `<p class="subtle-note"><strong>Why the Age of Empires:</strong> ${escapeHTML(EMPIRES_NOTES.ideologies[id])}</p>` : ""}
     </section>
     <section class="info-card">
@@ -157,7 +160,7 @@ export function ideologyDetailHTML(id) {
       <h4>Ideological Domain Profile</h4>
       <p class="subtle-note">All 20 domains, scored from −5 to +5.</p>
       <div class="domain-profile-list">${domainHTML}</div>
-      ${research ? `<h5>Sources</h5>${sourceList(research.sources)}` : ""}
+      ${research || IDEOLOGY_SOURCES[ideo.id] ? `<h5>Sources</h5>${sourceList((research ?? { sources: IDEOLOGY_SOURCES[ideo.id] }).sources)}` : ""}
     </section>`;
 }
 

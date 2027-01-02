@@ -1,5 +1,6 @@
 /* Draws the results page and its actions: copy, download and section links.
    Everything shown is passed in or derived from the same data as matching. */
+import { hasAxis } from './compass.js';
 import { DOMAINS } from '../data/domains.js';
 import { escapeHTML } from './app.js';
 import { MIN_DOMAINS } from './matching.js';
@@ -10,7 +11,8 @@ import { resolveValuesCard } from './valuesCard.js';
 import { valuesCardHTML, valueBreakdownHTML } from './valuesCardView.js';
 import { similarity, compareProfile, longReason, shortReason } from './similarity.js';
 import { summaryText } from './summary.js';
-import { drawCard, drawIdeologies, drawPlacement, drawPeople, drawCountries } from './cardImage.js';
+import { fontsReady } from './imageKit.js';
+import { drawCard, drawIdeologies, drawPlacement, drawPeople, drawCountries, drawCompass } from './cardImage.js';
 import { dates } from './countries.js';
 import { eraName } from './countriesView.js';
 import { periods } from '../data/domains.js';
@@ -32,7 +34,7 @@ export function renderResults({ scores, versionLine, enough, top, eras, people, 
   });
   const placement = eras.filter(r => r.match).map(r => ({ period: r.period, ideology: r.match, thinker: thinkers.find(t => t.period.key === r.period.key)?.match ?? null }));
   shown = { card, scores, top: enough ? top : [], placement, matches, countries: places, countryEras, versionLine };
-  for (const [id, list] of [['downloadIdeologiesBtn', shown.top], ['downloadPlacementBtn', placement], ['downloadPeopleBtn', matches], ['downloadCountriesBtn', places]]) {
+  for (const [id, list] of [['downloadIdeologiesBtn', shown.top], ['downloadPlacementBtn', placement], ['downloadPeopleBtn', matches], ['downloadCountriesBtn', places], ['downloadCompassBtn', hasAxis(scores) ? [scores] : []]]) {
     byId(id).classList.toggle('hidden', !list.length);
   }
   byId('actionStatus').textContent = '';
@@ -41,9 +43,10 @@ export function renderResults({ scores, versionLine, enough, top, eras, people, 
   byId('valuesCard').innerHTML = valuesCardHTML(card, scores, matches, places);
   byId('valueBreakdown').innerHTML = valueBreakdownHTML(scores);
   byId('resultsLength').textContent = versionLine;
+  document.querySelector('.distance-note').classList.toggle('hidden', !enough);
 
   byId('topMatches').innerHTML = enough
-    ? top.map((m, i) => `<div class="match-row"><span class="name">${i + 1}. ${escapeHTML(m.name)}</span>${meterHTML(similarity(m.dist))}<span class="dist">distance ${m.dist.toFixed(2)}</span></div>`).join('')
+    ? top.map((m, i) => `<div class="match-row"><span class="name">${i + 1}. <button type="button" class="era-link" data-kind="ideology" data-id="${escapeHTML(m.id)}" aria-haspopup="dialog">${escapeHTML(m.name)}</button></span>${meterHTML(similarity(m.dist))}<span class="dist">distance ${m.dist.toFixed(2)}</span><details class="match-why"><summary>Why this match</summary><p>${escapeHTML(longReason(compareProfile(scores, m), 'it'))}</p></details></div>`).join('')
     : `<p class="subtle-note">No matches are shown: only ${Object.keys(scores).length} of ${DOMAINS.length} domains had enough answers, and matching needs at least ${MIN_DOMAINS}.</p>`;
 
   const thinkerFor = new Map(thinkers.map(t => [t.period.key, t]));
@@ -69,7 +72,7 @@ export function renderResults({ scores, versionLine, enough, top, eras, people, 
   byId('peopleMatches').innerHTML = matches.length
     ? matches.map((p, i) => `<div class="period-card person-card">
         <div class="person-head">
-          <div class="ideology-name">${i + 1}. ${escapeHTML(p.name)}</div>
+          <div class="ideology-name">${i + 1}. <button type="button" class="era-link" data-kind="person" data-id="${escapeHTML(p.id)}" aria-haspopup="dialog">${escapeHTML(p.name)}</button></div>
           <div class="sim"><strong>${p.similarity}%</strong> similar</div>
         </div>
         ${meterHTML(p.similarity)}
@@ -112,9 +115,10 @@ async function copyText(text) {
   return done;
 }
 
-function download(draw, filename, what) {
+async function download(draw, filename, what) {
   const status = byId('actionStatus');
   const say = message => { status.textContent = message; byId('sectionStatus').textContent = message; };
+  await fontsReady();
   draw(shown).toBlob(blob => {
     if (!blob) { say('This browser could not make the image. A screenshot will work.'); return; }
     const link = document.createElement('a');
@@ -135,6 +139,7 @@ export function initResultsControls({ retake }) {
   });
   byId('downloadBtn').addEventListener('click', () => download(drawCard, 'my-political-values.png', 'Card image'));
   for (const [id, draw, name, what] of [
+    ['downloadCompassBtn', drawCompass, 'my-political-compass.png', 'Compass image'],
     ['downloadIdeologiesBtn', drawIdeologies, 'my-closest-ideologies.png', 'Ideologies image'],
     ['downloadPlacementBtn', drawPlacement, 'my-historical-placement.png', 'Historical placement image'],
     ['downloadPeopleBtn', drawPeople, 'my-closest-philosophers-and-politicians.png', 'Philosophers and politicians image'],

@@ -542,11 +542,11 @@ S: Authority, control, nation and technology score very high, with state directi
 
 @vladimir-putin
 B: Born in Leningrad in 1952, a former KGB officer.
-I: A strong state, national sovereignty, spheres of influence and conservative values.
+I: A strong central state, national sovereignty, a multipolar world and conservative values.
 W: The 1999 Millennium essay; the 2007 Munich speech.
-P: President or prime minister since 1999, he restored state control, curtailed opposition and independent media, and launched war against Ukraine in 2014 and at full scale in 2022.
-D: Early talk of cooperation with the West and market reform gave way to confrontation and traditionalism.
-S: Authority, nation, assertiveness and tradition score high.
+P: President or prime minister since 1999, he introduced a flat income tax and market laws early on, then expanded state control, centralised power over the regions and media, and used force in Georgia in 2008, Ukraine from 2014 and Syria from 2015. He launched the full-scale invasion of Ukraine in 2022.
+D: Early market reform and cooperation with the West gave way to state capitalism, conservatism and confrontation.
+S: Scores describe his record from 2000 to February 2022. Authority, central control and tradition score high.
 
 @donald-trump
 B: Born in New York in 1946, a property developer and television personality.
@@ -622,11 +622,11 @@ S: Nation, security and markets score high.
 
 @volodymyr-zelenskyy
 B: Born in 1978, a comedian and producer who played a president on television.
-I: Anti-corruption, national sovereignty and European integration.
-W: Wartime addresses; digital government initiatives.
-P: Elected in 2019, he has led Ukraine against Russia's full-scale invasion. Martial law has postponed elections and concentrated powers.
-D: He campaigned on seeking peace and became a wartime leader.
-S: National defence and Western alignment drive the scores. He has limited written theory.
+I: Anti-corruption, peace in the Donbas, deregulation, digital government and a European future.
+W: His inaugural address of 2019; the State in a Smartphone programme.
+P: Elected in 2019 against the political establishment, he pursued peace talks and market reforms, then in 2021 moved against oligarchs and pro-Russian media. He has led Ukraine against Russia's full-scale invasion since 2022.
+D: His sanctions against television channels were criticised as an abuse of power.
+S: Scores describe his platform and record from 2019 to February 2022, not wartime measures. He has limited written theory.
 
 @martin-luther-king-jr
 B: Born in Atlanta in 1929, a Baptist minister with a doctorate in theology.
@@ -995,3 +995,651 @@ W: The Meaning of Conservatism; The Aesthetics of Music; Green Philosophy; How t
 P: He edited The Salisbury Review and helped dissident scholars in communist Europe.
 D: His early emphasis on authority was joined by ecological and aesthetic themes.
 S: Tradition, nation and membership give high scores.
+
+@aristotle
+B: Born in Stagira in 384 BC, Aristotle studied at Plato's Academy, tutored Alexander and later founded a school in Athens.
+I: People are political animals who flourish in a well-ordered city. The best practical constitution mixes rule by the few and the many and rests on a large middle class.
+W: Politics; Nicomachean Ethics; Constitution of the Athenians.
+P: As a resident foreigner in Athens he held no office. His political thought shaped medieval, Islamic and modern philosophy.
+D: His surviving texts are lecture material, so the order in which his views formed is debated.
+S: Civic virtue and community drive his scores. His defence of slavery and of male rule raises the hierarchy score.
+
+@g-w-f-hegel
+B: Born in Stuttgart in 1770, Hegel studied theology at Tübingen, taught in Jena and Nuremberg and became professor in Berlin.
+I: Freedom is achieved in institutions: family, civil society and a rational constitutional state. History is the process by which this freedom becomes known.
+W: Phenomenology of Spirit; Science of Logic; Elements of the Philosophy of Right.
+P: He welcomed the French Revolution and supported Prussian reforms. Marx, British idealists and conservatives all drew on him.
+D: Early enthusiasm for revolution gave way to a defence of constitutional reform.
+S: Rationalism, progress and community drive his scores. Commentators reject both the purely conservative and purely progressive readings, so several values stay moderate.
+
+@charles-darwin
+B: Born in Shrewsbury in 1809 into a wealthy family with anti-slavery traditions, Darwin studied at Edinburgh and Cambridge and sailed on HMS Beagle.
+I: Species change through natural selection. In The Descent of Man he argued that sympathy and morality also evolved, while repeating racial and sexual hierarchies of his time.
+W: On the Origin of Species; The Descent of Man; The Voyage of the Beagle.
+P: He took little part in politics. His ideas were later used for many causes, including Social Darwinism, which is not the same as his own views.
+D: He moved from Anglican training towards agnosticism.
+S: He was not a political thinker, so many scores are low-confidence inferences. The hierarchy score reflects his own writing, not later Social Darwinism.
+
+@alexis-de-tocqueville
+B: Born in Paris in 1805 to an aristocratic family, Tocqueville trained in law, toured the United States and later sat as a deputy.
+I: Democratic equality is spreading and can secure or destroy liberty. Local government, free associations and mores guard against despotism.
+W: Democracy in America; The Old Regime and the Revolution.
+P: He was a deputy and briefly foreign minister, opposed slavery and supported French rule in Algeria.
+D: His early hopes from America gave way to concern about French centralisation after 1848.
+S: Liberty and localism drive his scores. His support for empire raises the foreign policy score.
+
+@thomas-more
+B: Born in London in 1478, More trained as a lawyer, joined the humanist circle of Erasmus and rose to be Lord Chancellor.
+I: Utopia imagines a commonwealth without private property. In office and in polemic he defended the Church's authority and the punishment of heresy.
+W: Utopia; History of King Richard III; A Dialogue Concerning Heresies.
+P: He resigned in 1532 and was executed in 1535. Socialists and Catholics have both claimed him.
+D: His later polemics are far less open in tone than his early humanism.
+S: Economic scores lean on Utopia, whose seriousness is disputed. Authority and religion rest on his conduct.
+
+@auguste-comte
+B: Born in Montpellier in 1798, Comte studied at the École Polytechnique and worked as Saint-Simon's secretary.
+I: Knowledge passes through theological, metaphysical and positive stages. A science of society should guide a new order based on altruism.
+W: Course of Positive Philosophy; System of Positive Polity.
+P: He held no political office. Positivism influenced reformers in Brazil, Mexico, Turkey and elsewhere.
+D: His later work added a Religion of Humanity that admirers such as Mill rejected.
+S: Rationalism, order and communal duty drive his scores.
+
+@pierre-joseph-proudhon
+B: Born in Besançon in 1809 to a poor family, Proudhon worked as a printer and largely educated himself.
+I: Property as unearned income is theft, while possession and fair exchange protect liberty. Free contracts and federation should replace the state.
+W: What Is Property?; System of Economical Contradictions; The Principle of Federation.
+P: He sat in the 1848 assembly and was imprisoned. Anarchists, syndicalists and some right-wing circles later claimed him.
+D: He moved from pure anarchy towards federalism.
+S: Decentralisation and anti-capitalism drive his scores, and his views on women raise the culture score.
+
+@jean-bodin
+B: Born near Angers around 1530, Bodin was a lawyer and royal servant during the French Wars of Religion.
+I: A commonwealth needs one sovereign power to make law. That power is bound by divine and natural law but cannot rightly be resisted.
+W: Six Books of the Commonwealth; Method for the Easy Comprehension of History; On the Demon-Mania of Witches.
+P: He advised the crown and favoured settlement over religious war. His account of sovereignty shaped later state theory.
+D: His early writing wants one religion, while later work shows more room for difference.
+S: Sovereign authority and order drive his scores.
+
+@j-g-herder
+B: Born in East Prussia in 1744, Herder studied with Kant and became a Lutheran churchman in Weimar.
+I: Each people expresses humanity in its own language and culture, and none has the right to dominate another.
+W: Treatise on the Origin of Language; Ideas for the Philosophy of History of Humanity; Letters for the Advancement of Humanity.
+P: He held church and school posts. Both humanitarian cosmopolitans and later nationalists drew on him.
+D: The French Revolution sharpened his political writing.
+S: His anti-imperialism and humanism pull against later ethnic nationalist readings.
+
+@francisco-franco
+B: Born in Ferrol in 1892, Franco made his career in the army, especially in Morocco.
+I: His rule rested on nationalism, Catholicism, military order and hostility to communism, liberalism and separatism.
+W: He left speeches and decrees more than theory.
+P: He led the 1936 uprising and ruled until his death. Spain returned to democracy after 1975.
+D: The regime moved from fascist styling and autarky towards technocratic economic opening.
+S: Scores rest on the regime's conduct. Historians differ on how far it was fascist.
+
+@gamal-abdel-nasser
+B: Born in Alexandria in 1918, Nasser became an army officer and led the Free Officers who overthrew the monarchy in 1952.
+I: Arab unity, independence from imperial powers and state-led development with redistribution.
+W: The Philosophy of the Revolution; speeches and the 1962 National Charter.
+P: He ruled Egypt until 1970 and jailed opponents on left and right. Defeat in 1967 damaged Nasserism.
+D: Policy moved towards socialism around 1961.
+S: State economy, nationalism and authoritarian rule drive his scores.
+
+@josip-broz-tito
+B: Born in Kumrovec in 1892, Tito was a metalworker, prisoner of war in Russia and underground communist organiser.
+I: Each country may take its own road to socialism, with workers' councils and independence from both blocs.
+W: Speeches and party programmes more than theory.
+P: He led the resistance, ruled from 1945 to 1980 and helped found the Non-Aligned Movement. Yugoslavia broke up after his death.
+D: He moved from Soviet-style rule to self-management and decentralisation after 1948.
+S: Social ownership and one-party rule drive his scores.
+
+@kim-il-sung
+B: Born near Pyongyang in 1912, Kim grew up partly in Manchuria, fought as an anti-Japanese guerrilla and returned with Soviet backing in 1945.
+I: Juche presents the Korean people as masters of their destiny, under the guidance of a supreme leader.
+W: Collected works, much of it official and of doubtful authorship.
+P: He ruled from 1948 until 1994 and passed power to his son.
+D: Marxism-Leninism gave way to Juche and dynastic rule.
+S: Scores rest on the record of the state, not its own claims.
+
+@sayyid-qutb
+B: Born near Asyut in 1906, Qutb was a teacher, literary critic and education official who turned to the Muslim Brotherhood after time in the United States.
+I: Sovereignty belongs to God alone. Societies not ruled by his law are in ignorance and must be transformed.
+W: Social Justice in Islam; In the Shade of the Quran; Milestones.
+P: He was imprisoned under Nasser and executed in 1966. Later militant movements drew on his work.
+D: He moved from literary and social reform to revolutionary Islamism, especially in prison.
+S: Religious and revolutionary commitments drive his scores.
+
+@juan-peron
+B: Born in Buenos Aires Province in 1895, Perón was an army officer who gained power through the labour department after the 1943 coup.
+I: Justicialism promised social justice, economic independence and political sovereignty, between capitalism and communism.
+W: Speeches and doctrinal texts such as The Organised Community.
+P: He was president from 1946 to 1955 and again in 1973 and 1974. Peronism remains a major force with left and right wings.
+D: In exile he encouraged rival factions, then turned against the radical left on his return.
+S: Labour reform, nationalism and personal rule drive his scores. The doctrine was loosely defined.
+
+@j-g-fichte
+B: Born in Rammenau in 1762 to a poor weaving family, Fichte studied theology and taught in Jena and Berlin.
+I: Freedom requires recognition and a state that secures each person a living. National education can renew a people.
+W: Foundations of Natural Right; The Closed Commercial State; Addresses to the German Nation.
+P: He lost his Jena post over a charge of atheism. Socialists and nationalists both claimed him.
+D: He moved from a defence of the French Revolution towards state and nation.
+S: Planned economy and nationalism drive his scores. Readings of his politics differ widely.
+
+@joseph-de-maistre
+B: Born in Chambéry in 1753, Maistre was a magistrate who fled the French Revolution and later served as envoy in Russia.
+I: Constitutions cannot be written from reason. Order rests on God, monarchy, the Pope and punishment.
+W: Considerations on France; On the Pope; St Petersburg Dialogues.
+P: He served the Kingdom of Sardinia. Conservatives and later critics of liberalism drew on him.
+D: A reforming magistrate before 1789, he turned firmly against the Revolution.
+S: Authority, religion and hierarchy drive his scores.
+
+@napoleon-iii
+B: Born in Paris in 1808, a nephew of Napoleon I, Louis-Napoleon spent years in exile and prison before winning the 1848 presidential election.
+I: Bonapartism joined authority, popular approval, social improvement and national glory.
+W: Napoleonic Ideas; The Extinction of Pauperism.
+P: He ruled from 1848 until defeat by Prussia in 1870.
+D: The regime grew more liberal in the 1860s.
+S: Scores average an authoritarian first decade and a looser later one.
+
+@sukarno
+B: Born in Surabaya in 1901, Sukarno trained as an engineer and led the nationalist movement, spending years in prison and exile.
+I: Nationalism, religion and communism could be joined, and decisions reached by guided consensus.
+W: Indonesia Accuses; speeches on Pancasila.
+P: He proclaimed independence in 1945, hosted the Bandung Conference and lost power after 1965.
+D: Parliamentary government gave way to Guided Democracy from 1959.
+S: Nationalism and concentrated rule drive his scores.
+
+@kwame-nkrumah
+B: Born in Nkroful in 1909, Nkrumah studied in the United States and Britain and founded the Convention People's Party in 1949.
+I: Political independence is hollow without economic independence and a united Africa.
+W: Africa Must Unite; Consciencism; Neo-Colonialism.
+P: He led Ghana from 1951 until a coup in 1966.
+D: His government became steadily more centralised and socialist.
+S: Socialism, Pan-Africanism and one-party rule drive his scores.
+
+@ludwig-von-mises
+B: Born in Lemberg in 1881, Mises worked in Vienna and later moved to Switzerland and the United States.
+I: Without market prices for capital goods, planners cannot compare costs. Intervention tends to breed more intervention.
+W: The Theory of Money and Credit; Socialism; Human Action.
+P: He advised the Vienna chamber of commerce and shaped the later Austrian school and libertarianism.
+D: His position stayed consistent, becoming more systematic.
+S: Economic scores are firm. Cultural and environmental scores are inferences.
+
+@pol-pot
+B: Born Saloth Sar in 1925 to a landowning family, he joined communist circles as a student in Paris.
+I: A self-reliant agrarian society could be built at once by emptying cities and destroying class enemies.
+W: Party documents rather than books.
+P: He ruled Democratic Kampuchea from 1975 until the Vietnamese invasion of 1979.
+D: His movement grew more secretive and nationalist, with purges of its own members.
+S: Scores rest on the regime's conduct.
+
+@henry-david-thoreau
+B: Born in Concord in 1817, Thoreau studied at Harvard and worked as a teacher, surveyor and writer.
+I: Conscience comes before law. A deliberate life close to nature shows how little we need.
+W: Walden; Resistance to Civil Government; A Plea for Captain John Brown.
+P: He refused a poll tax and aided escaping slaves. Gandhi, King and environmentalists drew on him.
+D: His abolitionism became more militant in the 1850s.
+S: Conscience, peace and nature drive his scores.
+
+@karl-liebknecht
+B: Born in Leipzig in 1871, the son of a socialist leader, Liebknecht practised law and organised socialist youth.
+I: Militarism serves class rule, and workers should fight their own governments rather than each other.
+W: Militarism and Anti-Militarism; wartime leaflets and speeches.
+P: He sat in the Reichstag, was imprisoned twice and was killed after the 1919 Berlin uprising.
+D: He moved from the left of the Social Democrats to communism during the war.
+S: Internationalism and revolution drive his scores.
+
+@alexander-herzen
+B: Born in Moscow in 1812, Herzen was exiled within Russia before leaving for western Europe in 1847.
+I: Russia could reach socialism through the village commune without passing through capitalism.
+W: From the Other Shore; The Bell; My Past and Thoughts.
+P: His London press was read across Russia. Populists drew on him.
+D: The failures of 1848 turned him from western Europe towards the Russian peasantry.
+S: Liberty and communal socialism drive his scores.
+
+@thomas-carlyle
+B: Born in Ecclefechan in 1795 to a strict Calvinist family, Carlyle studied at Edinburgh and moved to London.
+I: History is shaped by great men. Modern society has replaced human bonds with cash payment.
+W: Sartor Resartus; The French Revolution; On Heroes; Past and Present.
+P: He held no office. Socialists, conservatives and later fascists drew on him.
+D: His hostility to democracy and reform hardened after 1848.
+S: Hierarchy and heroic authority drive his scores.
+
+@max-stirner
+B: Born Johann Caspar Schmidt in Bayreuth in 1806, Stirner studied in Berlin, attended Hegel's lectures and taught at a girls' school.
+I: Abstractions such as God, humanity and the state are spooks. The individual should own himself and his world.
+W: The Ego and Its Own; Stirner's Critics.
+P: He took little part in politics and died in poverty. Individualist anarchists later revived him.
+D: His one major book set out a position he did not much develop.
+S: Rejection of authority and community drives his scores.
+
+@wilhelm-von-humboldt
+B: Born in Potsdam in 1767 into the lower aristocracy, Humboldt studied at Göttingen and served as a Prussian diplomat and minister.
+I: The aim of life is the rich development of each person's powers, which state tutelage stifles.
+W: The Limits of State Action; writings on language and education.
+P: He reorganised Prussian schooling and founded the University of Berlin. John Stuart Mill drew on him.
+D: As an official he accepted a larger state role in education than his early treatise allowed.
+S: Liberty and individuality drive his scores.
+
+@richard-cobden
+B: Born in Sussex in 1804 into a farming family, Cobden made money in the Manchester calico trade.
+I: Free trade raises living standards and binds nations in peace. Britain should stay out of foreign quarrels and cut military spending.
+W: England, Ireland and America; Russia; political speeches.
+P: He led the Anti-Corn Law League and negotiated the 1860 trade treaty with France.
+D: His views stayed consistent, even when opposing war made him unpopular.
+S: Free trade and peace drive his scores.
+
+@friedrich-list
+B: Born in Reutlingen in 1789, List taught briefly at Tübingen, was jailed for his reform activity and spent years in the United States.
+I: Nations develop in stages. Protection builds productive powers that free trade alone would not.
+W: Outlines of American Political Economy; The National System of Political Economy.
+P: He promoted a German customs union and railways. Developmental economists drew on him.
+D: American experience sharpened his case for protection.
+S: National development drives his scores.
+
+@carl-menger
+B: Born in Galicia in 1840, Menger studied law, worked as a journalist and civil servant and became a professor in Vienna.
+I: Value comes from the importance people give to goods, not the labour in them. Institutions such as money can arise without design.
+W: Principles of Economics; Investigations into Method.
+P: He tutored Crown Prince Rudolf and founded a school that later included Mises and Hayek.
+D: His interest moved from price theory to method.
+S: He wrote little on politics, so many scores are low confidence.
+
+@robert-nozick
+B: Born in Brooklyn in 1938, Nozick held socialist views as a student before turning libertarian, and taught mainly at Harvard.
+I: People have rights that the state may not override. Holdings are just if acquired and transferred justly.
+W: Anarchy, State, and Utopia; Philosophical Explanations; The Examined Life.
+P: He shaped libertarian thought and the debate with John Rawls.
+D: He later voiced reservations about parts of his earlier libertarianism.
+S: Scores reflect his 1974 book.
+
+@jose-marti
+B: Born in Havana in 1853, Martí was imprisoned as a youth for independence sympathies and spent much of his life in exile.
+I: Cuba should be free of both Spain and the United States, in a republic with all and for the good of all.
+W: Our America; Simple Verses; the Manifesto of Montecristi.
+P: He founded the Cuban Revolutionary Party and died in battle in 1895.
+D: Long residence in the United States deepened his fear of its expansion.
+S: Anti-colonialism and equality drive his scores. Rival Cuban traditions both claim him.
+
+@augusto-pinochet
+B: Born in Valparaíso in 1915, Pinochet made a career in the army and led the 1973 coup against Allende.
+I: His government joined anti-communism and military order with economics drawn from Chicago-trained advisers.
+W: Memoirs and speeches rather than theory.
+P: He ruled until 1990, stayed army chief until 1998 and was later arrested in London.
+D: Economic policy moved quickly towards free markets after 1975.
+S: Repression and market reform drive his scores.
+
+@muammar-gaddafi
+B: Born near Sirte around 1942 to a Bedouin family, Gaddafi seized power as a young officer in 1969.
+I: Parliaments and parties falsify democracy. People should rule through congresses and committees in a socialism rooted in religion and custom.
+W: The Green Book.
+P: He ruled until the 2011 uprising, in which he was killed.
+D: He began as an Arab nationalist, announced his own theory and later turned towards Africa.
+S: Scores weigh practice over the Green Book's claims.
+
+@tony-blair
+B: Born in Edinburgh in 1953 and raised mainly in Durham, Blair was a barrister before entering Parliament in 1983.
+I: Social justice can be pursued through markets, public service reform, rights and responsibilities.
+W: Speeches, The Third Way pamphlet and A Journey.
+P: He won three general elections. The Iraq War remains the most disputed decision.
+D: He moved Labour towards the centre, and foreign policy became more interventionist in office.
+S: Scores describe the record in government.
+
+@salvador-allende
+B: Born in Valparaíso in 1908, Allende trained as a doctor and helped found the Chilean Socialist Party.
+I: Chile could move to socialism peacefully, keeping elections and legality.
+W: Speeches and health policy writing.
+P: He was deputy, minister and senator before winning the presidency. He died during the coup.
+D: His commitment to an electoral road stayed constant.
+S: Socialism and democracy drive his scores.
+
+@hugo-chavez
+B: Born in Sabaneta in 1954 to schoolteachers, Chávez became an army officer and led a failed coup in 1992.
+I: Bolivarian patriotism, popular participation and a socialism of the twenty-first century.
+W: Speeches and broadcasts.
+P: He was president from 1999 until his death, briefly ousted in 2002.
+D: He moved from a broad reform platform to declared socialism.
+S: Redistribution and presidential power drive his scores.
+
+@william-beveridge
+B: Born in Bengal in 1879, Beveridge was a civil servant, director of the London School of Economics and briefly a Liberal MP.
+I: Want, disease, ignorance, squalor and idleness can be attacked through social insurance and full employment.
+W: Unemployment; Social Insurance and Allied Services; Full Employment in a Free Society.
+P: His report guided the post-war Labour government.
+D: He moved towards a larger state role in the 1940s.
+S: Welfare planning drives his scores.
+
+@suharto
+B: Born in Java in 1921, Suharto served in colonial and Japanese-era forces before rising in the Indonesian army.
+I: The New Order put stability and development first, under the state ideology of Pancasila.
+W: Speeches and an authorised autobiography.
+P: He ruled for over three decades and resigned during the 1998 financial crisis.
+D: Rule became more personal and corrupt over time.
+S: Authoritarian rule and development drive his scores.
+
+@george-w-bush
+B: Born in Connecticut in 1946 and raised in Texas, Bush worked in oil and baseball before becoming governor of Texas.
+I: Compassionate conservatism joined lower taxes and social conservatism with education reform, and security was pursued assertively after 2001.
+W: A Charge to Keep; Decision Points.
+P: He was president from 2001 to 2009.
+D: The September 2001 attacks shifted his focus to war and security.
+S: Scores describe the record in office.
+
+@vladimir-putin-2022
+B: Born in Leningrad in 1952, a former KGB officer.
+I: War against Ukraine, state sovereignty, traditional values and opposition to Western influence.
+W: Speeches and decrees of the war years.
+P: Since February 2022 he has led a war economy, brought in war censorship laws and overseen seizures of private and foreign assets.
+D: The state describes its war as defensive, while it began the full-scale invasion.
+S: Scores describe the record since February 2022 and may change as events do.
+
+@volodymyr-zelenskyy-2022
+B: Born in 1978, a comedian and producer who played a president on television.
+I: National survival, European and Western alliance, and digital government.
+W: Wartime addresses.
+P: Since February 2022 he has led Ukraine’s defence under martial law, which bars elections. Accession talks with the European Union are under way.
+D: Supporters see wartime powers as lawful and necessary, while critics point to concentration of power.
+S: Scores describe the record since February 2022 and may change as events do.
+
+@john-ruskin
+B: Born in London in 1819, the leading Victorian critic of art and society.
+I: Just wages, the dignity of labour, craftsmanship, beauty and paternal duty.
+W: Unto This Last (1860).
+P: His attack on political economy inspired early Labour politicians and Gandhi.
+D: He called himself both a violent Tory and a communist.
+S: Anti-industrial and hierarchical views sit beside hostility to commercial capitalism.
+
+@william-morris
+B: Born in Walthamstow in 1834, a designer, poet and printer.
+I: Fellowship, meaningful work, beauty, common ownership and ecology.
+W: News from Nowhere (1890); A Dream of John Ball (1888).
+P: He joined the Social Democratic Federation and founded the Socialist League in 1884.
+D: His anti-parliamentary stance divided him from other socialists.
+S: Decentralised, ecological revolutionary socialism drives the scores.
+
+@richard-hooker
+B: Born near Exeter in 1554, an Anglican priest and scholar.
+I: Natural law, reason, tradition, consent and a middle way.
+W: Of the Laws of Ecclesiastical Polity (1593 onwards).
+P: He answered Puritan attacks on the Church of England and later influenced Locke.
+D: Several later books appeared only after his death.
+S: He predates the test periods, so he appears with thinkers outside them.
+
+@louis-auguste-blanqui
+B: Born in Puget-Théniers in 1805, he spent more than half his adult life in prison.
+I: Insurrection, a revolutionary vanguard, class conflict and atheism.
+W: Journalism and clubs, including La patrie en danger (1870).
+P: He took part in risings in 1839, 1848 and 1870.
+D: He is only loosely classed as a socialist.
+S: Insurrection and vanguard dictatorship drive the scores.
+
+@murray-rothbard
+B: Born in New York in 1926, an economist and historian.
+I: Natural rights, self-ownership, free markets and no state.
+W: Man, Economy, and State (1962); For a New Liberty (1973); The Ethics of Liberty (1982).
+P: He was a central organiser of the American libertarian movement.
+D: His alliances shifted between left and right over time.
+S: Stateless capitalism and non-intervention drive the scores.
+
+@julius-nyerere
+B: Born in Butiama in 1922, a teacher who led Tanganyika to independence.
+I: Ujamaa, self-reliance, equality and African unity.
+W: The Arusha Declaration (1967).
+P: He led the country until stepping down in 1985.
+D: His record combines egalitarian aims with detention, coercive villagisation and economic difficulty.
+S: Communal socialism and one-party rule drive the scores.
+
+@leopold-sedar-senghor
+B: Born in Joal in 1906, a poet and deputy in the French parliament.
+I: Négritude, cultural dignity, African socialism and a universal civilisation.
+W: Anthology of new Black poetry (1948); Liberté essays.
+P: He led Senegal from 1960 until he resigned in 1980.
+D: Critics argued that Négritude accepted racial essences.
+S: Cultural humanism and moderate socialism drive the scores. Political scores rest partly on inference.
+
+@errico-malatesta
+B: Born near Naples in 1853, he spent many years in exile.
+I: Anarchist communism, organisation, solidarity and revolution.
+W: Anarchy; Between Peasants; At the Café.
+P: He was active from the First International until Fascist Italy confined him.
+D: He disagreed with Kropotkin on organisation and on the First World War.
+S: Anti-state communism drives the scores.
+
+@clara-zetkin
+B: Born in Wiederau in 1857, a teacher turned socialist organiser.
+I: Marxism, women's liberation through socialism, and peace.
+W: Editor of Die Gleichheit; Reminiscences of Lenin.
+P: She joined the Spartacists and then the Communist Party, and sat in the Reichstag.
+D: She rejected bourgeois feminism and revisionism.
+S: Revolutionary Marxism and sex equality drive the scores.
+
+@viktor-orban
+B: Born in 1963, he began as a liberal student activist in 1989.
+I: National sovereignty, Christian and family values, and illiberal democracy.
+W: The new Hungarian constitution (2011).
+P: He governed for sixteen years from 2010 and conceded defeat in April 2026.
+D: Critics describe democratic backsliding, which his supporters dispute.
+S: Scores describe his time in government.
+
+@v-d-savarkar
+B: Born in 1883, he was imprisoned by the British and later led the Hindu Mahasabha.
+I: Hindutva, Hindu unity, national strength and social reform within Hindus.
+W: The Indian War of Independence of 1857; Essentials of Hindutva (1923).
+P: His idea of Hindu nationhood shaped later Hindu nationalism.
+D: He remains deeply contested, including over Muslims and the inquiry into the killing of Gandhi.
+S: Ethnocultural nationalism drives the scores.
+
+@vladimir-jabotinsky
+B: Born in Odessa in 1880, a writer, orator and soldier.
+I: Jewish statehood, self-defence, liberalism and national discipline.
+W: The Iron Wall (1923).
+P: He founded Betar and the Revisionist movement, and campaigned for Jewish military units.
+D: He is seen both as a liberal and as a radical nationalist.
+S: Statehood and military strength drive the scores.
+
+@moses-hess
+B: Born in Bonn in 1812, a radical journalist who spent much of his life in Paris.
+I: Ethical socialism, the social nature of people and Jewish national revival.
+W: The Philosophy of Action (1843); Rome and Jerusalem (1862).
+P: He influenced early German socialism and was later claimed as a forerunner of Labour Zionism.
+D: Marx and Engels attacked his moral style of socialism, and he used the race thinking of his time.
+S: Ethical socialism and nationality drive the scores.
+
+@gabriele-dannunzio
+B: Born in Pescara in 1863, a celebrated poet, novelist and war hero.
+I: National greatness, action, beauty and a people of warriors and producers.
+W: The Charter of Carnaro (1920).
+P: He campaigned for war in 1915 and ruled Fiume from 1919 to 1920.
+D: His views were equivocal, and he is linked both to fascist style and to its opponents.
+S: Nationalism and direct action drive the scores.
+
+@f-t-marinetti
+B: Born in Alexandria in 1876, an Italian writer educated in Egypt and France.
+I: Speed, technology, violence, war and the destruction of the past.
+W: The Founding and Manifesto of Futurism (1909); Futurism and Fascism (1924).
+P: He founded a Futurist political party in 1918 and joined forces with Mussolini.
+D: He was uneasy with the conservative turn of Fascism.
+S: Militant modernism drives the scores.
+
+@aldo-leopold
+B: Born in Burlington, Iowa, in 1887, a forester and professor of wildlife management.
+I: The land ethic, ecological conscience and wilderness.
+W: Game Management (1933); A Sand County Almanac (1949).
+P: He served in the United States Forest Service and helped lead the wilderness movement.
+D: His best-known book appeared after his death.
+S: Environmental philosophy drives the scores, and several political domains rest on inference.
+
+@henri-bergson
+B: Born in Paris in 1859, professor at the Collège de France.
+I: Duration, intuition, creativity and the open society.
+W: Time and Free Will (1889); Creative Evolution (1907); The Two Sources of Morality and Religion (1932).
+P: He undertook diplomatic missions during the First World War and chaired a League of Nations body on intellectual cooperation.
+D: Critics called his philosophy anti-intellectual.
+S: Intuition and open morality drive the scores. Several political domains rest on inference.
+
+@ferdinand-tonnies
+B: Born in Schleswig in 1855, professor at Kiel and president of the German Sociological Society.
+I: Community and society, essential and arbitrary will, and cooperation.
+W: Gemeinschaft und Gesellschaft (1887).
+P: He commented on political questions and was removed from his post by the Nazi government.
+D: His contrast has been read both as nostalgia and as analysis.
+S: Community and cooperative socialism drive the scores.
+
+@c-l-r-james
+B: Born in Tunapuna in 1901, he lived in Britain and the United States.
+I: Workers’ self-activity, direct democracy, anticolonialism and Pan-Africanism.
+W: World Revolution (1937); The Black Jacobins; Beyond a Boundary (1963).
+P: He helped found the Fourth International and co-led the Johnson-Forest Tendency.
+D: He broke with Trotskyism over the nature of the Soviet Union.
+S: Revolutionary self-government drives the scores.
+
+@amadeo-bordiga
+B: Born near Naples in 1889, trained as an engineer.
+I: An unchanging communist programme, internationalism, abstention and anti-reformism.
+W: Writings of the Italian communist left; The Fundamentals of Revolutionary Communism (1957).
+P: He led the Communist Party of Italy from 1921 and was expelled in 1930.
+D: Lenin criticised his refusal to take part in parliament.
+S: Anti-market, party-centred communism drives the scores.
+
+@enver-hoxha
+B: Born in Gjirokastër in 1908, he led the Communist Party from 1941.
+I: Anti-revisionist Marxism-Leninism, autarky, atheism and national independence.
+W: Speeches and political memoirs.
+P: He ruled from 1944 until his death and broke with both the Soviet Union and China.
+D: His record includes severe human rights abuses.
+S: Closed, centralised communism drives the scores.
+
+@michel-aflaq
+B: Born in Damascus in 1910, a Christian teacher who studied in Paris.
+I: Arab unity, freedom from foreign rule and socialism.
+W: On the Way of Resurrection.
+P: He co-founded the Ba’ath Party and later lived under the protection of its Iraqi wing.
+D: Ba’athist governments departed widely from his ideals, and he remained their symbol.
+S: Pan-Arab nationalism drives the scores.
+
+@walter-lippmann
+B: Born in New York in 1889, a founding editor of The New Republic.
+I: Public opinion, stereotypes, expertise and a liberal order under law.
+W: Public Opinion (1922); The Good Society (1937).
+P: He advised presidents and wrote columns for decades.
+D: He moved from early socialism to a more conservative liberalism.
+S: Elite-guided liberalism drives the scores.
+
+@viscount-bolingbroke
+B: Born in 1678, a Tory minister under Queen Anne.
+I: Balanced constitution, opposition to corruption, patriotism and a king above party.
+W: A Dissertation upon Parties; The Idea of a Patriot King (written 1738).
+P: He fled to France in 1715, returned and led the intellectual opposition to Walpole.
+D: Scholars dispute whether he opposed parties as such.
+S: Constitutional Toryism drives the scores.
+
+@lord-byron
+B: Born in London in 1788, a poet who sat in the House of Lords.
+I: Liberty, national independence and defence of the oppressed.
+W: His maiden speech on the Frame Work Bill (1812); his poetry.
+P: He joined Italian secret societies and died at Missolonghi while supporting Greek independence.
+D: He was proud of his rank and wary of the mob.
+S: Anti-repression liberalism drives the scores.
+
+@dorothy-day
+B: Born in Brooklyn in 1897, a radical journalist who became a Catholic.
+I: Voluntary poverty, hospitality, personalism, distributism and pacifism.
+W: The Catholic Worker newspaper; The Long Loneliness (1952).
+P: She co-founded the movement with Peter Maurin in 1933 and was arrested for civil disobedience.
+D: Her pacifism in the Second World War was unpopular.
+S: Pacifism, faith and anti-statism drive the scores.
+
+@g-k-chesterton
+B: Born in London in 1874, a journalist, novelist and Christian apologist.
+I: Tradition, democracy, the family and distributism.
+W: Orthodoxy (1908); What’s Wrong with the World (1910); G. K.’s Weekly.
+P: He campaigned through journalism and public debate and became a Catholic in 1922.
+D: His writing has been criticised for antisemitic prejudice, and his economics is often called nostalgic.
+S: Distributism and Christian tradition drive the scores.
+
+@gustavo-gutierrez
+B: Born in Lima in 1928, he studied medicine before becoming a priest.
+I: Liberation from unjust structures and a preferential option for the poor.
+W: A Theology of Liberation (1971).
+P: He worked as a parish priest and founded the Bartolomé de Las Casas Institute.
+D: His use of Marxist analysis drew criticism from the Vatican and conservatives.
+S: Faith and structural change drive the scores.
+
+@jean-francois-lyotard
+B: Born in Vincennes in 1924, he taught in Algeria and in Paris.
+I: Incredulity towards metanarratives, difference and justice without a universal rule.
+W: The Postmodern Condition (1979); The Differend (1983).
+P: He was active for fifteen years in Socialisme ou Barbarie and a splinter group.
+D: Critics accused him of relativism and nihilism.
+S: Suspicion of universal stories drives the scores, and several political domains rest on inference.
+
+@elisee-reclus
+B: Born in Sainte-Foy-la-Grande in 1830, son of a Protestant pastor.
+I: Anarchism, mutual aid, and the unity of humanity and nature.
+W: The Earth and Its Inhabitants; L’Homme et la terre.
+P: He joined the First International, defended the Paris Commune and was exiled.
+D: His optimism about progress is read in different ways today.
+S: Anarchism and ecological geography drive the scores.
+
+@anton-pannekoek
+B: Born in 1873, he had a distinguished career in astronomy.
+I: Workers’ councils, self-organisation and the role of consciousness.
+W: World Revolution and Communist Tactics (1920); Workers’ Councils.
+P: He was active in Dutch and German socialism and opposed Lenin’s tactics.
+D: Lenin attacked his views in Left-Wing Communism.
+S: Council self-rule drives the scores.
+
+@abdullah-ocalan
+B: Born in Turkey in 1949, he founded the PKK, which fought an armed conflict with the Turkish state.
+I: Democratic confederalism, jineology, ecology and the critique of the nation state.
+W: The Political Thought of Abdullah Öcalan (2017).
+P: He has been imprisoned since 1999.
+D: He is regarded very differently: several states list the PKK as a terrorist organisation, while supporters see him as a political prisoner.
+S: The scores describe his later thought, not the earlier Marxist-Leninist programme.
+
+@evo-morales
+B: Born in 1959, he rose as a leader of coca growers’ unions.
+I: Indigenous rights, national control of resources and opposition to neoliberalism.
+W: Speeches and the 2009 constitution adopted under his government.
+P: He was president from 2006 until he left office in 2019 amid a disputed election.
+D: Critics point to democratic backsliding and gaps between environmental rhetoric and policy.
+S: The scores cover his time in government.
+
+@porfirio-diaz
+B: Born in Oaxaca in 1830, a general in the war against French intervention.
+I: Order, progress, investment and political control.
+W: Public statements and government programmes.
+P: He ruled from 1876, apart from one term, until revolution forced him into exile in 1911.
+D: His growth and stability are weighed against dictatorship and inequality.
+S: Authoritarian modernisation drives the scores.
+
+@antonio-negri
+B: Born in Padua in 1933, professor of state theory.
+I: Autonomy, refusal of work, Empire and multitude.
+W: Empire (2000); Multitude (2004), both with Michael Hardt.
+P: He co-founded Potere Operaio, was arrested in 1979 and lived for years in France.
+D: His responsibility for political violence in Italy remains disputed.
+S: Autonomist communism drives the scores.
+
+@kimberle-crenshaw
+B: Born in Canton, Ohio, in 1959, a professor at Columbia and UCLA law schools.
+I: Intersectionality, critical race theory and Black feminist legal thought.
+W: Demarginalizing the Intersection of Race and Sex (1989); Mapping the Margins (1991).
+P: She co-founded the African American Policy Forum.
+D: Critical race theory has become a subject of political dispute.
+S: Equality drives the scores. Several domains are unscored or rest on inference.
+
+@murray-bookchin
+B: Born in New York in 1921, a worker and trade union organiser who became a writer and teacher.
+I: Social ecology, dialectical naturalism and libertarian municipalism.
+W: The Ecology of Freedom.
+P: He co-founded the Institute for Social Ecology and was active in the green movement.
+D: He broke with much of anarchism and disputed deep ecology.
+S: Decentralised democracy and ecology drive the scores.
+
+@arne-naess
+B: Born in Oslo in 1912, a professor of philosophy and a mountaineer.
+I: Deep ecology, ecosophy, nonviolence and self-realisation.
+W: Writings collected in the Selected Works of Arne Naess.
+P: He took part in environmental direct action and stood as a minor Green Party candidate in 2005.
+D: Critics, including social ecologists, have challenged deep ecology on humanity and population.
+S: Ecology and nonviolence drive the scores.

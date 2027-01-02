@@ -9,7 +9,7 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parent.parent
 SHOTS = Path(sys.argv[1]) if len(sys.argv) > 1 else None
 BUTTONS = {'downloadBtn': 'card', 'downloadIdeologiesBtn': 'ideologies', 'downloadPlacementBtn': 'placement',
-           'downloadPeopleBtn': 'people', 'downloadCountriesBtn': 'countries'}
+           'downloadPeopleBtn': 'people', 'downloadCountriesBtn': 'countries', 'downloadCompassBtn': 'compass'}
 
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
@@ -26,7 +26,7 @@ def check(ok, what):
 
 def session(seed, answered=True):
     r = random.Random(seed)
-    return json.dumps({'method': '0.5.1', 'length': 'long', 'ids': list(range(1, 161)), 'current': 159,
+    return json.dumps({'method': '0.5.2', 'length': 'long', 'ids': list(range(1, 161)), 'current': 159,
                        'answers': [r.randint(-3, 3) if answered else None for _ in range(160)], 'finished': True})
 
 def open_results(page, data):
@@ -68,12 +68,12 @@ with sync_playwright() as p:
             check(page.locator('#intro').is_visible() and not page.locator('#exploreTabs').is_visible(), f'{tab}: Back')
             page.click('#exploreBtn')
         page.click('#exploreTabs >> text=Countries')
-        check(page.locator('#countryList .ideology-entry').count() == 86, 'all countries listed')
+        check(page.locator('#countryList .ideology-entry').count() == 145, 'all countries listed')
         page.click('#countryTabs >> text=Cold War')
         check(page.locator('#countryList .ideology-entry').count() == 12, 'Cold War countries')
         page.click('#countryTabs >> text=All eras')
         page.fill('#countrySearch', 'sweden')
-        check(page.locator('#countryList .ideology-entry').count() == 3, 'search countries')
+        check(page.locator('#countryList .ideology-entry').count() == 4, 'search countries')
         page.locator('#countryList .ideology-entry').first.click()
         check(page.locator('#countryDetail .profile-row').count() == 20, 'country page from Explore')
         no_overflow(page, 'country page')
@@ -124,7 +124,7 @@ with sync_playwright() as p:
             data = path.read_bytes()
             check(data[:8] == b'\x89PNG\r\n\x1a\n', f'{what}: not a PNG')
             width, height = struct.unpack('>II', data[16:24])
-            check(width == 1080 and 600 < height < 6000, f'{what}: {width}x{height}')
+            check(width == 1080 and height == 1920, f'{what}: {width}x{height}')
         no_overflow(page, 'after downloads')
         shot(page, f'{label}-results-full.png', full_page=True)
 
@@ -134,7 +134,10 @@ with sync_playwright() as p:
             const seen = [];
             const real = CanvasRenderingContext2D.prototype.fillText;
             CanvasRenderingContext2D.prototype.fillText = function (t, x, y) {
-                if (x < 0 || x + this.measureText(t).width > 1080 - 40 || y > this.canvas.height) seen.push(t);
+                // cards are scaled to fit 9:16, so check where the text really lands
+                const m = this.getTransform(), w = this.measureText(t).width, from = this.textAlign === 'center' ? x - w / 2 : x;
+                const left = m.a * from + m.e, right = left + m.a * w;
+                if (left < 0 || right > 1080 - 20 || m.d * y + m.f > this.canvas.height) seen.push(t);
                 return real.call(this, t, x, y);
             };
             const long = 'An exceptionally long name of a federated commonwealth and empire ' + 'Unbrokenword'.repeat(12);
@@ -144,7 +147,7 @@ with sync_playwright() as p:
             const card = { values: Array.from({ length: 10 }, () => ({ category: long, label: long, categoryId: valueId })), eras: [{ era: 'Age of Empires (1871–1914)', ideology: long, thinker: long }] };
             const period = { key: 'empires', name: 'Age of Empires (1871–1914)' };
             const data = { card, scores: {}, top: [m], matches: [m], countries: [c], countryEras: [{ period, match: c }], placement: [{ period, ideology: m, thinker: m }] };
-            for (const draw of ['drawCard', 'drawIdeologies', 'drawPlacement', 'drawPeople', 'drawCountries']) images[draw](data);
+            for (const draw of ['drawCard', 'drawIdeologies', 'drawPlacement', 'drawPeople', 'drawCountries', 'drawCompass']) images[draw](data);
             CanvasRenderingContext2D.prototype.fillText = real;
             return seen;
         }''')

@@ -3,6 +3,7 @@ import { escapeHTML } from './app.js';
 import { VALUES, BAND_NAMES, bandOf } from '../data/valuesCard.config.js';
 import { scaleLabel } from '../data/domains.js';
 import { dates } from './countries.js';
+import { miniCompassHTML, hasAxis } from './compass.js';
 import { eraName } from './countriesView.js';
 
 /* "The Enlightenment (≈ 1680–1789)" -> name and years. */
@@ -36,12 +37,14 @@ export function valuesCardHTML({ values, eras }, scores, people, countries = [])
     <span class="sim-bar" aria-hidden="true"><i style="width:${p.similarity}%"></i></span><span class="vp-why">${escapeHTML(p.short)}</span></li>`;
   const country = c => `<li><div class="vp-line"><span class="vp-name">${escapeHTML(c.name)}</span><span class="vp-score">${c.similarity}%</span></div>
     <span class="sim-bar" aria-hidden="true"><i style="width:${c.similarity}%"></i></span><span class="vp-why">${dates(c)} · ${escapeHTML(SHORT[splitEra(eraName(c.era)).name])}${c.short ? ` · ${escapeHTML(c.short)}` : ''}</span></li>`;
-  return `<div class="card-title"><h2>Your values</h2><span>Historical Political Ideology Test</span></div>
+  return `<div class="card-title"><h2>Your values</h2></div>
     <div class="value-grid">${values.map(cell).join('')}</div>
     <p class="card-key">Dots: the two scores behind each value, low → high.</p>
+    ${hasAxis(scores) ? `<h3 class="card-section">Compass <small>and cultural scale</small></h3>${miniCompassHTML(scores)}` : ''}
     ${eras.length ? `<h3 class="card-section">Across history</h3><ul class="value-eras">${eras.map(era).join('')}</ul>` : ''}
     ${people.length ? `<div class="value-people"><h3 class="card-section">Closest philosophers and politicians <small>% similar</small></h3><ol>${people.slice(0, 3).map(person).join('')}</ol></div>` : ''}
-    ${countries.length ? `<div class="value-people value-countries"><h3 class="card-section">Closest historical countries <small>% similar</small></h3><ol>${countries.slice(0, 3).map(country).join('')}</ol></div>` : ''}`;
+    ${countries.length ? `<div class="value-people value-countries"><h3 class="card-section">Closest historical countries <small>% similar</small></h3><ol>${countries.slice(0, 3).map(country).join('')}</ol></div>` : ''}
+    <p class="card-mark">EpochAxis</p>`;
 }
 
 /* All 20 domain results, grouped under the value each one feeds. */

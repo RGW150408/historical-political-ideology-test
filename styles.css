@@ -1,3 +1,20 @@
+/* Inclusive Sans by Olivia King, SIL Open Font License (fonts/LICENSE.txt). Served from this site. */
+@font-face {
+  font-family: 'Inclusive Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 300 700;
+  src: url(fonts/inclusive-sans-latin-ext-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+20, U+A0, U+100-130, U+132-137, U+139-148, U+14A-151, U+154-165, U+168-17E, U+186, U+18F-190, U+19D, U+1A0-1A1, U+1AF-1B0, U+1FC-1FF, U+218-21B, U+237, U+254, U+259, U+25B, U+272-273, U+2C7, U+2DD, U+300-301, U+303-304, U+306-30C, U+31B, U+323, U+326-328, U+331, U+1E0C-1E0F, U+1E20-1E21, U+1E36-1E37, U+1E3A-1E3B, U+1E46-1E49, U+1E5A-1E5B, U+1E5E-1E5F, U+1E6C-1E6F, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+20B9;
+}
+@font-face {
+  font-family: 'Inclusive Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 300 700;
+  src: url(fonts/inclusive-sans-latin-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B1, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-304, U+308-309, U+323, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2191, U+2193, U+2212;
+}
   :root {
     --bg: #0f1419;
     --surface: #1a2332;
@@ -10,7 +27,7 @@
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
-    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    font-family: 'Inclusive Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
     background: var(--bg);
     color: var(--text);
     line-height: 1.6;
@@ -337,3 +354,208 @@ kbd { font-family: inherit; border: 0; }
 .explore-tabs.hidden { display: none; }
 .explore-tabs .era-tab { font-size: .9rem; }
 @media (max-width: 560px) { #countries.card { padding: 1.25rem .85rem; } }
+
+/* ---- Header ------------------------------------------------------------ */
+.header-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: .5rem; }
+body:has(:is(#quiz, #results, #explore, #countries, #people, #values, #compare):not(.hidden)) .header-actions { flex-shrink: 0; justify-content: flex-end; }
+
+/* How it works */
+dialog#method { width: min(680px, calc(100vw - 1.5rem)); max-height: 85vh; margin: auto; padding: 1.25rem; overflow-y: auto; background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 12px; }
+dialog#method::backdrop { background: rgba(0,0,0,0.65); }
+#method h3 { font-size: 1rem; color: #93c5fd; margin: 1.1rem 0 .4rem; }
+#method p, #method li { font-size: .9rem; margin-bottom: .5rem; }
+#method ul { padding-left: 1.2rem; }
+
+/* Names in the result lists open profiles. */
+.match-row .name { display: flex; align-items: center; gap: .35rem; min-width: 0; }
+.match-row .era-link { margin: 0; font-size: .9rem; min-height: 2.75rem; overflow-wrap: anywhere; }
+.match-row { padding-top: .25rem; padding-bottom: .25rem; }
+.person-head .ideology-name { display: flex; align-items: baseline; gap: .35rem; min-width: 0; }
+.person-head .ideology-name .era-link { margin: 0; font-size: inherit; overflow-wrap: anywhere; }
+.distance-note { margin-bottom: .75rem; }
+.inline-link { padding: 0; font-size: inherit; }
+
+/* Section buttons wrap, so none starts off screen. */
+.results-nav { flex-wrap: wrap; justify-content: center; overflow-x: visible; }
+.results-nav .nav-compare { border-color: var(--accent); background: rgba(59,130,246,.18); }
+@media (max-width: 620px) {
+  .results-nav { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .results-nav button { padding: .45rem .25rem; }
+  .results-nav button[data-target="valueBreakdown"] { font-size: .74rem; }
+  .section-title, .values-card, .value-breakdown { scroll-margin-top: 6.5rem; }
+
+  /* Every answer is a full-width, labelled button. */
+  .segments { grid-template-columns: 1fr; gap: 4px; }
+  .segment, .segment:first-child, .segment:last-child { border-radius: 8px; }
+  .segment { min-height: 2.75rem; padding: .4rem .75rem; font-size: .92rem; color: var(--text); }
+  .segment span { position: static; width: auto; height: auto; overflow: visible; clip-path: none; }
+  .segment kbd { display: none; }
+  .scale-ends { display: none; }
+}
+
+/* On phones the title keeps its own line, and the test screen stays compact. */
+@media (max-width: 620px) {
+  body:has(:is(#results, #explore, #countries, #people, #values, #compare):not(.hidden)) header { flex-direction: column; gap: .5rem; text-align: center; }
+}
+#compare .detail-head { flex-wrap: wrap; }
+#compare .detail-head > :first-child { overflow-wrap: normal; }
+@media (max-width: 620px) {
+  /* The highlighted button already shows the choice; the spoken readout stays for screen readers. */
+  .answer-readout { position: absolute; width: 1px; height: 1px; min-height: 0; margin: 0; overflow: hidden; clip-path: inset(50%); }
+  .segments { margin-bottom: .6rem; }
+}
+
+/* ---- Compact question screen on phones -------------------------------- */
+@media (max-width: 620px) {
+  body:has(#quiz:not(.hidden)) .container { padding: .5rem .75rem 2rem; }
+  body:has(#quiz:not(.hidden)) header { margin-bottom: .3rem; gap: .5rem; }
+  body:has(#quiz:not(.hidden)) header h1 { font-size: .85rem; line-height: 1.25; }
+
+  .progress-wrap { margin-bottom: .35rem; }
+  .progress-text { margin-bottom: .2rem; font-size: .75rem; }
+  .progress-bar { height: 6px; }
+  .milestone { min-height: 0; margin-top: .2rem; }
+  .milestone:empty { display: none; }
+
+  /* Category and "What does this mean?" share a row; its explanation opens under the question. */
+  .question-card { display: grid; grid-template-columns: 1fr auto; column-gap: .5rem; align-items: center; padding: .6rem; margin-bottom: 0; }
+  .question-card .domain-tag { grid-area: 1 / 1; justify-self: start; margin: 0; }
+  .question-card .help { display: contents; }
+  .question-card .help-toggle { grid-area: 1 / 2; padding: .3rem 0; font-size: .8rem; }
+  .question-card .question-text { grid-area: 2 / 1 / 3 / -1; font-size: 1.05rem; line-height: 1.35; margin: .35rem 0 .5rem; }
+  .question-card .help-text { grid-area: 3 / 1 / 4 / -1; margin: 0 0 .5rem; }
+  .question-card .scale { grid-area: 4 / 1 / 5 / -1; }
+
+  .segments { gap: 4px; margin-bottom: .4rem; }
+  .segment { line-height: 1.2; }
+  .dont-know { min-height: 2.75rem; padding: .3rem; }
+  .nav { margin-top: .5rem; }
+}
+
+/* The test screen keeps to the test: the header buttons return afterwards. */
+body:has(#quiz:not(.hidden)) .header-actions { display: none; }
+/* After a tap moves on, a touch screen must not leave the same spot looking picked. */
+@media (hover: none) { .segment:hover:not(:has(input:checked)) { border-color: transparent; } }
+
+/* ---- Answer colours: deep red, through grey, to deep green ------------- */
+/* Colour only supports the words: every button keeps its label, and the chosen
+   one is marked with a white ring and a tick, not by colour. s1–s7 = values -3 to +3. */
+.segment.s1 { --fill: #7f1d1d; --ink: #fff; }
+.segment.s2 { --fill: #b91c1c; --ink: #fff; }
+.segment.s3 { --fill: #fca5a5; --ink: #111827; }
+.segment.s4 { --fill: #9ca3af; --ink: #111827; }
+.segment.s5 { --fill: #bbf7d0; --ink: #111827; }
+.segment.s6 { --fill: #4ade80; --ink: #111827; }
+.segment.s7 { --fill: #166534; --ink: #fff; }
+.segment, .segment kbd, .segment:has(input:checked), .segment:has(input:checked) kbd { color: var(--ink); }
+.segment, .segment:has(input:checked) { background: var(--fill); }
+.segment { font-weight: 600; }
+.segment:hover:not(:has(input:checked)) { border-color: #cbd5e1; }
+.segment:has(input:checked) { border: 3px solid #fff; box-shadow: inset 0 0 0 3px #0f1419; font-weight: 700; }
+.segment:has(input:checked) span::before { content: '✓ '; }
+
+/* ---- Questions and results features ------------------------------------ */
+.question-text { font-weight: 700; }
+.saved-box { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .5rem; font-size: .84rem; color: var(--muted); margin-bottom: 1rem; }
+.saved-box.hidden { display: none; }
+.saved-box button { font-size: .82rem; padding: .45rem .8rem; }
+.shared-banner { display: none; }
+body.shared-view .shared-banner { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; border: 1px solid var(--accent); border-radius: 10px; padding: .8rem; margin-bottom: 1rem; }
+.shared-banner p { width: 100%; text-align: center; }
+.shared-banner .hidden { display: none; }
+body.shared-view .own-only, body.shared-view #compareTopBtn, body.shared-view #compareResultsBtn, body.shared-view .nav-compare { display: none; }
+.motto { text-align: center; margin-bottom: 1rem; }
+.motto span, .motto small { display: block; color: var(--muted); font-size: .72rem; }
+.motto strong { display: block; font-size: 1.1rem; }
+.share-field, .friend-row input { width: 100%; min-width: 0; padding: .6rem .75rem; border-radius: 8px; border: 1px solid var(--border); background: var(--surface2); color: var(--text); font: inherit; font-size: .85rem; }
+.share-field.hidden { display: none; }
+.chart-box { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.1rem; margin: 0 0 1.25rem; }
+.chart-box > summary, .chart-box > h3 { font-weight: 700; font-size: 1.05rem; }
+.chart-row { margin-top: .8rem; }
+.chart-name, .chart-ends { display: flex; justify-content: space-between; gap: .6rem; }
+.chart-name { font-size: .82rem; }
+.chart-name span { color: var(--muted); text-align: right; }
+.chart-ends { font-size: .68rem; color: var(--muted); }
+.chart-ends span:last-child { text-align: right; }
+.chart-track { position: relative; height: 10px; margin: .3rem 6px; border-radius: 6px; background: var(--surface2); }
+.chart-track::before { content: ''; position: absolute; left: 50%; top: -3px; width: 1px; height: 16px; background: var(--muted); }
+.chart-track .bar { position: absolute; top: 0; height: 10px; background: var(--accent); }
+.chart-track .other, .chart-track .you { position: absolute; top: -1px; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: #fff; border: 2px solid #0f1419; }
+.chart-track .you { background: var(--accent); }
+.friend-row { display: flex; gap: .5rem; margin: .5rem 0; }
+.friend-head { margin: .6rem 0 .3rem; }
+.match-why { grid-column: 1 / -1; flex-basis: 100%; color: var(--muted); font-size: .8rem; }
+.match-why summary { cursor: pointer; color: #93c5fd; padding: .6rem 0; }
+.you-mark { position: absolute; top: -3px; width: 5px; height: 15px; margin-left: -2.5px; background: #fff; border: 1px solid #0f1419; border-radius: 3px; }
+.you-label { font-size: .76rem; color: #93c5fd; margin-bottom: .3rem; }
+
+/* ---- Tighter results, automatic saving, watermark ---------------------- */
+.card-mark { text-align: center; margin-top: .7rem; font-size: .68rem; font-weight: 700; letter-spacing: .06em; color: var(--muted); }
+.saved-note { width: 100%; text-align: center; font-size: .8rem; color: var(--muted); min-height: 0; }
+.saved-note.hidden { display: none; }
+.results-actions p.saved-note { min-height: 0; }
+.results-actions p#actionStatus:empty { display: none; }
+#results .results-header { margin-bottom: .6rem; }
+#results .results-nav { margin-bottom: .25rem; }
+#results .motto { margin-bottom: .5rem; }
+#results .results-actions { gap: .4rem; margin-bottom: .75rem; }
+#results .chart-box { padding: .75rem .9rem; margin-bottom: .75rem; }
+#results .chart-row { margin-top: .5rem; }
+#results .chart-track { margin-top: .2rem; margin-bottom: .2rem; }
+#results .value-breakdown { padding: .8rem .9rem; margin-bottom: 0; }
+#results .section-title { margin: 1rem 0 .35rem; }
+#results .subtle-note { margin-top: .2rem; margin-bottom: .4rem; }
+#results .subtle-note:empty { display: none; }
+#results .match-row { margin-bottom: .3rem; }
+#results .match-why summary { padding: .35rem 0; }
+#results .timeline .period-card, #results .person-card, #results .country-card { padding: .7rem .85rem; margin-bottom: .5rem; }
+#results .section-download { margin-top: .4rem; }
+#results .section-download:has(> .hidden:only-child) { display: none; }
+#results .restart { margin-top: .6rem; }
+#results .results-actions { display: grid; grid-template-columns: 1fr 1fr; max-width: 620px; margin-left: auto; margin-right: auto; }
+#results .results-actions > p, #results .results-actions > .share-field { grid-column: 1 / -1; }
+#results .results-actions button:not(.inline-link) { padding: .55rem .5rem; font-size: .85rem; min-height: 2.75rem; }
+#results .results-actions > #copyBtn { grid-column: 1 / -1; }
+body.shared-view #results .results-actions > button:not(.own-only) { grid-column: 1 / -1; }
+
+/* ---- Tiny feedback and support links ----------------------------------- */
+.foot-links { display: flex; flex-wrap: wrap; justify-content: center; margin: .6rem 0 0; font-size: .72rem; }
+.support.hidden { display: none; }
+.foot-links a { display: inline-block; padding: .6rem .75rem; color: var(--muted); text-decoration: underline; text-underline-offset: .2em; }
+.foot-links a:hover, .foot-links a:focus-visible { color: var(--text); }
+button, input, select, textarea { font-family: inherit; }
+
+/* Political compass and cultural scale */
+.compass-box { scroll-margin-top: 4rem; }
+.compass-box h3 { text-align: center; font-size: 1rem; margin-bottom: .6rem; }
+.compass-wrap { display: flex; justify-content: center; align-items: stretch; gap: .9rem; }
+.compass { flex: 1; max-width: 340px; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: .3rem; }
+.compass-row { display: flex; align-items: center; gap: .3rem; width: 100%; }
+.compass svg { flex: 1; min-width: 0; height: auto; border: 1px solid var(--border); border-radius: 6px; }
+.compass .q { fill: #16213a; } .compass .q2, .compass .q3 { fill: #1d2b47; }
+.compass .grid { stroke: #2d3a4f; stroke-width: .5; fill: none; }
+.compass .axis { stroke: #9fadc4; stroke-width: 1.2; fill: none; }
+.compass-dot { fill: #3b82f6; stroke: #fff; stroke-width: 2; }
+.axis-end, .axis-side { font-size: .7rem; color: var(--muted); text-align: center; }
+.axis-side { writing-mode: vertical-rl; }
+.axis-side:first-child { transform: rotate(180deg); }
+.culture { width: 4.6rem; flex-shrink: 0; display: flex; flex-direction: column; align-items: center; gap: .3rem; }
+.culture-track { position: relative; flex: 1; width: 14px; min-height: 120px; border-radius: 999px; border: 1px solid var(--border); background: linear-gradient(#1d2b47, #16213a); }
+.culture-track::after { content: ''; position: absolute; left: -5px; right: -5px; top: 50%; border-top: 1px solid #9fadc4; }
+.culture-dot { position: absolute; z-index: 1; left: 50%; width: 18px; height: 18px; border-radius: 50%; background: #3b82f6; border: 2px solid #fff; transform: translate(-50%, -50%); }
+.compass-read { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1.2rem; margin: .8rem 0 .4rem; text-align: center; }
+.compass-read dt { font-size: .7rem; color: #93c5fd; text-transform: uppercase; letter-spacing: .06em; }
+.compass-read dd { font-size: .9rem; font-weight: 700; margin: 0; }
+.compass-box summary { font-size: .84rem; }
+@media (max-width: 560px) { .compass-box { scroll-margin-top: 6.5rem; } }
+
+/* Mini compass on the “Your values” card */
+.card-compass { display: flex; align-items: center; justify-content: center; gap: .9rem; }
+.card-compass svg { width: 7rem; height: 7rem; flex-shrink: 0; border: 1px solid var(--border); border-radius: 4px; }
+.card-compass .q { fill: #16213a; } .card-compass .q2, .card-compass .q3 { fill: #1d2b47; }
+.card-compass .axis { stroke: #9fadc4; stroke-width: 1.5; fill: none; }
+.card-compass .culture-track { flex: 0 0 auto; width: 8px; height: 7rem; min-height: 0; }
+.card-compass .culture-dot { width: 13px; height: 13px; }
+.card-compass dl { margin: 0; min-width: 0; }
+.card-compass dt { font-size: .58rem; color: #93c5fd; text-transform: uppercase; letter-spacing: .06em; }
+.card-compass dd { font-size: .8rem; font-weight: 700; margin: 0 0 .25rem; }

@@ -1,5 +1,5 @@
-import { startTest, resumeTest, compareResults, clearSession, toggleHelp, selectAnswer, nextQuestion, prevQuestion, isLastQuestion } from './quiz.js';
-import { initQuestionControls } from './questionView.js';
+import { startTest, resumeTest, showScores, showSavedNote, compareResults, clearSession, toggleHelp, selectAnswer, nextQuestion, prevQuestion, isLastQuestion } from './quiz.js';
+import { initQuestionControls, cancelAutoAdvance } from './questionView.js';
 import { initResultsControls } from './resultsView.js';
 import {
   closeExplore, renderIdeologyBrowser, closeIdeologyDetail,
@@ -10,6 +10,8 @@ import { countryDetailHTML, renderCountries, closeCountry, closeCountries } from
 import { openTab, showExploreTabs } from './exploreTabs.js';
 import { closeValues, showValue } from './valuesView.js';
 import { openChangelog, closeChangelog } from './changelogView.js';
+import { showSupportLinks } from './support.js';
+import { decodeResults, shareLink, loadSaved, forgetSaved, compareFriend, markProfile } from './extras.js';
 
 /* Shared helpers */
 export function escapeHTML(value) {
@@ -55,11 +57,15 @@ const openProfile = e => {
   if (!link) return;
   const dialog = document.getElementById('profile');
   dialog.innerHTML = ({ person: personDetailHTML, ideology: ideologyDetailHTML, country: countryDetailHTML })[link.dataset.kind](link.dataset.id);
+  markProfile(dialog);
   dialog.showModal();
   dialog.scrollTop = 0;
 };
 on('periodResults', 'click', openProfile);
 on('countryMatches', 'click', openProfile);
+on('topMatches', 'click', openProfile);
+on('furthestList', 'click', openProfile);
+on('peopleMatches', 'click', openProfile);
 on('profile', 'click', e => {
   if (e.target.id === 'profile' || e.target.closest('[data-action="close-detail"]')) e.currentTarget.close();
 });
@@ -83,6 +89,16 @@ const retake = () => {
 on('restartBtn', 'click', retake);
 initResultsControls({ retake });
 on('compareResultsBtn', 'click', () => compareResults());
+on('compareTopBtn', 'click', () => compareResults());
+on('resultsNav', 'click', e => {
+  if (e.target.closest('button[data-action="compare"]')) compareResults();
+});
+const method = document.getElementById('method');
+const openMethod = () => { cancelAutoAdvance(); method.showModal(); method.scrollTop = 0; };
+on('methodBtn', 'click', openMethod);
+on('distanceHelpBtn', 'click', openMethod);
+on('closeMethodBtn', 'click', () => method.close());
+on('method', 'click', e => { if (e.target === method) method.close(); });
 on('quitBtn', 'click', () => {
   if (confirm('Leave this test? Your answers will be cleared.')) restart();
 });
@@ -101,4 +117,45 @@ on('compareSelectors', 'click', e => {
   if (button) removeCompare(Number(button.dataset.remove));
 });
 
-resumeTest();
+/* Share, save and friend comparison. */
+const say = text => { document.getElementById('actionStatus').textContent = text; };
+on('shareBtn', 'click', async () => {
+  const link = shareLink();
+  const field = document.getElementById('shareField');
+  field.value = link;
+  field.classList.remove('hidden');
+  const local = location.protocol === 'file:' ? ' This copy is a local file, so the link only works here until the site is online.' : '';
+  try { await navigator.clipboard.writeText(link); say(`Link copied. Anyone with it can see your 20 scores.${local}`); }
+  catch { field.select(); say(`Copy the link below. Anyone with it can see your 20 scores.${local}`); }
+});
+const showSavedBox = () => {
+  const saved = loadSaved();
+  document.getElementById('savedBox').classList.toggle('hidden', !saved);
+  if (saved) document.getElementById('savedDate').textContent = saved.date;
+};
+on('removeSavedBtn', 'click', () => { forgetSaved(); showSavedNote(false); showSavedBox(); say('Removed from this device.'); });
+on('viewSavedBtn', 'click', () => {
+  const saved = loadSaved();
+  if (saved) showScores(saved.scores, saved.method, `Saved results · ${saved.date}`);
+});
+on('forgetSavedBtn', 'click', () => { forgetSaved(); showSavedBox(); });
+on('friendBtn', 'click', () => compareFriend(document.getElementById('friendInput').value));
+on('ownTestBtn', 'click', () => { history.replaceState(null, '', location.pathname + location.search); location.reload(); });
+window.addEventListener('hashchange', () => { if (location.hash.startsWith('#r=')) location.reload(); });
+
+showSupportLinks();
+showSavedBox();
+const shared = location.hash.startsWith('#r=') ? decodeResults(location.hash) : null;
+if (shared) {
+  /* Someone else's results. Nothing of the visitor's is overwritten. */
+  document.body.classList.add('shared-view');
+  showScores(shared.scores, shared.method, 'Shared results');
+  const mine = loadSaved();
+  document.getElementById('sharedMine').classList.toggle('hidden', !mine);
+  on('sharedMine', 'click', () => {
+    showScores(mine.scores, mine.method, `Saved results · ${mine.date}`);
+    document.body.classList.remove('shared-view');
+    compareFriend(location.hash);
+    document.getElementById('friendSection').scrollIntoView({ block: 'start' });
+  });
+} else resumeTest();

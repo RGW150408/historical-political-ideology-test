@@ -24,7 +24,7 @@ def check(ok, what):
     checks += 1
     if not ok: raise AssertionError(what)
 
-def session(seed, method='0.5.1'):
+def session(seed, method='0.5.2'):
     r = random.Random(seed)
     return json.dumps({'method': method, 'length': 'long', 'ids': list(range(1, 161)), 'current': 159,
                        'answers': [r.randint(-3, 3) for _ in range(160)], 'finished': True})
@@ -32,7 +32,7 @@ def session(seed, method='0.5.1'):
 def shot(target, name, **kw):
     if SHOTS: target.screenshot(path=str(SHOTS / name), **kw)
 
-def open_results(page, seed, method='0.5.1'):
+def open_results(page, seed, method='0.5.2'):
     page.goto(URL)
     page.evaluate('s => sessionStorage.setItem("ideologyTestSession", s)', session(seed, method))
     page.reload()
@@ -73,7 +73,7 @@ with sync_playwright() as p:
         page.on('console', lambda m: m.type == 'error' and 'favicon' not in m.location.get('url', '') and errors.append(m.text))
 
         page.goto(URL)
-        check('219 ideologies · 8 historical eras' in page.inner_text('header'), 'header counts')
+        check('239 ideologies · 8 historical eras' in page.inner_text('header'), 'header counts')
 
         # Explore Ideologies
         page.click('#exploreBtn')
@@ -93,7 +93,7 @@ with sync_playwright() as p:
         check('Age of Empires (1871–1914)' in detail and 'Why the Age of Empires' in detail and 'Contemporary Age' in detail, 'multi-era ideology page')
         page.fill('#ideologySearch', '')
         page.select_option('#browseMode', 'alpha')
-        check(page.locator('#ideologyList .ideology-entry').count() == 220, 'alphabetical list')
+        check(page.locator('#ideologyList .ideology-entry').count() == 243, 'alphabetical list')
         page.click('#closeExploreBtn')
 
         # Explore Philosophers and Politicians
@@ -101,7 +101,7 @@ with sync_playwright() as p:
         tabs = page.locator('#personTabs .era-tab').all_inner_texts()
         check([t.split(' (')[0] for t in tabs][1:9] == ERAS, f'people tabs {tabs}')
         page.click('#personTabs >> text=Age of Empires')
-        check(page.locator('#personList .ideology-entry').count() == 33, 'empires people')
+        check(page.locator('#personList .ideology-entry').count() == 51, 'empires people')
         no_overflow(page, 'explore people')
         page.evaluate('scrollTo({top: 0, behavior: "instant"})')
         shot(page, f'{label}-explore-people.png')

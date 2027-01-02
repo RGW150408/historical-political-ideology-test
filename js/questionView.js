@@ -4,8 +4,10 @@
 import { likert } from '../data/questions.js';
 import { DONT_KNOW } from './bank.js';
 
-/* Shown from disagreement (left, key 1) to agreement (right, key 7). */
+/* Keys 1–7 run from disagreement to agreement. Wide screens show the same
+   order left to right; phones stack the answers with agreement at the top. */
 export const SCALE_ORDER = [...likert].reverse();
+const STACKED = window.matchMedia('(max-width: 620px)');
 
 export const AUTO_DELAY = 500;
 const AUTO_KEY = 'ideologyTestAutoAdvance';
@@ -16,14 +18,15 @@ let timer = null;
 export function cancelAutoAdvance() { clearTimeout(timer); timer = null; }
 
 function autoEnabled() {
-  try { return localStorage.getItem(AUTO_KEY) === 'on'; } catch { return byId('autoAdvance').checked; }
+  /* On unless the person has turned it off. */
+  try { return localStorage.getItem(AUTO_KEY) !== 'off'; } catch { return byId('autoAdvance').checked; }
 }
 
 export function renderScale(answer, dontKnow) {
   const option = (value, inner, cls) => `<label class="${cls}"><input type="radio" name="answer" value="${value}"${answer === value ? ' checked' : ''}>${inner}</label>`;
   byId('scaleOptions').innerHTML =
-    `<div class="segments" role="radiogroup" aria-label="How far do you agree?">${SCALE_ORDER.map((o, i) =>
-      option(o.value, `<kbd aria-hidden="true">${i + 1}</kbd><span>${o.label}</span>`, `segment s${i + 1}`)).join('')}</div>
+    `<div class="segments" role="radiogroup" aria-label="How far do you agree?">${(STACKED.matches ? likert : SCALE_ORDER).map(o =>
+      option(o.value, `<kbd aria-hidden="true">${o.value + 4}</kbd><span>${o.label}</span>`, `segment s${o.value + 4}`)).join('')}</div>
     <div class="scale-ends" aria-hidden="true"><span>Strongly disagree</span><span>Neutral</span><span>Strongly agree</span></div>
     <p class="answer-readout" id="answerReadout" aria-live="polite"></p>` +
     (dontKnow ? option(DONT_KNOW, '<kbd aria-hidden="true">0</kbd><span>Don’t know <small>not counted in your scores</small></span>', 'dont-know') : '');
@@ -61,7 +64,7 @@ export function initQuestionControls(api) {
     /* The last question never submits itself. */
     if (!toggle.checked || api.isLast()) return;
     timer = setTimeout(() => {
-      if (!byId('quiz').classList.contains('hidden') && !byId('changelog').open) api.next();
+      if (!byId('quiz').classList.contains('hidden') && !document.querySelector('dialog[open]')) api.next();
     }, AUTO_DELAY);
   };
   const choose = input => {
@@ -70,14 +73,20 @@ export function initQuestionControls(api) {
   };
 
   byId('scaleOptions').addEventListener('change', e => choose(e.target));
+  /* Crossing the breakpoint (say, turning a tablet) swaps the order to match. */
+  STACKED.addEventListener('change', () => {
+    const group = byId('scaleOptions').querySelector('.segments');
+    if (group) group.append(...[...group.children].reverse());
+  });
   /* "click" also fires when the chosen answer is picked again while revising. */
   byId('scaleOptions').addEventListener('click', e => { if (e.target.matches('input')) schedule(); });
   byId('changelogBtn').addEventListener('click', cancelAutoAdvance);
 
   document.addEventListener('keydown', e => {
-    if (byId('quiz').classList.contains('hidden') || byId('changelog').open) return;
+    if (byId('quiz').classList.contains('hidden') || document.querySelector('dialog[open]')) return;
     if (e.ctrlKey || e.metaKey || e.altKey) return;
-    const inputs = [...byId('scaleOptions').querySelectorAll('.segment input')];
+    /* By value, not by position, so keys mean the same in either layout. */
+    const inputs = [...byId('scaleOptions').querySelectorAll('.segment input')].sort((a, b) => a.value - b.value);
     const dontKnow = byId('scaleOptions').querySelector('.dont-know input');
     const onButton = e.target.closest?.('button, a, summary, #autoAdvance');
 

@@ -3,19 +3,28 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Historical Political Ideology Test</title>
+<title>EpochAxis</title>
+<meta name="description" content="EpochAxis: a political ideology test that places your views across 20 domains and eight historical eras.">
+<meta property="og:title" content="EpochAxis">
+<meta property="og:description" content="A political ideology test that places your views across 20 domains and eight historical eras.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f1419">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231a2332'/%3E%3Cpath d='M6 16h20M16 6v20' stroke='%2393c5fd' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='21' cy='11' r='3.5' fill='%233b82f6'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <div class="container">
   <header>
-    <h1>Historical Political Ideology Test</h1>
-    <p>40 to 320 questions · 20 domains · 219 ideologies · 8 historical eras</p>
-    <button type="button" class="btn-secondary changelog-button" id="changelogBtn" aria-haspopup="dialog">View Changelog</button>
+    <h1>EpochAxis</h1>
+    <p>40 to 320 questions · 20 domains · 239 ideologies · 8 historical eras</p>
+    <div class="header-actions">
+      <button type="button" class="btn-secondary changelog-button" id="methodBtn" aria-haspopup="dialog">How it works</button>
+      <button type="button" class="btn-secondary changelog-button" id="changelogBtn" aria-haspopup="dialog">View Changelog</button>
+    </div>
   </header>
 
   <div id="intro" class="card intro-card">
-    <p>This test maps your political instincts across twenty domains of theory and practice. After you finish, your answers are compared against 219 ideologies and against historical and political figures, and placed in the context of eight historical periods from the Enlightenment to the present.</p>
+    <p>This test maps your political instincts across twenty domains of theory and practice. After you finish, your answers are compared against 239 ideologies and against historical and political figures, and placed in the context of eight historical periods from the Enlightenment to the present.</p>
     <p style="font-size:0.85rem; margin-bottom:1.75rem;">There are no right or wrong answers. Answer according to your actual beliefs.</p>
     <fieldset class="length-options">
       <legend>Choose a test length</legend>
@@ -24,9 +33,18 @@
       <label><input type="radio" name="testLength" value="standard"><span><strong>Standard</strong>80 questions</span></label>
       <label><input type="radio" name="testLength" value="short"><span><strong>Short</strong>40 questions</span></label>
     </fieldset>
+    <div class="saved-box hidden" id="savedBox">
+      <span>Results saved on this device (<span id="savedDate"></span>)</span>
+      <button type="button" class="btn-secondary" id="viewSavedBtn">View</button>
+      <button type="button" class="btn-secondary" id="forgetSavedBtn">Forget</button>
+    </div>
     <div class="explore-actions">
       <button class="btn-primary" id="beginBtn">Start Test</button>
       <button class="btn-secondary" id="exploreBtn">Explore</button>
+    </div>
+    <div class="foot-links">
+      <a class="feedback-link" href="https://forms.gle/MyGqiSFN1iB5fACf6" target="_blank" rel="noopener noreferrer">Feedback or report a bug</a>
+      <span class="support hidden"><a target="_blank" rel="noopener noreferrer">♥ Support EpochAxis on Ko-fi</a></span>
     </div>
   </div>
 
@@ -139,7 +157,7 @@
     </div>
     <div class="nav">
       <button class="btn-secondary" id="prevBtn" disabled>← Previous</button>
-      <label class="auto-advance"><input type="checkbox" id="autoAdvance"> Auto-advance</label>
+      <label class="auto-advance"><input type="checkbox" id="autoAdvance" checked> Auto-advance</label>
       <button class="btn-primary" id="nextBtn" disabled>Next →</button>
     </div>
     <p class="key-hint">Keys: <kbd>1</kbd>–<kbd>7</kbd> answer · <kbd>0</kbd> don’t know · <kbd>←</kbd><kbd>→</kbd> adjust · <kbd>Enter</kbd> next · <kbd>Backspace</kbd> previous</p>
@@ -149,23 +167,39 @@
   <div id="results" class="hidden">
     <nav id="resultsNav" class="results-nav" aria-label="Results sections">
       <button type="button" data-target="valuesCard">Values</button>
+      <button type="button" data-target="compassBox">Compass</button>
       <button type="button" data-target="valueBreakdown">Full breakdown</button>
       <button type="button" data-target="topTitle">Ideologies</button>
       <button type="button" data-target="eraTitle">History</button>
       <button type="button" data-target="peopleTitle">People</button>
       <button type="button" data-target="countryTitle">Countries</button>
+      <button type="button" class="nav-compare" data-action="compare">Compare</button>
     </nav>
+    <div class="shared-banner">
+      <p><strong>These are shared results</strong>, not yours.</p>
+      <button type="button" class="btn-primary" id="ownTestBtn">Take the test yourself</button>
+      <button type="button" class="btn-secondary hidden" id="sharedMine">Compare with your saved results</button>
+    </div>
+    <div id="motto" class="motto"></div>
     <section id="valuesCard" class="values-card" aria-label="Your values"></section>
     <div class="results-actions">
       <button type="button" class="btn-primary" id="copyBtn">Copy summary</button>
+      <button type="button" class="btn-secondary" id="compareTopBtn">Compare with your results</button>
       <button type="button" class="btn-secondary" id="downloadBtn">Download card image</button>
-      <button type="button" class="btn-secondary" id="retakeTopBtn">Retake test</button>
+      <button type="button" class="btn-secondary own-only" id="shareBtn">Copy share link</button>
+      <button type="button" class="btn-secondary own-only" id="retakeTopBtn">Retake test</button>
+      <input type="text" id="shareField" class="share-field hidden" readonly aria-label="Your share link">
+      <p class="saved-note own-only hidden" id="savedNote">Saved on this device · <button type="button" class="help-toggle inline-link" id="removeSavedBtn">Remove</button></p>
       <p class="subtle-note" id="actionStatus" role="status"></p>
     </div>
+    <section id="compassBox" class="chart-box compass-box" aria-label="Political compass and cultural scale"><div id="compassBody"></div><div class="section-download"><button type="button" class="btn-secondary" id="downloadCompassBtn">Download compass image</button></div></section>
+    <details class="chart-box" open><summary>Your scores at a glance</summary><div id="chartBody"></div></details>
     <section id="valueBreakdown" class="value-breakdown" aria-label="How your values were formed"></section>
     <h3 class="section-title" id="topTitle">Overall Closest Ideologies</h3>
+    <p class="subtle-note distance-note">Distance is the typical gap between your scores and an ideology’s, on the ten-point scale from −5 to +5. Lower means closer, and small differences between matches mean little. Select a name to read its profile. <button type="button" class="help-toggle inline-link" id="distanceHelpBtn" aria-haspopup="dialog">How matching works</button></p>
     <div class="top-matches" id="topMatches"></div>
     <div class="section-download"><button type="button" class="btn-secondary" id="downloadIdeologiesBtn">Download ideologies image</button></div>
+    <details class="chart-box" id="furthest"><summary>Ideologies furthest from you</summary><div id="furthestList" class="top-matches"></div></details>
     <h3 class="section-title" id="eraTitle">Historical Placement</h3>
     <p class="subtle-note">The closest ideology and the closest philosopher or political thinker in each historical period, based on your full answer pattern. Each can appear at most twice. Select a name to read its profile.</p>
     <div id="periodResults" class="timeline"></div>
@@ -179,8 +213,18 @@
     <div class="section-download"><button type="button" class="btn-secondary" id="downloadCountriesBtn">Download historical countries image</button></div>
     <p class="subtle-note" id="sectionStatus" role="status"></p>
     <p class="subtle-note" id="resultsLength"></p>
+    <section class="chart-box own-only" id="friendSection">
+      <h3>Compare with a friend</h3>
+      <p class="subtle-note">Paste your friend’s share link. It is read on this device only.</p>
+      <div class="friend-row"><input type="text" id="friendInput" aria-label="Friend’s share link" placeholder="Paste link"><button type="button" class="btn-secondary" id="friendBtn">Compare</button></div>
+      <div id="friendResult"></div>
+    </section>
     <button class="restart" id="compareResultsBtn">Compare with your results</button>
-    <button class="restart" id="restartBtn">Take Test Again</button>
+    <button class="restart own-only" id="restartBtn">Take Test Again</button>
+    <div class="foot-links">
+      <a class="feedback-link" href="https://forms.gle/MyGqiSFN1iB5fACf6" target="_blank" rel="noopener noreferrer">Feedback or report a bug</a>
+      <span class="support hidden"><a target="_blank" rel="noopener noreferrer">♥ Support EpochAxis on Ko-fi</a></span>
+    </div>
   </div>
 </div>
 
@@ -193,6 +237,43 @@
 </dialog>
 
 <dialog id="profile" aria-label="Profile"></dialog>
+
+<dialog id="method" aria-labelledby="methodTitle">
+  <div class="detail-head">
+    <h2 id="methodTitle">How it works</h2>
+    <button type="button" class="btn-secondary detail-close" id="closeMethodBtn">Close</button>
+  </div>
+
+  <h3>From answers to scores</h3>
+  <p>Answers run from Strongly disagree (−3) to Strongly agree (+3), and are flipped for statements worded the opposite way. Each of the 20 domain scores is the average of its answers, shown from −5 to +5.</p>
+  <p>“Don’t know” is left out. A domain needs half its questions answered to be scored, and matches need 15 scored domains.</p>
+
+  <h3>The compass and cultural scale</h3>
+  <p>The compass averages three economic domains from left to right, and four authority domains from libertarian to authoritarian. The cultural scale averages Culture, Nation and Foreign Policy. They are a summary of your scores and do not affect your matches.</p>
+
+  <h3>What “distance” means</h3>
+  <p>Your scores are compared with a profile’s scores, domain by domain, over the domains both have. Distance is the root-mean-square of those gaps, so one large gap counts for more than several small ones. It is on the same ten-point scale as the scores: 0 is identical, and lower is closer.</p>
+  <p>“Similar” percentages are 100% minus the distance as a share of ten points. They are not a probability, or a share of your views that you hold in common.</p>
+  <p>Matches that are only a few hundredths apart are practically tied. A few different answers could change their order.</p>
+
+  <h3>What is matched</h3>
+  <ul>
+    <li>Ideologies: 239. A reference point, True Centrism, and three fictional doctrines from Nineteen Eighty-Four can be browsed but are never results.</li>
+    <li>Historical eras: the closest ideology and thinker in each of eight periods. Each can appear at most twice, so an era may not show the very closest one; a note says when.</li>
+    <li>Philosophers and politicians: 205 people.</li>
+    <li>Countries: 86 profiles, each a state in one period. The overall list shows each state once.</li>
+  </ul>
+
+  <h3>Where the profile scores come from</h3>
+  <p>Profile scores are approximations, not measurements. For most newer ideologies, people and countries, they were approximated from public works and internet sources, collated by Claude, an AI model, to assist the creator. Many of these sources have not been completely checked.</p>
+  <p>The 180 older ideologies have no written reasons for individual scores. Sources have now been added for all of them as background reading. Estimates are labelled on the profile.</p>
+
+  <h3>Sharing and saving</h3>
+  <p>A share link carries your 20 scores in the part of the address that is not sent to the server. Anyone you give it to can read them. When you finish a test, your results are saved in this browser automatically, until you press Remove or Forget. Anyone else using this browser can see them.</p>
+
+  <h3>How to read your results</h3>
+  <p>A match shows that scores are close. It is not an identity, a recommendation or an endorsement of anyone’s actions.</p>
+</dialog>
 
 <script type="module" src="js/app.js"></script>
 </body>
