@@ -68,7 +68,7 @@ with sync_playwright() as p:
             check(page.locator('#intro').is_visible() and not page.locator('#exploreTabs').is_visible(), f'{tab}: Back')
             page.click('#exploreBtn')
         page.click('#exploreTabs >> text=Countries')
-        check(page.locator('#countryList .ideology-entry').count() == 104, 'all countries listed')
+        check(page.locator('#countryList .ideology-entry').count() == 117, 'all countries listed')
         page.click('#countryTabs >> text=Cold War')
         check(page.locator('#countryList .ideology-entry').count() == 12, 'Cold War countries')
         page.click('#countryTabs >> text=All eras')

@@ -36,7 +36,8 @@ In short: a restructured results page, a "Your values" card, 39 new ideologies, 
 ### Historical countries and images
 - "Closest Historical Countries": State-and-period profiles (at least ten per era) with their own data and matching, a card block, a results section and a profile page for each.
 - Russia (2000–2021 and 2022 onwards) and Ukraine (2000–2013, 2014–2021 and 2022 onwards) added as separate period profiles.
-- Added modern profiles for the United Kingdom, Ireland, France, Germany, Italy, Spain, Portugal, the Netherlands, Belgium, Luxembourg and Türkiye (before and from 2016). The United Kingdom is split before and after Brexit (2020), and Italy before and under Meloni (2022), 104 in total.
+- Added modern profiles for the United Kingdom, Ireland, France, Germany, Italy, Spain, Portugal, the Netherlands, Belgium, Luxembourg and Türkiye (before and from 2016). The United Kingdom is split before and after Brexit (2020), and Italy before and under Meloni (2022).
+- Added Austria, Czechia, Slovakia, Slovenia, Estonia, Latvia, Lithuania, and three periods each for Poland and Hungary, 117 profiles in total.
 - PNG images for ideologies, historical placement, philosophers and politicians, and historical countries. The card image now includes countries.
 - One Explore button on the main page, with tabs for ideologies, countries (new page), philosophers and politicians, and values.
 - Ideology, era and philosopher matching are unchanged.
