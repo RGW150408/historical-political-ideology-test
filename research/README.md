@@ -40,10 +40,10 @@ Search extracts, not full texts, were read and sources added for: Netanyahu, Eis
 
 ## Historical countries (`countries.txt`)
 
-117 profiles of a state in one period, used only for "Closest Historical Countries". Same format of value, basis, confidence and reason as above, for all 20 domains. Scores describe institutions and policy in the period, not professed ideals or the views of the population.
+129 profiles of a state in one period, used only for "Closest Historical Countries". Same format of value, basis, confidence and reason as above, for all 20 domains. Scores describe institutions and policy in the period, not professed ideals or the views of the population.
 
-- Basis: 222 entries marked D, 2,118 marked I. Confidence: 685 high, 1,099 medium, 556 low. These are the drafter's own ratings, not a review.
-- 50 profiles have a source marked "(retrieved)": a search extract was read, usually not the full text, and it does not cover every score.
+- Basis: 229 entries marked D, 2,351 marked I. Confidence: 714 high, 1,257 medium, 609 low. These are the drafter's own ratings, not a review.
+- 62 profiles have a source marked "(retrieved)": a search extract was read, usually not the full text, and it does not cover every score.
 - The other 67 rest on the drafter's knowledge and named works that were **not** consulted. All need review before publication.
 - A domain marked I, low is listed on the profile page as thinly evidenced.
 - Matching: the same root-mean-square distance as ideologies and people; each state (`polity`) appears once in the overall list; the per-era list compares within one era.

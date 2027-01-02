@@ -980,3 +980,111 @@ P: Pro-European conservatism that keeps a firm line on migration.
 U: The government has been in office only since May 2026, so every score is provisional.
 W: OSW, Magyar’s first 100 days (retrieved) https://www.osw.waw.pl/sites/default/files/OSW_Commentary_745_0.pdf; AP interview with Magyar (retrieved) https://ksat.com/news/world/2026/10/21/hungarys-magyar-vows-accountability-for-orban-era-while-holding-firm-on-migration; Konrad Adenauer Stiftung, six-month review (retrieved) https://www.kas.de/ru/laenderberichte/detail/-/content/geglueckter-neustart-in-ungarn-1
 S: EC:0.5Il Market economy with social justice language; RM:0Il Recovery of misused public assets; CU:1.5Il Moderate conservatism; AU:0Il Rebuilding checks with a large majority; NA:1.5Im National interest within the EU; FP:0Il Cooperative neighbourhood policy; TE:1.5Il Investment and diversification; SC:0Il Freer press; TO:0.5Il Promised decentralising repairs; PV:1.5Il Expert government; EV:1Il Rule of law with strict migration; PR:2.5Il Rapid legislation; MO:1Il Conservative but plural; PE:1.5Il Competitive capitalism; IC:1Il National community; EH:0.5Il Anti-corruption focus; GD:2Im Restored competition; HO:1.5Il European renewal; EN:0Il Early days; CH:-1.5Im Dismantling the previous system
+
+@finland-contemporary|Republic of Finland (since 2000)|finland|contemporary|2000|9999|Parliamentary republic
+A: A Nordic welfare republic with strong institutions that joined NATO in 2023 after long military non-alignment.
+G: Multi-party coalition government answerable to parliament, with a president who leads foreign policy with the government.
+E: A high-tax market economy with broad public services, strong unions and recent spending cuts.
+P: Consensus government, social welfare and a security policy shaped by the border with Russia.
+U: NATO membership and the cuts and immigration limits since 2023 mark real changes within the period.
+W: OSW, Finland’s new government and defence (retrieved) https://www.osw.waw.pl/en/publikacja/31615/pdf; Finnish Government, fiscal plan 2027–2030 (retrieved) https://valtioneuvosto.fi/en/-/orpo-government-uncertain-times-call-for-measures-to-build-confidence-and-boost-growth-1; Yle, Orpo government’s final budget (retrieved) https://yle.fi/a/74-20244220
+S: EC:-1.5Im Welfare state with recent cuts; RM:-1Im Public services with state holdings; CU:-2.5Im Liberal social law; AU:-2Im Rule of law and limited government; NA:-0.5Im National defence within the EU; FP:-1Im Strong defence without expansion; TE:2.5Im Technology and education; SC:-2Im Liberal private life; TO:1Im Strong municipalities and regions; PV:2.5Im Evidence-based policy; EV:3Im Rights and equality; PR:4Ih Consensus institutions; MO:-1.5Im Secular society with national churches; PE:-1Im Organised mixed capitalism; IC:0.5Im Shared welfare and individual rights; EH:-2Im Low inequality; GD:3.5Ih Very high institutional quality; HO:2Im Forward-looking; EN:-1.5Im Climate targets with forestry; CH:1Im Incremental reform
+
+@sweden-contemporary|Kingdom of Sweden (since 2000)|sweden|contemporary|2000|9999|Parliamentary constitutional monarchy
+A: A Nordic welfare monarchy with liberal social laws, which tightened immigration and crime policy and joined NATO in 2024.
+G: Parliamentary government, often minority coalitions, with a ceremonial monarch.
+E: A high-tax, competitive market economy with universal services and private providers.
+P: Social democratic foundations contested by a centre-right bloc and the Sweden Democrats.
+U: The centre-left bloc narrowly won the September 2026 election after four years of right-wing government.
+W: Al Jazeera, Sweden’s 2026 election result (retrieved) https://www.aljazeera.com/news/2026/9/17/sweden-prime-minister-to-resign-as-left-wing-bloc-seals-narrow-election-win; The Local, Kristersson resigns (retrieved) https://www.thelocal.se/20260917/kristersson-resigns-as-pm-after-swedens-centre-left-opposition-wins-election
+S: EC:-2Im Large welfare state with market features; RM:-0.5Im Private firms with public services; CU:-3.5Ih Gender equality and liberal social law; AU:-2Im Dispersed and transparent power; NA:-1.5Im Openness with recent restriction; FP:-2Im Long non-alignment before NATO; TE:3Im Innovation economy; SC:-2Im Broad personal freedom with tougher crime policy; TO:0Im Unitary state with strong municipalities; PV:2.5Im Secular rationalism; EV:3Im Rights and aid; PR:4Ih Negotiated parliamentary politics; MO:-2.5Im Very secular society; PE:0.5Im Competitive capitalism with unions; IC:-0.5Im Individual autonomy through the welfare state; EH:-3Ih Strong commitment to equality; GD:3.5Ih Very high democratic quality; HO:2Im Faith in progress; EN:-2Im Ambitious climate policy; CH:1Im Gradual reform
+
+@denmark-contemporary|Kingdom of Denmark (since 2000)|denmark|contemporary|2000|9999|Parliamentary constitutional monarchy
+A: A Nordic welfare monarchy combining flexible labour markets with strict immigration policy.
+G: Multi-party parliament, often minority government, with a ceremonial monarch and self-rule for Greenland and the Faroes.
+E: A high-tax economy with flexible hiring and firing, generous support and strong unions.
+P: Social democratic and liberal parties share a welfare consensus and a firm line on immigration.
+U: Mette Frederiksen began a third term in 2026 at the head of a centre-left coalition.
+W: Associated Press, Frederiksen’s third term (retrieved) https://abcnews.com/International/wireStory/social-democrat-frederiksen-set-start-term-denmarks-prime-133506193; RTE, Denmark’s new government (retrieved) https://www.rte.ie/news/world/2026/0602/1576271-denmark-government/
+S: EC:-0.5Im Flexible market with strong safety net; RM:0Im Private industry with public services; CU:-2Im Liberal social law; AU:-2Im Accountable limited government; NA:1Im National cohesion and immigration control; FP:0.5Im Active alliance member; TE:2.5Im Wind and digital technology; SC:-2Im Liberal private conduct; TO:-0.5Im Devolved welfare and self-rule territories; PV:2.5Im Pragmatic; EV:1.5Im Rights with strict asylum rules; PR:4Ih Negotiation and parliament; MO:-2Im Secular society with a national church; PE:0.5Im Open coordinated capitalism; IC:0Im Community cohesion and individual choice; EH:-2.5Im Low inequality; GD:3.5Ih High democratic quality; HO:1.5Im Confident reformism; EN:-2.5Im Green transition leader; CH:0.5Im Gradual reform
+
+@iceland-contemporary|Republic of Iceland (since 2000)|iceland|contemporary|2000|9999|Parliamentary republic
+A: A small Nordic republic with no standing army, strong gender equality and a fishing and tourism economy.
+G: Coalition government answerable to the Althing, with a directly elected and largely ceremonial president.
+E: A market economy with welfare services, shaped by the 2008 banking collapse.
+P: Nordic welfare, national sovereignty over fisheries and close ties to Europe without membership.
+U: Voters rejected resuming EU accession talks in August 2026.
+W: Government of Iceland, EU referendum result (retrieved) https://www.stjornarradid.is/raduneyti/utanrikisraduneytid/utanrikisradherra/stok-raeda-utanrikirradherra/icelandic-voters-reject-accession-negotiations-with-the-european-union; Al Jazeera, Iceland’s referendum (retrieved) https://aljazeera.com/news/2026/8/30/iceland-rejects-eu-membership-plan-in-referendum
+S: EC:-1Im Welfare with market economy; RM:-1Im Managed fishing rights; CU:-3.5Ih Gender equality and liberal law; AU:-2.5Im Small accessible government; NA:0.5Im Sovereignty with international ties; FP:-3.5Ih No standing army; TE:2Il Geothermal energy; SC:-2.5Im Liberal private life; TO:0Il Small unitary state; PV:2Im Pragmatic; EV:2.5Im Rights and equality; PR:3.5Im Elections and referendums; MO:-2Il Secular society with a national church; PE:0Il Mixed capitalism; IC:0Il Small-community solidarity; EH:-3Im High equality; GD:3.5Ih High democratic quality; HO:1.5Il Steady outlook; EN:-1.5Im Renewable energy alongside fishing and industry; CH:1Im Incremental reform
+
+@greece-contemporary|Hellenic Republic (since 2000)|greece|contemporary|2000|9999|Parliamentary republic
+A: A parliamentary republic that went through a severe debt crisis and has since recovered economically.
+G: A prime minister answerable to parliament, strong party government and a largely ceremonial president.
+E: A service and tourism economy reshaped by bailouts, austerity and privatisation.
+P: Alternation between centre-right, socialist and, from 2015 to 2019, left-wing governments.
+U: The period spans boom, crisis and recovery, and concerns about surveillance and press freedom are current.
+W: Human Rights Watch, World Report 2026 on Greece (retrieved) https://www.hrw.org/world-report/2026/country-chapters/greece; International IDEA Democracy Tracker, Greece (retrieved) https://idea.int/democracytracker/country/greece; Heritage Foundation, Index of Economic Freedom 2026 on Greece (retrieved) https://static.heritage.org/index/pdf/2026/2026_indexofeconomicfreedom_greece.pdf
+S: EC:-0.5Im Mixed economy after crisis reforms; RM:-0.5Im Privatisation under bailouts; CU:0.5Im Conservative heritage with marriage equality in 2024; AU:0.5Im Strong executive; NA:2Im National identity and regional disputes; FP:0Im Deterrence within alliances; TE:0.5Il Limited emphasis; SC:1Im Concerns over surveillance and media; TO:1.5Im Centralised state; PV:0.5Il No single doctrine; EV:-0.5Im Rights concerns at borders; PR:1.5Im Elections alongside mass protest; MO:1.5Im Orthodox church closely linked to state; PE:0.5Im Capitalism with clientelism concerns; IC:1.5Im Family ties central; EH:0.5Im Poverty and youth unemployment; GD:2Im Competitive elections; HO:-0.5Il Crisis memory; EN:1Il Environment under economic pressure; CH:0Im Swings with institutional continuity
+
+@cyprus-contemporary|Republic of Cyprus (since 2000)|cyprus|contemporary|2000|9999|Presidential republic
+A: A presidential republic in the EU, divided since 1974, with the north outside government control.
+G: A directly elected president heads state and government. Parliament is multi-party.
+E: A service economy with finance, shipping and tourism, reshaped by the 2013 banking crisis.
+P: Politics organised around the division of the island, with conservative and left-wing traditions.
+U: Scores describe the government-controlled area. Newcomers and the far right gained in 2026.
+W: PISM, 2026 parliamentary elections in Cyprus (retrieved) https://pism.pl/publications/parliamentary-elections-in-the-republic-of-cyprus; Friedrich Ebert Stiftung, the Cypriot elections of 2026 (retrieved) https://collections.fes.de/publikationen/download/pdf/1990667
+S: EC:1Im Market services economy; RM:0.5Im Private ownership with public utilities; CU:1Im Conservative society with gradual change; AU:0.5Im Strong presidency; NA:2Im National question central; FP:-0.5Im Defensive posture; TE:0Il Limited emphasis; SC:0.5Im Some media and conduct limits; TO:2Im Centralised government; PV:0Il No clear doctrine; EV:0Im Rights with migration disputes; PR:2.5Im Elections and negotiation; MO:1.5Im Orthodox church influence; PE:1.5Im Capitalism with finance; IC:1.5Im Family and community; EH:1Im Notable gaps; GD:2.5Im Competitive elections; HO:-0.5Il Unresolved past; EN:0.5Il Development pressure; CH:0.5Im Stability
+
+@malta-contemporary|Republic of Malta (since 2000)|malta|contemporary|2000|9999|Parliamentary republic
+A: A small EU republic with constitutional neutrality, a two-party system and fast economic growth.
+G: Prime ministerial government from a single-chamber parliament, dominated by Labour and Nationalists.
+E: A service economy of tourism, finance and online gaming with low unemployment.
+P: Social change under Labour since 2013 within a strongly Catholic heritage.
+U: Corruption concerns and the 2017 murder of Daphne Caruana Galizia shaped the period.
+W: FEPS, Labour’s fourth victory in 2026 (retrieved) https://feps-europe.eu/the-2026-general-election-in-malta-labours-fourth-consecutive-victory/; University of Malta, the 2026 election (retrieved) https://www.um.edu.mt/library/oar/bitstream/123456789/147951/1/Malta.pdf
+S: EC:0.5Im Welfare with business incentives; RM:0Im Private services economy; CU:-0.5Im Divorce and equality reforms alongside strict abortion law; AU:1Im Concentrated prime ministerial power; NA:0.5Im National interest within the EU; FP:-3Ih Neutrality; TE:0.5Il Digital services; SC:-0.5Im Liberalising with abortion limits; TO:2.5Im Highly centralised; PV:0Il Pragmatic; EV:0Im Rights with migration and rule of law concerns; PR:2.5Im Two-party elections; MO:2Im Catholicism as state religion; PE:1.5Im Business-friendly capitalism; IC:1.5Im Family and community; EH:0Im Moderate inequality; GD:2Im Competitive but patronage concerns; HO:1.5Il Growth optimism; EN:2Im Heavy development pressure; CH:0.5Il Continuity with social reform
+
+@andorra-contemporary|Principality of Andorra (since 2000)|andorra|contemporary|2000|9999|Parliamentary co-principality
+A: A small mountain democracy with two co-princes, the French president and the Bishop of Urgell.
+G: A head of government answerable to the General Council. The co-princes have mainly ceremonial roles.
+E: A low-tax economy of tourism, retail and banking that introduced broader taxes during the period.
+P: Centre-right and centrist politics, close to France and Spain without EU membership.
+U: Abortion remains banned, linked to the constitutional position of the bishop as co-prince.
+W: Freedom House, Andorra 2024 (retrieved) https://freedomhouse.org/country/andorra/freedom-world/2024; Freedom House, Andorra 2021 (retrieved) https://freedomhouse.org/country/andorra/freedom-world/2021
+S: EC:3Im Low taxes and open commerce; RM:2Im Private enterprise; CU:1.5Im Conservative law on abortion; AU:-1.5Im Small limited government; NA:0Il Small state with close neighbours; FP:-3.5Ih No army; TE:0Il Limited emphasis; SC:0Im Mostly free with abortion ban; TO:1Il Parishes hold weight; PV:0Il Pragmatic; EV:1Im Rights generally protected; PR:3Im Institutional politics; MO:2Im Bishop as co-head of state; PE:2.5Il Commerce and banking; IC:1Il Small community; EH:1Il Non-citizens limited politically; GD:2.5Im Democracy with unelected co-princes; HO:0.5Il Steady; EN:0Il Development and conservation; CH:2Im Continuity
+
+@liechtenstein-contemporary|Principality of Liechtenstein (since 2000)|liechtenstein|contemporary|2000|9999|Constitutional monarchy with a powerful prince
+A: A very small, wealthy principality where the prince keeps unusually strong powers.
+G: Parliament and government alongside a prince who can veto laws and dismiss the government, as confirmed in 2003.
+E: A low-tax economy of finance and high-value manufacturing.
+P: Conservative consensus, local autonomy and direct democracy under monarchy.
+U: Social law has liberalised, including same-sex marriage from 2025.
+W: Freedom House, Liechtenstein 2026 (retrieved) https://www.ecoi.net/en/document/2138124.html; Freedom House, Liechtenstein 2024 (retrieved) https://freedomhouse.org/country/liechtenstein/freedom-world/2024
+S: EC:4Im Very low taxes and open finance; RM:3Im Private ownership; CU:1.5Im Conservative society that is liberalising; AU:2Im Strong princely prerogative; NA:0.5Il Small state identity; FP:-4Ih No army; TE:2Il Precision industry; SC:-0.5Im Generally free private life; TO:-3Ih Municipalities with a right to secede; PV:0Il No doctrine; EV:1Im Rights generally protected; PR:2.5Im Referendums and institutions; MO:1.5Im Catholic state church; PE:3Im Finance capitalism; IC:-0.5Il Community with self-reliance; EH:2.5Im Hereditary privilege; GD:0.5Im Direct democracy limited by the prince; HO:0Il Continuity; EN:0Il Alpine protection and industry; CH:2.5Im Preserving the monarchy
+
+@monaco-contemporary|Principality of Monaco (since 2000)|monaco|contemporary|2000|9999|Constitutional monarchy led by the prince
+A: A wealthy city state where the prince governs with an elected council of limited power.
+G: The prince appoints a government answerable only to him and shares lawmaking with the National Council.
+E: A low-tax economy of finance, property, tourism and gambling with no personal income tax for most residents.
+P: Monarchical continuity, Catholic heritage and international openness.
+U: Only a minority of residents are citizens.
+W: Freedom House, Monaco 2024 (retrieved) https://freedomhouse.org/country/monaco/freedom-world/2024; Freedom House, Monaco 2018 (retrieved) https://freedomhouse.org/country/monaco/freedom-world/2018
+S: EC:4Im No general income tax and open finance; RM:1.5Im Private wealth with princely and state holdings; CU:1.5Im Catholic heritage with gradual change; AU:3.5Ih Power centred on the prince; NA:1Il Nationals given priority; FP:-3.5Ih No offensive forces; TE:1.5Il Modern services; SC:2Im Heavy policing and surveillance; TO:2.5Im Single city government; PV:0Il No doctrine; EV:0.5Il Rights generally respected for residents; PR:1Im Rule through the prince and council; MO:2Im Catholic state religion; PE:3Im Wealth-centred capitalism; IC:-0.5Il Private prosperity; EH:4Ih Sharp privileges of wealth and nationality; GD:-2Ih Government not answerable to voters; HO:0Il Continuity; EN:-0.5Il Marine protection with dense building; CH:3Im Preserving the order
+
+@san-marino-contemporary|Republic of San Marino (since 2000)|san-marino|contemporary|2000|9999|Parliamentary republic
+A: One of the oldest republics, a very small democracy surrounded by Italy.
+G: A parliament of sixty, a cabinet and two Captains Regent serving six-month terms as joint heads of state.
+E: A small economy of services, manufacturing and finance, closely tied to Italy.
+P: Republican tradition with coalition politics and Catholic heritage.
+U: Banking and corruption scandals and later reforms fall within the period.
+W: Freedom House, San Marino 2024 (retrieved) https://freedomhouse.org/country/san-marino/freedom-world/2024; Freedom House, San Marino 2018 (retrieved) https://freedomhouse.org/country/san-marino/freedom-world/2018
+S: EC:1.5Im Low taxes with public services; RM:0Il Mixed small economy; CU:0Im Civil unions and abortion legalised late; AU:-2.5Im Shared and rotating leadership; NA:1.5Il Strong small-state identity; FP:-4Ih Peaceful and unarmed in practice; TE:0Il Limited emphasis; SC:-0.5Im Defamation law limits; TO:-0.5Il Compact state with local castles; PV:0Il No doctrine; EV:1Im Rights generally protected; PR:3.5Im Councils, elections and referendums; MO:0.5Il Catholic heritage; PE:1.5Il Small mixed capitalism; IC:2Il Community tradition; EH:-0.5Il Long naturalisation rules; GD:3Im Stable democracy; HO:0Il Continuity; EN:0Il Limited evidence; CH:1.5Im Tradition
+
+@vatican-contemporary|Vatican City State (since 2000)|vatican|contemporary|2000|9999|Elective absolute monarchy
+A: The seat of the Catholic Church, governed by a pope elected for life, with official teaching on peace, dignity and social justice.
+G: The pope holds supreme legislative, executive and judicial authority, and is elected by cardinals.
+E: No ordinary market economy. Income comes from donations, museums, investments and property.
+P: Catholic doctrine, with social teaching critical of both unrestrained markets and materialist socialism.
+U: Scores combine how the state is run with the Holy See’s official teaching, which differ sharply on some points. Three popes fall in the period.
+W: Pope Leo XIV, Magnifica Humanitas (retrieved) https://www.vatican.va/content/leo-xiv/en/encyclicals.index.html; US Conference of Catholic Bishops, Pope Leo’s vision for peace (retrieved) https://www.usccb.org/news/2026/postwar-order-frays-pope-leo-articulates-vision-peace-through-human-dignity; Times of Israel, the encyclical and just war (retrieved) https://www.timesofisrael.com/pope-criticizes-trump-administration-over-outdated-idea-of-a-just-war/amp/
+S: EC:-1.5Im Social teaching favouring workers and the poor; RM:-1Il Church ownership with stewardship teaching; CU:4.5Dh Traditional teaching on family and sexuality; AU:4Ih Supreme authority in one office; NA:-4Ih Universal church above nations; FP:-4.5Dh Consistent advocacy of peace and disarmament; TE:-1Im Caution about artificial intelligence; SC:3Im Moral discipline within the church; TO:3.5Ih Highly centralised authority; PV:1Im Faith and reason together; EV:3Dh Human dignity as the standard; PR:2Im Diplomacy and teaching; MO:5Dh Religion is the foundation; PE:-1.5Im Critique of both markets and materialist socialism; IC:3Dm Common good and community; EH:1.5Im Hierarchical church with equal human dignity; GD:-4.5Dh No popular election of rulers; HO:0Il Providential view of history; EN:-2.5Dm Care for creation; CH:3Ih Guarding tradition
