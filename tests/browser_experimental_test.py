@@ -63,7 +63,7 @@ with sync_playwright() as p:
             data['ids'], data['answers'] = map(list, zip(*pairs))
         data = {**data, 'method': '0.5.1'}; results(a, OLD, data); results(b, NEW, data)
         x, y = fingerprint(a), fingerprint(b)
-        RESCORED = ('Zelensky', 'Putin', 'Hirohito', 'Locke', 'Kant', 'Diderot', 'Paine', 'Frederick', 'Catherine', 'Adam Smith', 'Fourier', 'Burke', 'Wollstonecraft', 'Wilberforce', 'Hamilton', 'Napoleon', 'Bol', 'Mazzini', 'Lincoln', 'Mill', 'Wilson', 'Keynes', 'Atat', 'Trotsky', 'Reagan', 'Deng')
+        RESCORED = ('Zelensky', 'Putin', 'Hirohito', 'Locke', 'Kant', 'Diderot', 'Paine', 'Frederick', 'Catherine', 'Adam Smith', 'Fourier', 'Burke', 'Wollstonecraft', 'Wilberforce', 'Hamilton', 'Napoleon', 'Bol', 'Mazzini', 'Lincoln', 'Mill', 'Wilson', 'Keynes', 'Atat', 'Trotsky', 'Reagan', 'Deng', 'Castro', 'Ho Chi', 'Xi Jinping', 'Trump', 'Modi')
         # People reviewed against new sources were deliberately rescored, so lists that include them may differ.
         for i in (0, 3, 4):  # valuesCard, periodResults, peopleMatches
             if any(n in x[i] + y[i] for n in RESCORED):
