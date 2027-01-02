@@ -1,4 +1,4 @@
-/* Experimental results features: share and save, a scores chart, a motto,
+/* Results features: share and save, a scores chart, a motto,
    furthest matches, friend comparison and your scores on profiles. All of it
    reads the 20 domain scores; none of it changes scoring or matching. */
 import { DOMAINS, DOMAIN_SCALE_LABELS, formatScore, scaleLabel } from '../data/domains.js';

@@ -1,7 +1,7 @@
 /* The changelog shown on the website, newest first. Add an entry for every
    version; scripts/validate.js checks it against CHANGELOG.md. */
 export const CHANGELOG = [
-  { version: 'v0.5.2', status: '1 January 2027 · Public release, still in development, so changes can occur', sections: {
+  { version: 'v0.5.2', status: '2 January 2027 · Public release, still in development, so changes can occur', sections: {
     'In development': ['This version is public but is still being developed. Questions, features and results may change.'],
     'Questions': ['25 questions reworded to be clearer and more neutral. Scoring directions and calculations are unchanged.', 'Explanations for 54 more questions.', 'Questions now appear in a mixed order and in bold.'],
     'Ideologies': ['Socialism of the 21st Century, Spartacism, Impossibilism, Italian Left Communism, the Johnson-Forest Tendency Cliffite State Capitalism, Mao-Spontex, Operaismo, Cybernetic Socialism, Smenovekhovstvo, Russian Cosmism, Landian Accelerationism, Neo-Cameralism, Extropianism, Anarcho-Distributism, Personarchy, Post-Civilisation, Communist Futurism, Apollonism and America First (Nick Fuentes) added, making 239 that can be matched. Three fictional doctrines from Nineteen Eighty-Four can be browsed and compared only.', 'More sources for Fiumanism, and fuller uncertainty notes for both.', 'Sources and uncertainty notes added for all 180 ideologies that had none. Four scores changed: Mutualism (Economics), De Leonism (Praxis), Luxemburgism (Governance and Democracy) and Eurocommunism (Praxis).'],

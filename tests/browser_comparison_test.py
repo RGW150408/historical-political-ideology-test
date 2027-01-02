@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Checks for the experimental build, and that results match the original.
-Run: python3 tests/browser_experimental_test.py <path-to-original-project> [screenshot-dir]"""
+"""Checks for the new features, and that results match the original.
+Run: python3 tests/browser_comparison_test.py <path-to-original-project> [screenshot-dir]"""
 import functools, http.server, json, random, sys, threading
 from pathlib import Path
 import pathlib
@@ -82,7 +82,7 @@ with sync_playwright() as p:
 
         # 2. Answers and the question screen.
         page.goto(NEW)
-        check(page.title().startswith('[Experimental]') and visible(page, '.dev-banner'), 'marked experimental')
+        check(page.title() == 'EpochAxis' and page.locator('.dev-banner').count() == 0, 'no experimental labels')
         page.click('#methodBtn'); check(page.evaluate('document.getElementById("method").open'), 'how it works opens')
         shot('method'); page.click('#closeMethodBtn')
         check(not page.evaluate('document.getElementById("method").open'), 'how it works closes')

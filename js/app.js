@@ -117,7 +117,7 @@ on('compareSelectors', 'click', e => {
   if (button) removeCompare(Number(button.dataset.remove));
 });
 
-/* Share, save and friend comparison (experimental). */
+/* Share, save and friend comparison. */
 const say = text => { document.getElementById('actionStatus').textContent = text; };
 on('shareBtn', 'click', async () => {
   const link = shareLink();

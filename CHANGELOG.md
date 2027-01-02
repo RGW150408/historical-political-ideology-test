@@ -1,6 +1,6 @@
 # Changelog
 
-## v0.5.2 (1 January 2027)
+## v0.5.2 (2 January 2027)
 
 Public release, still in development, so changes can occur.
 
