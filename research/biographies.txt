@@ -542,11 +542,11 @@ S: Authority, control, nation and technology score very high, with state directi
 
 @vladimir-putin
 B: Born in Leningrad in 1952, a former KGB officer.
-I: A strong state, national sovereignty, spheres of influence and conservative values.
+I: A strong central state, national sovereignty, a multipolar world and conservative values.
 W: The 1999 Millennium essay; the 2007 Munich speech.
-P: President or prime minister since 1999, he restored state control, curtailed opposition and independent media, and launched war against Ukraine in 2014 and at full scale in 2022.
-D: Early talk of cooperation with the West and market reform gave way to confrontation and traditionalism.
-S: Authority, nation, assertiveness and tradition score high.
+P: President or prime minister since 1999, he introduced a flat income tax and market laws early on, then expanded state control, centralised power over the regions and media, and used force in Georgia in 2008, Ukraine from 2014 and Syria from 2015. He launched the full-scale invasion of Ukraine in 2022.
+D: Early market reform and cooperation with the West gave way to state capitalism, conservatism and confrontation.
+S: Scores describe his record from 2000 to February 2022. Authority, central control and tradition score high.
 
 @donald-trump
 B: Born in New York in 1946, a property developer and television personality.

@@ -63,9 +63,9 @@ with sync_playwright() as p:
             data['ids'], data['answers'] = map(list, zip(*pairs))
         data = {**data, 'method': '0.5.1'}; results(a, OLD, data); results(b, NEW, data)
         x, y = fingerprint(a), fingerprint(b)
-        # Zelenskyy was deliberately rescored on his pre-war record, so lists of people that include him may differ.
+        # Zelenskyy and Putin were deliberately rescored on their pre-war records, so lists that include them may differ.
         for i in (3, 4):  # periodResults, peopleMatches
-            if 'Zelensky' in x[i] + y[i]:
+            if 'Zelensky' in x[i] + y[i] or 'Putin' in x[i] + y[i]:
                 x[i] = y[i] = ''
         check(x == y, f'results differ for seed {seed}')
     a.close(); b.close()
