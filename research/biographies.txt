@@ -1443,3 +1443,107 @@ W: The Philosophy of Action (1843); Rome and Jerusalem (1862).
 P: He influenced early German socialism and was later claimed as a forerunner of Labour Zionism.
 D: Marx and Engels attacked his moral style of socialism, and he used the race thinking of his time.
 S: Ethical socialism and nationality drive the scores.
+
+@gabriele-dannunzio
+B: Born in Pescara in 1863, a celebrated poet, novelist and war hero.
+I: National greatness, action, beauty and a people of warriors and producers.
+W: The Charter of Carnaro (1920).
+P: He campaigned for war in 1915 and ruled Fiume from 1919 to 1920.
+D: His views were equivocal, and he is linked both to fascist style and to its opponents.
+S: Nationalism and direct action drive the scores.
+
+@f-t-marinetti
+B: Born in Alexandria in 1876, an Italian writer educated in Egypt and France.
+I: Speed, technology, violence, war and the destruction of the past.
+W: The Founding and Manifesto of Futurism (1909); Futurism and Fascism (1924).
+P: He founded a Futurist political party in 1918 and joined forces with Mussolini.
+D: He was uneasy with the conservative turn of Fascism.
+S: Militant modernism drives the scores.
+
+@aldo-leopold
+B: Born in Burlington, Iowa, in 1887, a forester and professor of wildlife management.
+I: The land ethic, ecological conscience and wilderness.
+W: Game Management (1933); A Sand County Almanac (1949).
+P: He served in the United States Forest Service and helped lead the wilderness movement.
+D: His best-known book appeared after his death.
+S: Environmental philosophy drives the scores, and several political domains rest on inference.
+
+@henri-bergson
+B: Born in Paris in 1859, professor at the Collège de France.
+I: Duration, intuition, creativity and the open society.
+W: Time and Free Will (1889); Creative Evolution (1907); The Two Sources of Morality and Religion (1932).
+P: He undertook diplomatic missions during the First World War and chaired a League of Nations body on intellectual cooperation.
+D: Critics called his philosophy anti-intellectual.
+S: Intuition and open morality drive the scores. Several political domains rest on inference.
+
+@ferdinand-tonnies
+B: Born in Schleswig in 1855, professor at Kiel and president of the German Sociological Society.
+I: Community and society, essential and arbitrary will, and cooperation.
+W: Gemeinschaft und Gesellschaft (1887).
+P: He commented on political questions and was removed from his post by the Nazi government.
+D: His contrast has been read both as nostalgia and as analysis.
+S: Community and cooperative socialism drive the scores.
+
+@c-l-r-james
+B: Born in Tunapuna in 1901, he lived in Britain and the United States.
+I: Workers’ self-activity, direct democracy, anticolonialism and Pan-Africanism.
+W: World Revolution (1937); The Black Jacobins; Beyond a Boundary (1963).
+P: He helped found the Fourth International and co-led the Johnson-Forest Tendency.
+D: He broke with Trotskyism over the nature of the Soviet Union.
+S: Revolutionary self-government drives the scores.
+
+@amadeo-bordiga
+B: Born near Naples in 1889, trained as an engineer.
+I: An unchanging communist programme, internationalism, abstention and anti-reformism.
+W: Writings of the Italian communist left; The Fundamentals of Revolutionary Communism (1957).
+P: He led the Communist Party of Italy from 1921 and was expelled in 1930.
+D: Lenin criticised his refusal to take part in parliament.
+S: Anti-market, party-centred communism drives the scores.
+
+@enver-hoxha
+B: Born in Gjirokastër in 1908, he led the Communist Party from 1941.
+I: Anti-revisionist Marxism-Leninism, autarky, atheism and national independence.
+W: Speeches and political memoirs.
+P: He ruled from 1944 until his death and broke with both the Soviet Union and China.
+D: His record includes severe human rights abuses.
+S: Closed, centralised communism drives the scores.
+
+@michel-aflaq
+B: Born in Damascus in 1910, a Christian teacher who studied in Paris.
+I: Arab unity, freedom from foreign rule and socialism.
+W: On the Way of Resurrection.
+P: He co-founded the Ba’ath Party and later lived under the protection of its Iraqi wing.
+D: Ba’athist governments departed widely from his ideals, and he remained their symbol.
+S: Pan-Arab nationalism drives the scores.
+
+@walter-lippmann
+B: Born in New York in 1889, a founding editor of The New Republic.
+I: Public opinion, stereotypes, expertise and a liberal order under law.
+W: Public Opinion (1922); The Good Society (1937).
+P: He advised presidents and wrote columns for decades.
+D: He moved from early socialism to a more conservative liberalism.
+S: Elite-guided liberalism drives the scores.
+
+@viscount-bolingbroke
+B: Born in 1678, a Tory minister under Queen Anne.
+I: Balanced constitution, opposition to corruption, patriotism and a king above party.
+W: A Dissertation upon Parties; The Idea of a Patriot King (written 1738).
+P: He fled to France in 1715, returned and led the intellectual opposition to Walpole.
+D: Scholars dispute whether he opposed parties as such.
+S: Constitutional Toryism drives the scores.
+
+@lord-byron
+B: Born in London in 1788, a poet who sat in the House of Lords.
+I: Liberty, national independence and defence of the oppressed.
+W: His maiden speech on the Frame Work Bill (1812); his poetry.
+P: He joined Italian secret societies and died at Missolonghi while supporting Greek independence.
+D: He was proud of his rank and wary of the mob.
+S: Anti-repression liberalism drives the scores.
+
+@dorothy-day
+B: Born in Brooklyn in 1897, a radical journalist who became a Catholic.
+I: Voluntary poverty, hospitality, personalism, distributism and pacifism.
+W: The Catholic Worker newspaper; The Long Loneliness (1952).
+P: She co-founded the movement with Peter Maurin in 1933 and was arrested for civil disobedience.
+D: Her pacifism in the Second World War was unpopular.
+S: Pacifism, faith and anti-statism drive the scores.

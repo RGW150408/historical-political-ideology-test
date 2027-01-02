@@ -81,6 +81,10 @@ export const EMPIRES_NOTES = {
     "labour-zionism": "Socialist Zionist parties formed in the early twentieth century and settlers founded the first kibbutz."
   },
   people: {
+    "gabriele-dannunzio": "He sat in parliament and turned to political oratory in this period.",
+    "f-t-marinetti": "He launched Futurism with its 1909 manifesto.",
+    "henri-bergson": "His major early works and rise to fame belong to this period.",
+    "ferdinand-tonnies": "Community and Society appeared in 1887.",
     "john-ruskin": "His later social writing, including the letters to workmen, falls in this period.",
     "william-morris": "His socialist activism and News from Nowhere belong to the 1880s and 1890s.",
     "louis-auguste-blanqui": "He resumed agitation after 1871 and was active until his death in 1881.",
