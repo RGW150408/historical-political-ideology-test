@@ -738,3 +738,110 @@ U: Treaty of Waitangi questions remain politically contested.
 W: Te Ara, the Encyclopedia of New Zealand; Freedom House, Freedom in the World 2026
 S: EC:1.5Ih Open market with welfare; RM:1Il Market allocation with resource law; CU:-2.5Im Liberal social reform; AU:-2.5Ih Parliamentary accountability; NA:0Il Civic bicultural; FP:-2.5Im Restraint, nuclear-free; TE:2.5Il Moderate; SC:-2Im Liberties; TO:2Il Unitary; PV:3Il Evidence-based; EV:3Dm Rights and welfare; PR:4.5Ih Parliament; MO:-2.5Im Secular; PE:2Ih Capitalist; IC:-0.5Il Individual and community; EH:-2.5Im Broadly egalitarian; GD:5Ih Full democracy; HO:2Il Gradual; EN:-1Im Conservation; CH:-0.5Il Incremental
 
+@britain-contemporary|United Kingdom (since 2000)|britain|contemporary|2000|9999|Parliamentary constitutional monarchy
+A: A parliamentary monarchy with a market economy and a large public health service, which left the European Union in 2020.
+G: A sovereign Parliament, strong cabinet government and devolved bodies in Scotland, Wales and Northern Ireland.
+E: A services-led market economy with public health care, privatised utilities and high regional inequality.
+P: Liberal democracy contested between conservative and social democratic governments.
+U: The period spans New Labour, Conservative and later Labour governments, and Brexit.
+W: Freedom House, United Kingdom 2025 (retrieved) https://freedomhouse.org/country/united-kingdom/freedom-world/2025; International IDEA Democracy Tracker, United Kingdom (retrieved) https://www.idea.int/democracytracker/country-profile/GB
+S: EC:1Im Market economy with large public services; RM:0.5Im Regulated private ownership; CU:-1Im Liberalised social law; AU:0Im Parliamentary limits with wide executive power; NA:0.5Im Sovereignty reasserted through Brexit; FP:1Im Military interventions and alliances; TE:2Il Science and finance; SC:-0.5Im Free speech with protest and surveillance laws; TO:0Im Unitary state with devolution; PV:1.5Im Pragmatic empiricism; EV:2Im Rights protection with disputes over migration; PR:4Ih Change through elections and Parliament; MO:-1Im Largely secular public life; PE:2Im Liberal capitalism; IC:-1Im Individual rights emphasised; EH:0.5Im Class and regional gaps persist; GD:2.5Ih Competitive elections; HO:1.5Il Gradual improvement; EN:0Im Climate targets alongside growth; CH:1Im Incremental reform with one large break
+
+@ireland-contemporary|Ireland (since 2000)|ireland|contemporary|2000|9999|Parliamentary republic
+A: A neutral parliamentary republic with an open economy and rapid social liberalisation.
+G: A parliament and largely ceremonial president, with coalition government and constitutional change by referendum.
+E: A very open economy with low corporation tax and heavy reliance on foreign multinationals.
+P: Centrist and pro-European, with military neutrality.
+U: The 2008 banking crisis and later recovery changed economic policy within the period.
+W: Freedom House, Ireland 2026 (retrieved) https://freedomhouse.org/country/ireland/freedom-world/2026; Council of the EU, country report on Ireland (retrieved) https://data.consilium.europa.eu/doc/document/ST-10123-2026-ADD-1/en/pdf; International IDEA, Ireland (retrieved) https://www.idea.int/democracytracker/country/ireland
+S: EC:2Im Low business taxes with a welfare state; RM:1.5Im Open to foreign capital; CU:-2Im Marriage equality and abortion reform by referendum; AU:-2Im Dispersed power and strong rights; NA:-2Im Pooled sovereignty in the EU; FP:-3Ih Military neutrality and peacekeeping; TE:2Il Technology multinationals; SC:-2Im Liberalised speech and private life; TO:1Im Fairly centralised local government; PV:1Im Deliberative and pragmatic; EV:3Im Rights and overseas aid; PR:3.5Ih Elections and referendums; MO:-1Im Secularisation of public life; PE:2Im Pro-market capitalism; IC:0.5Il Community ties with individual rights; EH:0.5Il Moderate inequality after transfers; GD:3.5Ih Referendums and proportional voting; HO:2Im Forward-looking; EN:0Il Farming and growth limit climate action; CH:0Im Social change within stable institutions
+
+@france-contemporary|France (since 2000)|france|contemporary|2000|9999|Semi-presidential republic
+A: A secular unitary republic with a strong presidency, a large welfare state and an active foreign policy.
+G: A directly elected president and a government answerable to the National Assembly, recently without a stable majority.
+E: A mixed economy with high public spending, strong social insurance and state stakes in strategic firms.
+P: Republicanism, secularism and European integration, increasingly contested from right and left.
+U: Governments of the centre-right, centre-left and centre are averaged here.
+W: Freedom House, France 2025 (retrieved) https://www.ecoi.net/en/document/2129044.html; Human Rights Watch, World Report 2026 on France (retrieved) https://www.ecoi.net/en/document/2136213.html; Heritage Foundation, Index of Economic Freedom 2026 on France (retrieved) https://static.heritage.org/index/pdf/2026/2026_indexofeconomicfreedom_france.pdf
+S: EC:-1Im High spending and social insurance; RM:-1Im State stakes in strategic industry; CU:-1Im Liberal social law with secular limits on dress; AU:1.5Im Strong executive presidency; NA:0.5Im Republican identity within the EU; FP:1Im Nuclear power and overseas operations; TE:2.5Im Nuclear and high technology; SC:1Im Emergency powers and secularism rules; TO:2.5Ih Unitary state with limited regional power; PV:2.5Dm Republican universalism; EV:1.5Im Rights with concerns over policing; PR:3Im Institutions alongside frequent protest; MO:-2.5Ih Strict secularism; PE:0.5Im Regulated capitalism; IC:0Im Civic solidarity with individual liberty; EH:-0.5Im Redistribution reduces gaps; GD:2Ih Competitive elections with concentrated executive power; HO:1Im Republican idea of progress; EN:1Im Nuclear energy and climate policy; CH:0Im Reform often contested
+
+@germany-contemporary|Federal Republic of Germany (since 2000)|germany|contemporary|2000|9999|Federal parliamentary republic
+A: A federal parliamentary democracy with a social market economy, deeply tied to the EU and NATO.
+G: Coalition government, a chancellor answerable to the Bundestag, powerful states and a strong Constitutional Court.
+E: An export-led social market economy with co-determination, welfare insurance and fiscal caution.
+P: Constitutional democracy defended against its opponents, with European integration.
+U: Defence and energy policy changed sharply after 2022.
+W: Freedom House, Germany 2025 (retrieved) https://www.ecoi.net/en/document/2129053.html; Human Rights Watch, World Report 2026 on Germany (retrieved) https://www.ecoi.net/en/document/2136215.html; Heritage Foundation, Index of Economic Freedom 2026 on Germany (retrieved) https://static.heritage.org/index/pdf/2026/2026_indexofeconomicfreedom_germany.pdf
+S: EC:0.5Im Social market economy; RM:0Im Private industry with public services; CU:-1Im Liberalising family and citizenship law; AU:-1Im Strong constitutional checks; NA:-2Im Integration in European institutions; FP:-1.5Im Restraint with recent rearmament; TE:1.5Im Industrial engineering with digital caution; SC:0Im Free expression with bans on extremism; TO:-3.5Ih Powerful federal states; PV:2.5Im Constitutional reasoning; EV:2.5Im Human dignity as founding principle; PR:4Ih Courts and parliamentary coalitions; MO:-0.5Im Churches recognised in a plural state; PE:1.5Im Coordinated capitalism; IC:1Im Social partnership; EH:-0.5Im Strong welfare with wealth gaps; GD:3Ih Proportional representation; HO:1.5Im Learning from history; EN:-2Im Energy transition and nuclear phase-out; CH:2Im Cautious continuity
+
+@italy-contemporary|Italian Republic (since 2000)|italy|contemporary|2000|9999|Parliamentary republic
+A: A parliamentary republic with frequent changes of government, led since 2022 by a right-wing coalition under Giorgia Meloni.
+G: Parliamentary government with regional autonomy, shifting coalitions and changing electoral laws.
+E: A mixed industrial economy of many small firms with high public debt and a north-south divide.
+P: Alternation between centre-right, technocratic, centre-left and national conservative governments.
+U: One profile averages very different governments, with the latest weighing somewhat more.
+W: Freedom House, Italy 2026 (retrieved) https://freedomhouse.org/country/italy/freedom-world/2026; Human Rights Watch, World Report 2026 on Italy (retrieved) https://www.ecoi.net/en/document/2136226.html; Media Pluralism Monitor 2026, Italy (retrieved) https://cmpf.eui.eu/country/italy/
+S: EC:0.5Im Mixed economy with high spending and debt; RM:0Im State holdings beside small firms; CU:1.5Im Conservative family policy in recent years; AU:0.5Im Recurring moves for a stronger executive; NA:1.5Im National interest emphasised within the EU; FP:-0.5Im Alliance membership with limited use of force; TE:0Il Uneven innovation; SC:1Im Tougher rules on protest and migration; TO:-0.5Im Regions with real autonomy; PV:0Il No single doctrine; EV:0Im Rights alongside restrictive migration policy; PR:3Im Elections and coalition bargaining; MO:1Im Catholic influence remains; PE:1Im Capitalism with family firms; IC:1Im Family and locality important; EH:1Im Regional and generational gaps; GD:2Ih Competitive elections; HO:0Il Mixed outlook; EN:0Im Climate policy contested; CH:1Im Reforms often stall
+
+@spain-contemporary|Kingdom of Spain (since 2000)|spain|contemporary|2000|9999|Parliamentary constitutional monarchy
+A: A highly decentralised parliamentary monarchy with liberal social laws and persistent territorial disputes.
+G: A parliament and government under a constitutional monarch, with strong autonomous communities.
+E: A mixed market economy with a large tourism sector, public health care and high youth unemployment.
+P: Alternation between conservative and socialist governments, with regional nationalisms.
+U: The 2017 Catalan crisis and coalition politics changed the picture within the period.
+W: Freedom House, Spain 2025 (retrieved) https://www.ecoi.net/en/document/2129114.html; Amnesty International, Spain 2025 (retrieved) https://www.ecoi.net/en/document/2139318.html
+S: EC:-0.5Im Mixed economy with expanding protections; RM:0Im Regulated private ownership; CU:-2.5Im Same-sex marriage and gender laws; AU:-1Im Democratic checks after dictatorship; NA:-1.5Im European identity with regional nations; FP:-2Im Mostly peaceful external posture; TE:1Il Renewables and infrastructure; SC:-1Im Liberal private life with some protest limits; TO:-3Ih Strong autonomous communities; PV:1Im Pragmatic constitutionalism; EV:2Im Rights expansion; PR:3Ih Parliament and courts alongside mass movements; MO:-1.5Im Secular state with Catholic heritage; PE:1Im Capitalism with social policy; IC:0Il Regional solidarity and individual rights; EH:-0.5Im Unemployment and inequality; GD:3Ih Competitive elections and transfers of power; HO:1.5Im Modernising outlook; EN:-0.5Im Large renewable build-out; CH:0Im Reform within the 1978 constitution
+
+@portugal-contemporary|Portuguese Republic (since 2000)|portugal|contemporary|2000|9999|Semi-presidential republic
+A: A stable democracy with liberal social and drug policy and a mixed European economy.
+G: A government answerable to parliament and a directly elected president with limited powers.
+E: A mixed economy reshaped by the 2011 bailout, with tourism, public services and relatively low wages.
+P: Pro-European alternation between socialists and centre-right social democrats.
+U: The far-right Chega party has grown quickly in recent elections.
+W: Freedom House, Portugal 2025 (retrieved) https://www.ecoi.net/en/document/2129098.html; International IDEA Democracy Tracker, Portugal (retrieved) https://idea.int/democracytracker/country/portugal
+S: EC:-0.5Im Welfare state within a market economy; RM:-0.5Im Privatisation after the bailout; CU:-2Im Marriage equality and abortion reform; AU:-1.5Im Dispersed power and civil liberties; NA:-1.5Im European and Atlantic ties; FP:-2.5Im Peaceful outlook and peacekeeping; TE:1Il Digital public services; SC:-2.5Ih Decriminalised personal drug use; TO:1.5Im Centralised mainland with autonomous islands; PV:1Il Pragmatic; EV:2.5Im Humane drug and rights policy; PR:3Im Constitutional and electoral politics; MO:-0.5Il Catholic heritage in a secular state; PE:1Im European capitalism; IC:1Im Family and social solidarity; EH:0.5Im Low wages and inequality; GD:3Ih Competitive elections; HO:1Il Gradual modernisation; EN:-1Im Renewable energy; CH:0.5Im Stable incremental change
+
+@netherlands-contemporary|Kingdom of the Netherlands (since 2000)|netherlands|contemporary|2000|9999|Parliamentary constitutional monarchy
+A: A trading democracy known for coalition politics and permissive social policy, with sharp disputes over immigration.
+G: A highly proportional parliament, coalition cabinets and a largely ceremonial monarch.
+E: An open market economy with flexible labour, regulated private health insurance and high productivity.
+P: Consensus government among liberal, Christian democratic, social democratic and populist parties.
+U: Politics has moved towards restriction on immigration, with frequent cabinet collapses.
+W: Freedom House, Netherlands 2026 (retrieved) https://freedomhouse.org/country/netherlands/freedom-world/2026; International IDEA Democracy Tracker, Netherlands (retrieved) https://www.idea.int/democracytracker/country/netherlands
+S: EC:2Im Market liberalism with welfare; RM:1.5Im Private provision with regulation; CU:-2.5Im Early marriage equality and legal euthanasia; AU:-1.5Im Coalition limits on power; NA:-0.5Im Open nation with rising restriction; FP:-1Im Alliance missions abroad; TE:3Im Advanced agriculture and technology; SC:-3Ih Permissive drug and private conduct rules; TO:0.5Im Unitary state with active municipalities; PV:2Im Pragmatic rationalism; EV:2Im Rights with strict asylum debate; PR:4Ih Negotiated consensus; MO:-1.5Im Highly secular society; PE:2Im Open trading capitalism; IC:-0.5Im Individual choice within compromise; EH:0Il Moderate inequality; GD:3Ih Very proportional elections; HO:1.5Im Confidence in innovation; EN:0Im Land engineering and emissions disputes; CH:0.5Im Incremental bargaining
+
+@belgium-contemporary|Kingdom of Belgium (since 2000)|belgium|contemporary|2000|9999|Federal parliamentary monarchy
+A: A federal monarchy divided along language lines, with a large welfare state and liberal social laws.
+G: A federal parliament with powerful regions and language communities, and long coalition talks.
+E: A mixed economy with high taxes, strong unions, wage indexation and generous social protection.
+P: Compromise between Flemish and French-speaking parties, and strong European commitment.
+U: Linguistic tension and the division of powers remain unsettled.
+W: Freedom House, Belgium 2025 (retrieved) https://www.ecoi.net/en/document/2129013.html; International IDEA Democracy Tracker, Belgium (retrieved) https://www.idea.int/democracytracker/country-profile/BE; Media Pluralism Monitor 2026, Belgium (retrieved) https://cmpf.eui.eu/country/belgium/
+S: EC:-1.5Im High taxes and strong social protection; RM:-0.5Im Mixed provision; CU:-2.5Im Marriage equality and legal euthanasia; AU:-1.5Im Shared and divided power; NA:-2.5Im Weak central nationalism and strong EU commitment; FP:-1Im Alliance member with modest forces; TE:1Il Research industry; SC:-1.5Im Liberal private life with some dress bans; TO:-4Ih Extensive federal devolution; PV:1Im Compromise over doctrine; EV:2Im Rights protection; PR:3.5Ih Negotiated institutional politics; MO:-1.5Im Secular and plural; PE:0.5Im Organised capitalism; IC:1.5Im Communities and social partners; EH:-1Im Low income inequality; GD:2.5Im Compulsory voting with slow government formation; HO:1Il Steady outlook; EN:-0.5Il Mixed energy policy; CH:0Im Change through state reform
+
+@luxembourg-contemporary|Grand Duchy of Luxembourg (since 2000)|luxembourg|contemporary|2000|9999|Parliamentary constitutional monarchy
+A: A small, wealthy and strongly European monarchy built on finance, with a generous welfare state.
+G: A Grand Duke with largely ceremonial powers and coalition government answerable to parliament.
+E: A financial centre with high incomes, strong social transfers and free public transport.
+P: Consensus, European integration and openness to foreign residents and cross-border workers.
+U: Many residents are foreigners without a national vote.
+W: Freedom House, Luxembourg 2025 (retrieved) https://www.ecoi.net/en/document/2129073.html; Reporters Without Borders, Luxembourg (retrieved) https://rsf.org/en/country/luxembourg
+S: EC:1Im Finance-friendly with generous welfare; RM:0.5Im Private finance and public services; CU:-1.5Im Marriage equality and church reform; AU:-1Im Limited government under law; NA:-3.5Ih Strongly supranational; FP:-2.5Im Peaceful and cooperative; TE:2.5Il Finance technology and satellites; SC:-1.5Im Liberal private conduct; TO:1.5Im Small unitary state; PV:1Il Pragmatic; EV:2Im Rights and aid; PR:3.5Ih Consensus institutions; MO:-0.5Il Separation of church and funding reform; PE:2.5Im Financial capitalism; IC:0.5Il Social partnership; EH:0Il High incomes with transfers; GD:2.5Im Democracy with a large non-voting population; HO:1.5Il Confident in openness; EN:-0.5Il Free transit alongside high emissions; CH:1Im Stable gradual change
+
+@turkey-akp-early|Republic of Turkey (2000–2015)|turkey|contemporary|2000|2015|Parliamentary republic
+A: A parliamentary republic that moved from coalition crisis to AKP majority rule, EU accession talks and fast growth.
+G: Parliamentary government under AKP from 2002, with military influence reduced and executive power later concentrating.
+E: IMF-backed stabilisation, privatisation and strong growth with expanding public services.
+P: Conservative democracy blending religious values, markets and at first EU-oriented reform.
+U: The early liberalising years differ markedly from the period after about 2013.
+W: Bertelsmann Transformation Index, Türkiye country report (retrieved) https://bti-project.org/en/reports/country-report/TUR; European Commission, Turkey 2015 report (retrieved) https://enlargement.ec.europa.eu/document/download/11280339-ebbf-4e94-a168-5b49047c365c_en; Aydın-Düzgit and Keyman, EU-Turkey relations and Turkish democracy (retrieved) https://research.sabanciuniv.edu/id/eprint/23576/1/GTE_WP_02.pdf
+S: EC:2.5Im Market reform and growth; RM:2Im Large privatisation programme; CU:2Im Religious conservatism gaining ground; AU:1.5Im Reform followed by concentration; NA:2Im National identity with EU ambitions; FP:0Im Mostly diplomatic with Kurdish conflict; TE:1.5Il Infrastructure building; SC:1.5Im Press pressure rising late in the period; TO:2Im Centralised unitary state; PV:0Il Pragmatic mix; EV:-0.5Im Reforms alongside rights abuses; PR:2.5Im Elections and legislation; MO:2Im Greater public role for Islam; PE:2Im Market capitalism with connected firms; IC:1.5Im Community and family; EH:1.5Im Persistent inequality; GD:0.5Im Competitive but increasingly uneven elections; HO:2Im Rising confident nation; EN:2.5Im Construction and energy expansion; CH:0.5Il Reform that displaced old elites
+
+@turkey-presidential|Republic of Türkiye (2016 onwards)|turkey|contemporary|2016|9999|Presidential republic
+A: A centralised presidential state after the 2016 coup attempt, with wide purges and pressure on the opposition and press.
+G: A 2017 referendum abolished the prime minister and gave the president sweeping powers. Elections are held on an uneven field.
+E: A market economy with heavy presidential influence on policy and prolonged high inflation.
+P: Religious and national conservatism with an assertive, independent foreign policy.
+U: Opposition parties still win major contests, so the system is not closed.
+W: Freedom House, Turkey 2026 (retrieved) https://www.ecoi.net/en/document/2138128.html; BTI 2026 Türkiye report (retrieved) https://bti-project.org/fileadmin/api/content/en/downloads/reports/country_report_2026_TUR.pdf; Barkey, testimony to the Tom Lantos Human Rights Commission (retrieved) https://humanrightscommission.house.gov/sites/evo-subsites/humanrightscommission.house.gov/files/evo-media-document/barkey-turkey_human_rights.pdf
+S: EC:1Im Market economy with heavy intervention; RM:0Im State direction of credit and contracts; CU:3.5Ih Religious and family conservatism; AU:4Ih Sweeping presidential power; NA:4Ih Assertive nationalism; FP:2.5Ih Cross-border military operations; TE:2Il Domestic defence industry; SC:4Ih Censorship and prosecutions; TO:4Ih Central control and replaced mayors; PV:-1Im National and religious framing over universal rules; EV:-2.5Ih Mass purges and detentions; PR:2Im State power and decrees; MO:3Ih Islam in public life and education; PE:1.5Im Capitalism with political patronage; IC:2.5Im Nation and family before the individual; EH:2.5Im Concentrated elite power; GD:-2.5Ih Competitive but unfair elections; HO:0Im National revival narrative; EN:2.5Im Growth and construction first; CH:1.5Im Defence of the new order
