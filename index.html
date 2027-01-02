@@ -167,6 +167,7 @@
   <div id="results" class="hidden">
     <nav id="resultsNav" class="results-nav" aria-label="Results sections">
       <button type="button" data-target="valuesCard">Values</button>
+      <button type="button" data-target="compassBox">Compass</button>
       <button type="button" data-target="valueBreakdown">Full breakdown</button>
       <button type="button" data-target="topTitle">Ideologies</button>
       <button type="button" data-target="eraTitle">History</button>
@@ -191,6 +192,7 @@
       <p class="saved-note own-only hidden" id="savedNote">Saved on this device · <button type="button" class="help-toggle inline-link" id="removeSavedBtn">Remove</button></p>
       <p class="subtle-note" id="actionStatus" role="status"></p>
     </div>
+    <section id="compassBox" class="chart-box compass-box" aria-label="Political compass and cultural scale"></section>
     <details class="chart-box" open><summary>Your scores at a glance</summary><div id="chartBody"></div></details>
     <section id="valueBreakdown" class="value-breakdown" aria-label="How your values were formed"></section>
     <h3 class="section-title" id="topTitle">Overall Closest Ideologies</h3>
@@ -245,6 +247,9 @@
   <h3>From answers to scores</h3>
   <p>Answers run from Strongly disagree (−3) to Strongly agree (+3), and are flipped for statements worded the opposite way. Each of the 20 domain scores is the average of its answers, shown from −5 to +5.</p>
   <p>“Don’t know” is left out. A domain needs half its questions answered to be scored, and matches need 15 scored domains.</p>
+
+  <h3>The compass and cultural scale</h3>
+  <p>The compass averages three economic domains from left to right, and four authority domains from libertarian to authoritarian. The cultural scale averages Culture, Nation and Foreign Policy. They are a summary of your scores and do not affect your matches.</p>
 
   <h3>What “distance” means</h3>
   <p>Your scores are compared with a profile’s scores, domain by domain, over the domains both have. Distance is the root-mean-square of those gaps, so one large gap counts for more than several small ones. It is on the same ten-point scale as the scores: 0 is identical, and lower is closer.</p>

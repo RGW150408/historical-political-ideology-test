@@ -143,8 +143,8 @@ with sync_playwright() as p:
         # 4. Section buttons and comparison.
         page.evaluate('scrollTo(0, 0)'); page.wait_for_timeout(200); shot('results-top')
         nav = page.eval_on_selector_all('#resultsNav button', 'els => els.map(e => { const r = e.getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth })')
-        check(len(nav) == 7 and all(nav), 'all section buttons on screen')
-        for target in ['valuesCard', 'valueBreakdown', 'topTitle', 'eraTitle', 'peopleTitle', 'countryTitle']:
+        check(len(nav) == 8 and all(nav), 'all section buttons on screen')
+        for target in ['valuesCard', 'compassBox', 'valueBreakdown', 'topTitle', 'eraTitle', 'peopleTitle', 'countryTitle']:
             page.click(f'#resultsNav [data-target={target}]'); page.wait_for_timeout(1500)
             gap = page.evaluate(f'document.getElementById("{target}").getBoundingClientRect().top - document.getElementById("resultsNav").getBoundingClientRect().bottom')
             check(gap >= -2, f'{target} hidden under the buttons ({gap})')

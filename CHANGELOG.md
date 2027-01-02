@@ -6,6 +6,7 @@ Public release, still in development, so changes can occur.
 
 - 25 questions reworded; scoring directions and calculations unchanged. Explanations for 54 more questions.
 - Mixed question order, bold question text, labelled coloured answers on phones, "Somewhat" labels, auto-advance on by default.
+- A political compass (economic and authority axes) with a cultural scale beside it.
 - Match reasons, furthest matches, chart, motto, profile links, sharing, friend comparison, saving on the device and 9:16 images.
 - Trial name EpochAxis, Inclusive Sans, "How it works", feedback and support links.
 - All 124 earlier profiles have been checked against at least two more sources each, with some scores revised.

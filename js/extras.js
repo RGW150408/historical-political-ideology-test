@@ -8,6 +8,7 @@ import { findClosest } from './matching.js';
 import { compareProfile, longReason, similarity } from './similarity.js';
 import { SUPPORTED_VERSIONS } from './version.js';
 import { escapeHTML } from './app.js';
+import { compassHTML } from './compass.js';
 
 const SAVED_KEY = 'epochaxisSavedResults';
 const byId = id => document.getElementById(id);
@@ -92,6 +93,7 @@ export function renderExtras({ scores, method, enough, candidates, top }) {
   current = { scores, method };
   const line = motto(scores);
   byId('motto').innerHTML = line ? `<span>Your motto</span><strong>${escapeHTML(line)}</strong><small>Your three most strongly held values from the card.</small>` : '';
+  byId('compassBox').innerHTML = compassHTML(scores);
   const closest = enough ? top[0] : null;
   byId('chartBody').innerHTML = (closest ? `<p class="subtle-note">Bars show you. The white dot shows your closest ideology, ${escapeHTML(closest.name)}.</p>` : '') + chart(scores, closest);
 

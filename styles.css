@@ -524,3 +524,27 @@ body.shared-view #results .results-actions > button:not(.own-only) { grid-column
 .foot-links a { display: inline-block; padding: .6rem .75rem; color: var(--muted); text-decoration: underline; text-underline-offset: .2em; }
 .foot-links a:hover, .foot-links a:focus-visible { color: var(--text); }
 button, input, select, textarea { font-family: inherit; }
+
+/* Political compass and cultural scale */
+.compass-box { scroll-margin-top: 4rem; }
+.compass-box h3 { text-align: center; font-size: 1rem; margin-bottom: .6rem; }
+.compass-wrap { display: flex; justify-content: center; align-items: stretch; gap: .9rem; }
+.compass { flex: 1; max-width: 340px; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: .3rem; }
+.compass-row { display: flex; align-items: center; gap: .3rem; width: 100%; }
+.compass svg { flex: 1; min-width: 0; height: auto; border: 1px solid var(--border); border-radius: 6px; }
+.compass .q { fill: #16213a; } .compass .q2, .compass .q3 { fill: #1d2b47; }
+.compass .grid { stroke: #2d3a4f; stroke-width: .5; fill: none; }
+.compass .axis { stroke: #9fadc4; stroke-width: 1.2; fill: none; }
+.compass-dot { fill: #3b82f6; stroke: #fff; stroke-width: 2; }
+.axis-end, .axis-side { font-size: .7rem; color: var(--muted); text-align: center; }
+.axis-side { writing-mode: vertical-rl; }
+.axis-side:first-child { transform: rotate(180deg); }
+.culture { width: 4.6rem; flex-shrink: 0; display: flex; flex-direction: column; align-items: center; gap: .3rem; }
+.culture-track { position: relative; flex: 1; width: 14px; min-height: 120px; border-radius: 999px; border: 1px solid var(--border); background: linear-gradient(#1d2b47, #16213a); }
+.culture-track::after { content: ''; position: absolute; left: -5px; right: -5px; top: 50%; border-top: 1px solid #9fadc4; }
+.culture-dot { position: absolute; z-index: 1; left: 50%; width: 18px; height: 18px; border-radius: 50%; background: #3b82f6; border: 2px solid #fff; transform: translate(-50%, -50%); }
+.compass-read { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1.2rem; margin: .8rem 0 .4rem; text-align: center; }
+.compass-read dt { font-size: .7rem; color: #93c5fd; text-transform: uppercase; letter-spacing: .06em; }
+.compass-read dd { font-size: .9rem; font-weight: 700; margin: 0; }
+.compass-box summary { font-size: .84rem; }
+@media (max-width: 560px) { .compass-box { scroll-margin-top: 6.5rem; } }
