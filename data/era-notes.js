@@ -81,6 +81,12 @@ export const EMPIRES_NOTES = {
     "labour-zionism": "Socialist Zionist parties formed in the early twentieth century and settlers founded the first kibbutz."
   },
   people: {
+    "john-ruskin": "His later social writing, including the letters to workmen, falls in this period.",
+    "william-morris": "His socialist activism and News from Nowhere belong to the 1880s and 1890s.",
+    "louis-auguste-blanqui": "He resumed agitation after 1871 and was active until his death in 1881.",
+    "errico-malatesta": "He organised and wrote as an anarchist throughout these decades.",
+    "clara-zetkin": "She built the socialist women's movement and edited Die Gleichheit in this period.",
+    "v-d-savarkar": "His revolutionary activity, book on 1857 and imprisonment fall in this period.",
     "carl-menger": "His Principles (1871) and the dispute over method with the German historical school fall in this period.",
     "jose-marti": "He organised Cuban independence and wrote against United States expansion in the 1880s and 1890s.",
     "karl-liebknecht": "His anti-militarist campaigning began before 1914, including his 1907 book and imprisonment.",

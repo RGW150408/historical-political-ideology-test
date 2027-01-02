@@ -101,7 +101,7 @@ with sync_playwright() as p:
         tabs = page.locator('#personTabs .era-tab').all_inner_texts()
         check([t.split(' (')[0] for t in tabs][1:9] == ERAS, f'people tabs {tabs}')
         page.click('#personTabs >> text=Age of Empires')
-        check(page.locator('#personList .ideology-entry').count() == 37, 'empires people')
+        check(page.locator('#personList .ideology-entry').count() == 43, 'empires people')
         no_overflow(page, 'explore people')
         page.evaluate('scrollTo({top: 0, behavior: "instant"})')
         shot(page, f'{label}-explore-people.png')

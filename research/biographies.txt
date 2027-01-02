@@ -1339,3 +1339,107 @@ W: Wartime addresses.
 P: Since February 2022 he has led Ukraine’s defence under martial law, which bars elections. Accession talks with the European Union are under way.
 D: Supporters see wartime powers as lawful and necessary, while critics point to concentration of power.
 S: Scores describe the record since February 2022 and may change as events do.
+
+@john-ruskin
+B: Born in London in 1819, the leading Victorian critic of art and society.
+I: Just wages, the dignity of labour, craftsmanship, beauty and paternal duty.
+W: Unto This Last (1860).
+P: His attack on political economy inspired early Labour politicians and Gandhi.
+D: He called himself both a violent Tory and a communist.
+S: Anti-industrial and hierarchical views sit beside hostility to commercial capitalism.
+
+@william-morris
+B: Born in Walthamstow in 1834, a designer, poet and printer.
+I: Fellowship, meaningful work, beauty, common ownership and ecology.
+W: News from Nowhere (1890); A Dream of John Ball (1888).
+P: He joined the Social Democratic Federation and founded the Socialist League in 1884.
+D: His anti-parliamentary stance divided him from other socialists.
+S: Decentralised, ecological revolutionary socialism drives the scores.
+
+@richard-hooker
+B: Born near Exeter in 1554, an Anglican priest and scholar.
+I: Natural law, reason, tradition, consent and a middle way.
+W: Of the Laws of Ecclesiastical Polity (1593 onwards).
+P: He answered Puritan attacks on the Church of England and later influenced Locke.
+D: Several later books appeared only after his death.
+S: He predates the test periods, so he appears with thinkers outside them.
+
+@louis-auguste-blanqui
+B: Born in Puget-Théniers in 1805, he spent more than half his adult life in prison.
+I: Insurrection, a revolutionary vanguard, class conflict and atheism.
+W: Journalism and clubs, including La patrie en danger (1870).
+P: He took part in risings in 1839, 1848 and 1870.
+D: He is only loosely classed as a socialist.
+S: Insurrection and vanguard dictatorship drive the scores.
+
+@murray-rothbard
+B: Born in New York in 1926, an economist and historian.
+I: Natural rights, self-ownership, free markets and no state.
+W: Man, Economy, and State (1962); For a New Liberty (1973); The Ethics of Liberty (1982).
+P: He was a central organiser of the American libertarian movement.
+D: His alliances shifted between left and right over time.
+S: Stateless capitalism and non-intervention drive the scores.
+
+@julius-nyerere
+B: Born in Butiama in 1922, a teacher who led Tanganyika to independence.
+I: Ujamaa, self-reliance, equality and African unity.
+W: The Arusha Declaration (1967).
+P: He led the country until stepping down in 1985.
+D: His record combines egalitarian aims with detention, coercive villagisation and economic difficulty.
+S: Communal socialism and one-party rule drive the scores.
+
+@leopold-sedar-senghor
+B: Born in Joal in 1906, a poet and deputy in the French parliament.
+I: Négritude, cultural dignity, African socialism and a universal civilisation.
+W: Anthology of new Black poetry (1948); Liberté essays.
+P: He led Senegal from 1960 until he resigned in 1980.
+D: Critics argued that Négritude accepted racial essences.
+S: Cultural humanism and moderate socialism drive the scores. Political scores rest partly on inference.
+
+@errico-malatesta
+B: Born near Naples in 1853, he spent many years in exile.
+I: Anarchist communism, organisation, solidarity and revolution.
+W: Anarchy; Between Peasants; At the Café.
+P: He was active from the First International until Fascist Italy confined him.
+D: He disagreed with Kropotkin on organisation and on the First World War.
+S: Anti-state communism drives the scores.
+
+@clara-zetkin
+B: Born in Wiederau in 1857, a teacher turned socialist organiser.
+I: Marxism, women's liberation through socialism, and peace.
+W: Editor of Die Gleichheit; Reminiscences of Lenin.
+P: She joined the Spartacists and then the Communist Party, and sat in the Reichstag.
+D: She rejected bourgeois feminism and revisionism.
+S: Revolutionary Marxism and sex equality drive the scores.
+
+@viktor-orban
+B: Born in 1963, he began as a liberal student activist in 1989.
+I: National sovereignty, Christian and family values, and illiberal democracy.
+W: The new Hungarian constitution (2011).
+P: He governed for sixteen years from 2010 and conceded defeat in April 2026.
+D: Critics describe democratic backsliding, which his supporters dispute.
+S: Scores describe his time in government.
+
+@v-d-savarkar
+B: Born in 1883, he was imprisoned by the British and later led the Hindu Mahasabha.
+I: Hindutva, Hindu unity, national strength and social reform within Hindus.
+W: The Indian War of Independence of 1857; Essentials of Hindutva (1923).
+P: His idea of Hindu nationhood shaped later Hindu nationalism.
+D: He remains deeply contested, including over Muslims and the inquiry into the killing of Gandhi.
+S: Ethnocultural nationalism drives the scores.
+
+@vladimir-jabotinsky
+B: Born in Odessa in 1880, a writer, orator and soldier.
+I: Jewish statehood, self-defence, liberalism and national discipline.
+W: The Iron Wall (1923).
+P: He founded Betar and the Revisionist movement, and campaigned for Jewish military units.
+D: He is seen both as a liberal and as a radical nationalist.
+S: Statehood and military strength drive the scores.
+
+@moses-hess
+B: Born in Bonn in 1812, a radical journalist who spent much of his life in Paris.
+I: Ethical socialism, the social nature of people and Jewish national revival.
+W: The Philosophy of Action (1843); Rome and Jerusalem (1862).
+P: He influenced early German socialism and was later claimed as a forerunner of Labour Zionism.
+D: Marx and Engels attacked his moral style of socialism, and he used the race thinking of his time.
+S: Ethical socialism and nationality drive the scores.
