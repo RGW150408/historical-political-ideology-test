@@ -1323,3 +1323,19 @@ W: A Charge to Keep; Decision Points.
 P: He was president from 2001 to 2009.
 D: The September 2001 attacks shifted his focus to war and security.
 S: Scores describe the record in office.
+
+@vladimir-putin-2022
+B: Born in Leningrad in 1952, a former KGB officer.
+I: War against Ukraine, state sovereignty, traditional values and opposition to Western influence.
+W: Speeches and decrees of the war years.
+P: Since February 2022 he has led a war economy, brought in war censorship laws and overseen seizures of private and foreign assets.
+D: The state describes its war as defensive, while it began the full-scale invasion.
+S: Scores describe the record since February 2022 and may change as events do.
+
+@volodymyr-zelenskyy-2022
+B: Born in 1978, a comedian and producer who played a president on television.
+I: National survival, European and Western alliance, and digital government.
+W: Wartime addresses.
+P: Since February 2022 he has led Ukraine’s defence under martial law, which bars elections. Accession talks with the European Union are under way.
+D: Supporters see wartime powers as lawful and necessary, while critics point to concentration of power.
+S: Scores describe the record since February 2022 and may change as events do.

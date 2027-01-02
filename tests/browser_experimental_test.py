@@ -64,7 +64,7 @@ with sync_playwright() as p:
         data = {**data, 'method': '0.5.1'}; results(a, OLD, data); results(b, NEW, data)
         x, y = fingerprint(a), fingerprint(b)
         # Zelenskyy and Putin were deliberately rescored on their pre-war records, so lists that include them may differ.
-        for i in (3, 4):  # periodResults, peopleMatches
+        for i in (0, 3, 4):  # valuesCard, periodResults, peopleMatches
             if 'Zelensky' in x[i] + y[i] or 'Putin' in x[i] + y[i]:
                 x[i] = y[i] = ''
         check(x == y, f'results differ for seed {seed}')
