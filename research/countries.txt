@@ -644,14 +644,51 @@ P: Constitutional secular democracy contested by Hindu nationalism.
 U: The years before and after 2014 differ substantially.
 W: R. Guha, India after Gandhi; Freedom House, Freedom in the World 2026
 S: EC:1.5Ih Liberalised mixed economy; RM:0.5Il Mixed ownership; CU:2.5Im Traditionalist politics rising; AU:1Il Strong centre within constitution; NA:3Im National assertion; FP:0Im Strategic autonomy; TE:4Im Digital and space ambitions; SC:1.5Im Restrictions on dissent and speech; TO:-0.5Il Federal with centralising pressure; PV:0Il Mixed; EV:0Il Welfare with communal tension; PR:3Ih Elections and courts; MO:2.5Im Religion in politics; PE:2Im Pro-business reform; IC:2.5Im Community identities; EH:1.5Il Persistent caste and class; GD:2.5Im Competitive elections with concerns; HO:2.5Il Rising nation; EN:2.5Im Growth priority; CH:0.5Il Contested
-@russia-putin|Russian Federation under Putin|russia|contemporary|2000|9999|Authoritarian presidential state
-A: Authoritarian presidential state with managed elections, state-aligned capitalism and war against Ukraine.
-G: Federal in form, centralised in practice; opposition suppressed.
-E: Market economy with state control of strategic sectors, especially energy, and politically dependent magnates.
-P: Great-power nationalism and "traditional values".
-U: Repression intensified greatly after 2022.
-W: T. Frye, Weak Strongman; Freedom House, Freedom in the World 2026
-S: EC:0Im State-capitalist mix; RM:-1.5Im State control of energy; CU:4Dh Traditional values; AU:5Ih Personalised power; NA:4.5Dh National sovereignty and greatness; FP:5Ih Invasion of neighbours; TE:2Il Military and digital; SC:4.5Ih Censorship and prosecution; TO:3.5Ih Power vertical; PV:-2Im Civilisational over universal; EV:-3.5Ih War and persecution; PR:2Im State apparatus; MO:2.5Im Alliance with Orthodox church; PE:1Il Private wealth dependent on state; IC:2.5Dm Collective and state; EH:3Im Elite hierarchy; GD:-4Ih Managed elections; HO:-1.5Im Restoration of status; EN:2.5Im Hydrocarbons; CH:3Im Preservation
+@russia-putin|Russian Federation under Putin (2000–2021)|russia|contemporary|2000|2021|Authoritarian presidential state
+A: A presidency that steadily gathered power, with managed elections and a recovering state-led economy.
+G: Federal in form but recentralised. Elections were held but increasingly controlled, and a 2020 amendment allowed Putin to seek two further terms.
+E: A market economy with a low flat income tax early on, then growing state control of energy and other strategic firms.
+P: Order and great-power status, moving after 2012 towards a conservative nationalism.
+U: The period changed greatly: the early 2000s were far more open than the years after 2012 and 2020.
+W: Freedom House, Russia 2021 (retrieved) https://freedomhouse.org/country/russia/freedom-world/2021; Freedom House, Nations in Transit on Russia (retrieved) https://freedomhouse.org/si/node/5286; T. Frye, Weak Strongman
+S: EC:0.5Im Markets and flat tax beside state champions; RM:-1Im State control returned to energy; CU:2.5Im Turn to traditional values after 2012; AU:4Ih Concentrated presidential power; NA:3.5Im Sovereignty and great-power status; FP:3Ih Georgia in 2008 and Crimea in 2014; TE:2Il State technology programmes; SC:3Ih Foreign agent laws and protest limits; TO:3Ih Power vertical over the regions; PV:-1Im Sovereign path over universal models; EV:-2Im War in Chechnya and repression of opponents; PR:2.5Im Action through state institutions; MO:1.5Im Growing tie with the Orthodox church; PE:1Il Private wealth tied to the state; IC:2Im State and nation before the individual; EH:2.5Im Wide gaps and an entrenched elite; GD:-3Ih Managed elections; HO:-1Im Restoring lost status; EN:2.5Im Hydrocarbon dependence; CH:2.5Im Stability and preservation
+
+@russia-wartime|Russian Federation during the full-scale war (2022 onwards)|russia|contemporary|2022|9999|Authoritarian presidential state
+A: An authoritarian state reorganised around the full-scale invasion of Ukraine, with wartime censorship and sharply widened repression.
+G: Personalised presidential rule. War criticism is criminalised, opposition activity is effectively outlawed and elections are not competitive.
+E: A war economy under heavy sanctions, with rising military spending and growing state control.
+P: Militarist nationalism, hostility to the West and officially promoted traditional values.
+U: The war is continuing and information from inside Russia is restricted.
+W: Freedom House, Russia 2026 (retrieved) https://www.ecoi.net/en/document/2138121.html; Human Rights Watch, World Report 2026 on Russia (retrieved) https://www.hrw.org/world-report/2026/country-chapters/russia; BTI Russia country dashboard (retrieved) https://bti-project.org/en/reports/country-dashboard/RUS
+S: EC:-0.5Im State direction of a war economy; RM:-2Im Tighter state command of resources; CU:4.5Dh Traditional values enforced in law; AU:5Ih Personalised rule without effective checks; NA:5Dh Nation and sovereignty above all; FP:5Dh Full-scale invasion of a neighbour; TE:2Il Military technology and digital control; SC:5Ih War censorship, blocked sites and prosecutions; TO:4Im Tight central command; PV:-2.5Im Civilisational claims over universal ones; EV:-4Ih Aggressive war and political repression; PR:2.5Im State apparatus and decree; MO:3Im Religion enlisted for the state; PE:0.5Il Market forms under state priorities; IC:3Im Duty to nation and war effort; EH:3Im Entrenched elite hierarchy; GD:-4.5Ih No competitive elections; HO:-2.5Im Appeals to imperial past; EN:3Im Resource extraction funds the war; CH:3Im Defence of the existing order
+
+@ukraine-pre-maidan|Ukraine before the Maidan revolution (2000–2013)|ukraine|contemporary|2000|2013|Semi-presidential republic
+A: A contested and oligarch-influenced republic that swung between Kuchma, the Orange governments and Yanukovych.
+G: Power shifted between president and parliament. Elections were at times rigged and at times competitive, notably after the 2004 Orange Revolution.
+E: A privatised economy dominated in large part by a few business magnates, with heavy industry and gas dependence.
+P: Divided between closer ties with the European Union and with Russia, with no settled ideology.
+U: One profile covers three very different governments, so it averages real swings.
+W: Council on Foreign Relations, Ukraine in brief (retrieved) https://www.cfr.org/in-brief/ukraine; Pleines, Oligarchs and politics in Ukraine (retrieved) https://forschungsstelle.uni-bremen.de/UserFiles/file/pleines2016-Oligarchs-UA.pdf; BTI Ukraine 2014 report (retrieved) https://bti-project.org/fileadmin/api/content/en/downloads/reports/country_report_2014_UKR.pdf
+S: EC:1Im Privatised economy with subsidies; RM:1Im Private magnates beside state firms; CU:1Il Broadly conventional social policy; AU:0.5Im Alternated between concentration and pluralism; NA:1Im National identity contested; FP:-1.5Im No wars, balancing East and West; TE:1Il Inherited industrial base; SC:0Im Pressure on media mixed with openness; TO:1Im Centralised unitary state; PV:0Il No clear doctrine; EV:-0.5Im Corruption alongside civic rights gains; PR:0.5Im Both institutions and mass protest; MO:0Il Religious plurality; PE:2Im Oligarchic capitalism; IC:0Il Mixed; EH:1.5Im Large gaps in wealth and influence; GD:0.5Im Flawed but contested elections; HO:0.5Il Uncertain direction; EN:2Il Energy-intensive industry; CH:0Il Swings between reform and stagnation
+
+@ukraine-post-maidan|Ukraine between the Maidan and the full-scale war (2014–2021)|ukraine|contemporary|2014|2021|Semi-presidential republic
+A: A reforming, EU-oriented republic formed after the 2014 revolution, fighting Russian-backed forces in the east.
+G: Competitive elections brought changes of power in 2014 and 2019. Decentralisation moved money and authority to local communities.
+E: Market reforms under IMF and EU programmes, including privatisation, gas pricing and opening farmland sales.
+P: Pro-European civic nationalism, with decommunisation and stronger support for the Ukrainian language.
+U: Reform was uneven and oligarch influence and corruption continued.
+W: Chatham House, Ukraine’s decentralisation reforms since 2014 (retrieved) https://www.chathamhouse.org/2019/09/ukraines-decentralization-reforms-2014/summary; Transparency International Ukraine, key reforms (retrieved) https://ti-ukraine.org/en/?p=29584; EU Association Implementation Report on Ukraine (retrieved) https://data.consilium.europa.eu/doc/document/ST-11581-2022-INIT/en/pdf
+S: EC:2Im Market reform and privatisation; RM:1.5Im Farmland sales opened in 2020; CU:0.5Im National revival with social liberalisation; AU:-1Im Anti-corruption bodies and power changing hands; NA:2.5Ih Nation-building against outside pressure; FP:0.5Im Defensive war and a western course; TE:2Il Digital government; SC:0Im Open debate with limits on pro-Russian outlets and communist symbols; TO:-2Ih Decentralisation reform; PV:1Il Rule-of-law aims; EV:1.5Im Rights reforms with wartime abuses and corruption; PR:0Im Founded in revolution, then legislative reform; MO:0.5Il Church question became national; PE:2Im Capitalism with oligarch influence; IC:0.5Il Civic solidarity; EH:1Il Persistent inequality; GD:2Ih Competitive elections and transfers of power; HO:1.5Im Forward to Europe; EN:1Il Industrial and farm economy; CH:-2Im Wide institutional change
+
+@ukraine-wartime|Ukraine during the full-scale war (2022 onwards)|ukraine|contemporary|2022|9999|Semi-presidential republic under martial law
+A: A democracy at war, defending itself under martial law while pursuing European Union membership.
+G: National elections are postponed under martial law and some parties are banned. Anti-corruption bodies still operate, and protests forced the repeal of a 2025 law curbing them.
+E: A war economy heavily supported by foreign aid, with expanded state direction of defence and energy.
+P: National survival, sovereignty and a western orientation.
+U: Wartime measures may not outlast the war.
+W: Freedom House, Ukraine 2026 (retrieved) https://www.ecoi.net/en/document/2138129.html; Freedom House, Ukraine 2026 country page (retrieved) https://freedomhouse.org/country/ukraine/freedom-world/2026; Freedom House, Ukraine 2025 (retrieved) https://freedomhouse.org/country/ukraine/freedom-world/2025
+S: EC:0.5Im Market economy under wartime direction; RM:0Im State control of strategic assets in war; CU:1.5Im National language and heritage emphasised; AU:1.5Im Martial law concentrates power; NA:4Dh National survival central; FP:2.5Im Armed defence against invasion; TE:3Im Drones and digital state; SC:2Im Martial law, media limits and party bans; TO:0.5Im Wartime central direction with strong local government; PV:0.5Il Democratic principles and national survival; EV:1Im Defence of rights strained by war; PR:1.5Im State action with civic volunteering; MO:0.5Il Moscow-linked church banned; PE:1.5Im Capitalism with public war spending; IC:2.5Im Collective duty in war; EH:0.5Il Shared sacrifice and remaining gaps; GD:0Im Elections suspended but civic checks remain; HO:1Im European future; EN:1Il War damage overrides environment; CH:-1Il Survival and EU reform
+
 @norway-contemporary|Norway (since 1991)|norway|contemporary|1991|9999|Parliamentary monarchy
 A: High-trust parliamentary democracy with universal welfare and large state ownership in a market economy.
 G: Parliamentary government, ceremonial monarchy, strong local authorities.

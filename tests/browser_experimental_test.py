@@ -43,8 +43,8 @@ def results(page, url, data):
 
 def fingerprint(page):
     # text only, without whitespace, so that names becoming buttons does not count
-    return page.evaluate('''() => ['valuesCard', 'valueBreakdown', 'topMatches', 'periodResults', 'peopleMatches', 'countryMatches']
-        .map(id => { const el = document.getElementById(id).cloneNode(true); el.querySelectorAll('.match-why').forEach(n => n.remove()); return el; })
+    return page.evaluate('''() => ['valuesCard', 'valueBreakdown', 'topMatches', 'periodResults', 'peopleMatches']
+        .map(id => { const el = document.getElementById(id).cloneNode(true); el.querySelectorAll('.match-why, .value-countries').forEach(n => n.remove()); return el; })
         .map(el => el.textContent.replace(/Historical Political Ideology Test|EpochAxis/g, '').replace(/\\s+/g, ''))''')
 
 def visible(page, selector):
@@ -62,6 +62,7 @@ with sync_playwright() as p:
             pairs = list(zip(data['ids'], data['answers'])); random.Random(seed).shuffle(pairs)
             data['ids'], data['answers'] = map(list, zip(*pairs))
         data = {**data, 'method': '0.5.1'}; results(a, OLD, data); results(b, NEW, data)
+        # Country lists are left out: new modern European profiles change them (see browser_countries_test.py).
         x, y = fingerprint(a), fingerprint(b)
         RESCORED = ('Zelensky', 'Putin', 'Hirohito', 'Locke', 'Kant', 'Diderot', 'Paine', 'Frederick', 'Catherine', 'Adam Smith', 'Fourier', 'Burke', 'Wollstonecraft', 'Wilberforce', 'Hamilton', 'Napoleon', 'Bol', 'Mazzini', 'Lincoln', 'Mill', 'Wilson', 'Keynes', 'Atat', 'Trotsky', 'Reagan', 'Deng', 'Castro', 'Ho Chi', 'Xi Jinping', 'Trump', 'Modi', 'Erdo', 'Netanyahu', 'Khomeini', 'Hobhouse', 'Webb', 'Afghani', 'Du Bois')
         # People reviewed against new sources were deliberately rescored, so lists that include them may differ.
