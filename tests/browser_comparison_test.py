@@ -44,7 +44,7 @@ def results(page, url, data):
 def fingerprint(page):
     # text only, without whitespace, so that names becoming buttons does not count
     return page.evaluate('''() => ['valuesCard', 'valueBreakdown', 'topMatches', 'periodResults', 'peopleMatches']
-        .map(id => { const el = document.getElementById(id).cloneNode(true); el.querySelectorAll('.match-why, .value-countries').forEach(n => n.remove()); return el; })
+        .map(id => { const el = document.getElementById(id).cloneNode(true); el.querySelectorAll('.match-why, .value-countries, .card-compass, .card-section:has(+ .card-compass)').forEach(n => n.remove()); return el; })
         .map(el => el.textContent.replace(/Historical Political Ideology Test|EpochAxis/g, '').replace(/\\s+/g, ''))''')
 
 def visible(page, selector):

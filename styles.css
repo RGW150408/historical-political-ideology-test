@@ -548,3 +548,14 @@ button, input, select, textarea { font-family: inherit; }
 .compass-read dd { font-size: .9rem; font-weight: 700; margin: 0; }
 .compass-box summary { font-size: .84rem; }
 @media (max-width: 560px) { .compass-box { scroll-margin-top: 6.5rem; } }
+
+/* Mini compass on the “Your values” card */
+.card-compass { display: flex; align-items: center; justify-content: center; gap: .9rem; }
+.card-compass svg { width: 7rem; height: 7rem; flex-shrink: 0; border: 1px solid var(--border); border-radius: 4px; }
+.card-compass .q { fill: #16213a; } .card-compass .q2, .card-compass .q3 { fill: #1d2b47; }
+.card-compass .axis { stroke: #9fadc4; stroke-width: 1.5; fill: none; }
+.card-compass .culture-track { flex: 0 0 auto; width: 8px; height: 7rem; min-height: 0; }
+.card-compass .culture-dot { width: 13px; height: 13px; }
+.card-compass dl { margin: 0; min-width: 0; }
+.card-compass dt { font-size: .58rem; color: #93c5fd; text-transform: uppercase; letter-spacing: .06em; }
+.card-compass dd { font-size: .8rem; font-weight: 700; margin: 0 0 .25rem; }

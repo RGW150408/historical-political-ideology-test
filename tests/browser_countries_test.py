@@ -9,7 +9,7 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parent.parent
 SHOTS = Path(sys.argv[1]) if len(sys.argv) > 1 else None
 BUTTONS = {'downloadBtn': 'card', 'downloadIdeologiesBtn': 'ideologies', 'downloadPlacementBtn': 'placement',
-           'downloadPeopleBtn': 'people', 'downloadCountriesBtn': 'countries'}
+           'downloadPeopleBtn': 'people', 'downloadCountriesBtn': 'countries', 'downloadCompassBtn': 'compass'}
 
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
@@ -135,7 +135,8 @@ with sync_playwright() as p:
             const real = CanvasRenderingContext2D.prototype.fillText;
             CanvasRenderingContext2D.prototype.fillText = function (t, x, y) {
                 // cards are scaled to fit 9:16, so check where the text really lands
-                const m = this.getTransform(), left = m.a * x + m.e, right = left + m.a * this.measureText(t).width;
+                const m = this.getTransform(), w = this.measureText(t).width, from = this.textAlign === 'center' ? x - w / 2 : x;
+                const left = m.a * from + m.e, right = left + m.a * w;
                 if (left < 0 || right > 1080 - 20 || m.d * y + m.f > this.canvas.height) seen.push(t);
                 return real.call(this, t, x, y);
             };
@@ -146,7 +147,7 @@ with sync_playwright() as p:
             const card = { values: Array.from({ length: 10 }, () => ({ category: long, label: long, categoryId: valueId })), eras: [{ era: 'Age of Empires (1871–1914)', ideology: long, thinker: long }] };
             const period = { key: 'empires', name: 'Age of Empires (1871–1914)' };
             const data = { card, scores: {}, top: [m], matches: [m], countries: [c], countryEras: [{ period, match: c }], placement: [{ period, ideology: m, thinker: m }] };
-            for (const draw of ['drawCard', 'drawIdeologies', 'drawPlacement', 'drawPeople', 'drawCountries']) images[draw](data);
+            for (const draw of ['drawCard', 'drawIdeologies', 'drawPlacement', 'drawPeople', 'drawCountries', 'drawCompass']) images[draw](data);
             CanvasRenderingContext2D.prototype.fillText = real;
             return seen;
         }''')

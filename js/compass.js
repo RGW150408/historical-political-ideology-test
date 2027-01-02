@@ -13,7 +13,9 @@ export function axisScore(scores, { domains, need, flip = [] }) {
   return values.length < need ? null : values.reduce((a, b) => a + b, 0) / values.length;
 }
 
-const words = (v, axis) => v === null ? 'Not enough answers' : Math.abs(v) < 0.5 ? 'Centre' : `${v < 0 ? axis.low : axis.high} ${Math.abs(v).toFixed(1)}`;
+export const hasAxis = scores => Object.values(AXES).some(axis => axisScore(scores, axis) !== null);
+
+export const words = (v, axis) => v === null ? 'Not enough answers' : Math.abs(v) < 0.5 ? 'Centre' : `${v < 0 ? axis.low : axis.high} ${Math.abs(v).toFixed(1)}`;
 const at = v => 100 + v * 20;   // −5..5 onto 0..200
 
 export function compassHTML(scores) {
@@ -53,4 +55,20 @@ export function compassHTML(scores) {
       <p class="subtle-note">Authority: ${list(AXES.authority)} (reversed).</p>
       <p class="subtle-note">Cultural: ${list(AXES.cultural)}.</p>
     </details>`;
+}
+
+/* The small version on the “Your values” card. */
+export function miniCompassHTML(scores) {
+  const x = axisScore(scores, AXES.economic), y = axisScore(scores, AXES.authority), c = axisScore(scores, AXES.cultural);
+  const said = [x, y, c].map((v, i) => words(v, [AXES.economic, AXES.authority, AXES.cultural][i]));
+  const dot = x === null || y === null ? '' : `<circle class="compass-dot" cx="${at(x)}" cy="${at(-y)}" r="11"/>`;
+  return `<div class="card-compass">
+    <svg viewBox="0 0 200 200" role="img" aria-label="Political compass: ${said[0]}, ${said[1]}. Top is authoritarian, right is right.">
+      <rect class="q q1" width="100" height="100"/><rect class="q q2" x="100" width="100" height="100"/>
+      <rect class="q q3" y="100" width="100" height="100"/><rect class="q q4" x="100" y="100" width="100" height="100"/>
+      <path class="axis" d="M100 0V200M0 100H200"/>${dot}
+    </svg>
+    <div class="culture-track" role="img" aria-label="Cultural scale: ${said[2]}. Top is traditional.">${c === null ? '' : `<i class="culture-dot" style="top:${50 - c * 10}%"></i>`}</div>
+    <dl><div><dt>Economic</dt><dd>${said[0]}</dd></div><div><dt>Authority</dt><dd>${said[1]}</dd></div><div><dt>Cultural</dt><dd>${said[2]}</dd></div></dl>
+  </div>`;
 }

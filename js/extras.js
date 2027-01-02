@@ -93,7 +93,7 @@ export function renderExtras({ scores, method, enough, candidates, top }) {
   current = { scores, method };
   const line = motto(scores);
   byId('motto').innerHTML = line ? `<span>Your motto</span><strong>${escapeHTML(line)}</strong><small>Your three most strongly held values from the card.</small>` : '';
-  byId('compassBox').innerHTML = compassHTML(scores);
+  byId('compassBody').innerHTML = compassHTML(scores);
   const closest = enough ? top[0] : null;
   byId('chartBody').innerHTML = (closest ? `<p class="subtle-note">Bars show you. The white dot shows your closest ideology, ${escapeHTML(closest.name)}.</p>` : '') + chart(scores, closest);
 

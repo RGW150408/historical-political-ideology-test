@@ -1,5 +1,6 @@
 /* Draws the results page and its actions: copy, download and section links.
    Everything shown is passed in or derived from the same data as matching. */
+import { hasAxis } from './compass.js';
 import { DOMAINS } from '../data/domains.js';
 import { escapeHTML } from './app.js';
 import { MIN_DOMAINS } from './matching.js';
@@ -11,7 +12,7 @@ import { valuesCardHTML, valueBreakdownHTML } from './valuesCardView.js';
 import { similarity, compareProfile, longReason, shortReason } from './similarity.js';
 import { summaryText } from './summary.js';
 import { fontsReady } from './imageKit.js';
-import { drawCard, drawIdeologies, drawPlacement, drawPeople, drawCountries } from './cardImage.js';
+import { drawCard, drawIdeologies, drawPlacement, drawPeople, drawCountries, drawCompass } from './cardImage.js';
 import { dates } from './countries.js';
 import { eraName } from './countriesView.js';
 import { periods } from '../data/domains.js';
@@ -33,7 +34,7 @@ export function renderResults({ scores, versionLine, enough, top, eras, people, 
   });
   const placement = eras.filter(r => r.match).map(r => ({ period: r.period, ideology: r.match, thinker: thinkers.find(t => t.period.key === r.period.key)?.match ?? null }));
   shown = { card, scores, top: enough ? top : [], placement, matches, countries: places, countryEras, versionLine };
-  for (const [id, list] of [['downloadIdeologiesBtn', shown.top], ['downloadPlacementBtn', placement], ['downloadPeopleBtn', matches], ['downloadCountriesBtn', places]]) {
+  for (const [id, list] of [['downloadIdeologiesBtn', shown.top], ['downloadPlacementBtn', placement], ['downloadPeopleBtn', matches], ['downloadCountriesBtn', places], ['downloadCompassBtn', hasAxis(scores) ? [scores] : []]]) {
     byId(id).classList.toggle('hidden', !list.length);
   }
   byId('actionStatus').textContent = '';
@@ -138,6 +139,7 @@ export function initResultsControls({ retake }) {
   });
   byId('downloadBtn').addEventListener('click', () => download(drawCard, 'my-political-values.png', 'Card image'));
   for (const [id, draw, name, what] of [
+    ['downloadCompassBtn', drawCompass, 'my-political-compass.png', 'Compass image'],
     ['downloadIdeologiesBtn', drawIdeologies, 'my-closest-ideologies.png', 'Ideologies image'],
     ['downloadPlacementBtn', drawPlacement, 'my-historical-placement.png', 'Historical placement image'],
     ['downloadPeopleBtn', drawPeople, 'my-closest-philosophers-and-politicians.png', 'Philosophers and politicians image'],

@@ -39,6 +39,18 @@ function pen(ctx, paint, extra = 0) {
     add(value, size, colour, weight, gap = 0, x = PAD, max) { p.y += p.text(value, x, size, colour, weight, max) + gap; },
     box(x, y, w, h, colour) { if (paint) { ctx.fillStyle = colour; ctx.fillRect(x, y, w, h); } },
     dot(x, y, r, colour) { if (paint) { ctx.fillStyle = colour; ctx.beginPath(); ctx.arc(x, y, r, 0, 2 * Math.PI); ctx.fill(); } },
+    /* One line centred on x, optionally turned on its side. */
+    centre(value, x, y, size, colour, weight = 400, turn = 0) {
+      if (!paint) return;
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.rotate(turn);
+      ctx.font = `${weight} ${size}px ${FONT}`;
+      ctx.fillStyle = colour;
+      ctx.textAlign = 'center';
+      ctx.fillText(value, 0, size / 3);
+      ctx.restore();
+    },
     rule() { p.flex(); p.box(PAD, p.y, INNER, 2, LINE); p.y += 22; },
     heading(value) { p.rule(); p.add(value.toUpperCase(), 22, ACCENT, 700, 14); },
     /* A name with its similarity on the right, and a bar underneath. */

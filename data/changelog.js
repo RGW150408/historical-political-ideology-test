@@ -11,7 +11,7 @@ export const CHANGELOG = [
       'Split by period: Russia (2000–2021, 2022 onwards), Ukraine (2000–2013, 2014–2021, 2022 onwards), the United Kingdom (2000–2019, 2020 onwards), Italy (2000–2021, 2022 onwards), Türkiye (2000–2015, 2016 onwards), Poland (2000–2014, 2015–2022, 2023 onwards), Hungary (2000–2009, 2010–2025, 2026 onwards), Serbia (2000–2011, 2012–2026), Montenegro (2000–2019, 2020 onwards), Moldova (2000–2008, 2009–2020, 2021 onwards) and Belarus (2000–2019, 2020 onwards).',
       'Country scores are estimates, and several recent governments have only a short record.'],
     'Answering': ['Labelled, coloured answers on phones, with agreement first.', '“Slightly” is now “Somewhat”.', 'Auto-advance is on unless you turn it off.'],
-    'Results': ['A political compass with a cultural scale beside it.', 'Why each match fits, your furthest matches, a chart and a motto.', 'Open profiles from matches, and jump to each section.', 'Share a link, compare with a friend, and results saved on your device.', 'Downloadable images are now 9:16, with an EpochAxis watermark.'],
+    'Results': ['A political compass with a cultural scale beside it, also shown small on the “Your values” card, with its own 9:16 image.', 'Why each match fits, your furthest matches, a chart and a motto.', 'Open profiles from matches, and jump to each section.', 'Share a link, compare with a friend, and results saved on your device.', 'Downloadable images are now 9:16, with an EpochAxis watermark.'],
     'Design and support': ['New trial name, EpochAxis.', 'Inclusive Sans font.', 'A “How it works” page.', 'Links for feedback, bug reports and voluntary support.'],
     'Saved tests': ['A test saved in v0.5.0 or v0.5.1 keeps its original wording and scoring.']
   } },
